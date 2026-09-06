@@ -2,7 +2,7 @@
   .profile-main.static-page-main {
     @apply min-w-0;
   }
-  .profile-main .static-content-intro .eyebrow {
+  :where(.profile-main .static-content-intro) .eyebrow {
     @apply mb-2 text-xs;
   }
   .profile-main .static-content-intro h2 {
@@ -30,7 +30,7 @@
     @apply mt-1.5 text-xs leading-6 text-muted;
   }
   .profile-value-grid {
-    @apply grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5;
+    @apply grid grid-cols-1 gap-2.5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5;
   }
   .profile-value-card {
     @apply min-w-0 rounded-lg border border-line bg-white p-4 text-center shadow-soft;
@@ -67,21 +67,6 @@
   }
 
   @variant max-md {
-    .static-page-section {
-      @apply py-6;
-    }
-    .static-page-layout {
-      @apply gap-5;
-    }
-    .static-sidebar-card {
-      @apply p-4;
-    }
-    .static-feature-image img {
-      @apply aspect-[4/2.2];
-    }
-    .profile-value-grid {
-      @apply grid-cols-2;
-    }
     .profile-principal {
       @apply grid-cols-1;
     }
@@ -108,17 +93,6 @@
     line-height: 1.8;
   }
 
-  .static-page-layout {
-    @apply items-start;
-  }
-
-  .static-page-layout > * {
-    @apply min-h-0;
-    align-self: start;
-  }
-}
-
-@layer components {
   .identity-table {
     @apply overflow-hidden border-line bg-white;
     border-radius: 0.85rem;
@@ -159,6 +133,16 @@
     .identity-row {
       @apply gap-1;
       grid-template-columns: 1fr;
+    }
+  }
+
+  @variant xl {
+    .identity-row span {
+      @apply text-sm;
+    }
+
+    .identity-row strong {
+      @apply text-base;
     }
   }
 }

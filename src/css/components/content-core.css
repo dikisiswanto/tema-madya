@@ -1,8 +1,4 @@
 @layer components {
-  .madya-news-pagination {
-    @apply mt-8;
-  }
-
   /* CI4's default pager emits a nested <ul class="pagination">. The legacy
      CMS uses the same class, so reset only this generated subtree and style it
      through the Madya pager contract. */
@@ -25,31 +21,6 @@
     line-height: 0.98;
   }
   .document-group-heading > span {
-    @apply text-xs text-muted;
-  }
-  .document-row {
-    @apply grid gap-4 items-center border-b border-line;
-    grid-template-columns: 3.5rem minmax(0, 1fr) auto;
-    padding: 1rem 0;
-    transition:
-      background-color 0.18s ease,
-      color 0.18s ease;
-  }
-  .document-row:hover {
-    @apply bg-surface-alt;
-  }
-  .document-type {
-    @apply text-xs font-extrabold text-brand;
-    letter-spacing: 0.05em;
-  }
-  .document-main strong {
-    @apply block text-sm;
-  }
-  .document-main small {
-    @apply block text-muted;
-    margin-top: 0.15rem;
-  }
-  .document-meta {
     @apply text-xs text-muted;
   }
   .form-field label {

@@ -39,7 +39,7 @@
     object-position: center top;
   }
   .principal-message {
-    @apply flex flex-col min-w-0;
+    @apply flex flex-col min-w-0 text-sm;
     padding: 1.35rem 1.4rem 1.15rem;
   }
   .principal-message .section-kicker {
@@ -47,12 +47,11 @@
     color: var(--color-accent);
   }
   .principal-message blockquote {
-    @apply font-display text-2xl font-medium;
-    max-width: 25rem;
-    margin: 0.6rem 0 0.7rem;
+    @apply font-sans text-lg font-medium;
+    max-width: 34rem;
+    margin: 0.65rem 0 0.85rem;
     color: var(--color-brand);
-    line-height: 1.04;
-    letter-spacing: -0.025em;
+    line-height: 1.65;
   }
   .principal-message strong {
     @apply text-xs font-extrabold;
@@ -96,16 +95,17 @@
     padding: 1.35rem;
   }
   .section-head-row {
-    @apply flex justify-between gap-4 items-end mb-4;
+    @apply flex justify-between gap-4 items-start mb-4;
   }
   .section-head-row.compact {
-    margin-bottom: 0.95rem;
+    margin-bottom: 1rem;
   }
   .section-head-row h2 {
-    @apply font-display text-3xl font-medium;
+    @apply font-display font-medium;
     max-width: 19ch;
     margin: 0.5rem 0 0;
     color: var(--color-brand);
+    font-size: clamp(1.55rem, 7vw, 2rem);
     line-height: 1.02;
     letter-spacing: -0.035em;
     text-wrap: balance;
@@ -167,11 +167,6 @@
     gap: 0.2rem;
     color: var(--color-brand);
   }
-  .extra-inline-list {
-    @apply grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 0.35rem;
-  }
   .empty-inline {
     @apply min-h-36 grid text-xs;
     place-items: center;
@@ -195,15 +190,6 @@
     .home-middle-grid-community {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .program-showcase-body h3 {
-      @apply text-xs;
-    }
-    .program-showcase-body p {
-      @apply text-xs;
-    }
-    .section-head-row .text-link {
-      @apply text-xs;
-    }
     .home-middle-stack {
       @apply gap-4;
     }
@@ -225,18 +211,6 @@
     .home-middle-grid {
       gap: 0.6rem;
     }
-    .home-middle-grid-profile {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-people {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-updates {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-community {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
     .program-panel {
       padding: 0.9rem;
     }
@@ -252,9 +226,6 @@
       margin: 0.3rem 0 0;
       line-height: 1.03;
       letter-spacing: -0.025em;
-    }
-    .section-head-row .text-link {
-      @apply text-xs;
     }
     .section-head-row .text-link svg {
       width: 0.62rem;
@@ -282,35 +253,8 @@
   }
 
   @variant xl {
-    .home-middle-grid-profile {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-people {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-updates {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-profile,
-    .home-middle-grid-people,
-    .home-middle-grid-updates,
-    .home-middle-grid-community {
-      grid-template-columns: 1fr 1fr;
-    }
-    .home-middle-grid {
-      grid-template-columns: 1fr 1fr;
-    }
     .section-head-row h2 {
       @apply text-2xl;
-    }
-    .program-showcase-body h3 {
-      @apply text-xs;
-    }
-    .program-showcase-body p {
-      @apply text-xs;
-    }
-    .section-head-row .text-link {
-      @apply text-xs;
     }
   }
 
@@ -321,18 +265,6 @@
     .home-middle-grid {
       gap: 1.1rem;
     }
-    .home-middle-grid-profile {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-people {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-updates {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .home-middle-grid-community {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
     .program-panel,
     .middle-panel {
       padding: 1.5rem 1.6rem;
@@ -340,62 +272,10 @@
     .section-head-row h2 {
       font-size: clamp(1.7rem, 2vw, 2.15rem);
     }
-    .section-head-row .text-link {
-      @apply text-xs;
-    }
     .program-showcase-body h3 {
       @apply text-sm;
     }
-    .program-showcase-body p {
-      @apply text-xs;
-    }
   }
-  .section-head-row {
-    @apply items-start;
-  }
-  .section-head-row h2 {
-    font-size: clamp(1.55rem, 7vw, 2rem);
-  }
-}
-
-/* Responsive rules relocated from home-documents-contact.css. */
-@variant md {
-  .principal-message {
-    @apply text-base;
-  }
-}
-
-@variant md {
-  .principal-message blockquote {
-    @apply text-base;
-  }
-}
-
-@variant max-lg {
-  .program-showcase-grid {
-    gap: 0.45rem;
-  }
-  .program-showcase-body h3 {
-    @apply text-xs;
-  }
-  .section-head-row {
-    @apply items-start flex-col;
-  }
-  .section-head-row h2 {
-    font-size: clamp(1.9rem, 7.5vw, 2.55rem);
-  }
-}
-
-/* Consolidated from legacy compatibility layer. */
-@layer components {
-  .principal-message blockquote {
-    @apply font-sans text-lg font-medium;
-    max-width: 34rem;
-    margin-block: 0.65rem 0.85rem;
-    line-height: 1.65;
-    letter-spacing: 0;
-  }
-
   .program-showcase-card {
     border-color: color-mix(
       in srgb,
@@ -404,9 +284,7 @@
     );
   }
 
-  :where(.home-page)
-    .program-showcase-card
-    .program-showcase-media.program-showcase-icon {
+  .program-showcase-media.program-showcase-icon {
     @apply grid;
     min-height: 7.5rem;
     aspect-ratio: auto;
@@ -414,10 +292,7 @@
     place-items: center;
   }
 
-  :where(.home-page)
-    .program-showcase-card
-    .program-showcase-media.program-showcase-icon
-    :is(svg, i) {
+  .program-showcase-media.program-showcase-icon :is(svg, i) {
     @apply w-12 h-12 text-5xl;
   }
 
@@ -455,13 +330,10 @@
   }
 
   .extra-inline-list {
-    @apply grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.65rem;
+    @apply grid grid-cols-1 gap-[0.65rem];
   }
   .extra-inline-item {
-    @apply flex min-w-0 flex-col items-center justify-start gap-3 text-center min-h-28;
-    padding: 0.9rem 0.7rem;
+    @apply flex min-w-0 min-h-28 flex-col items-center justify-start gap-3 text-center px-[0.7rem] py-[0.9rem];
     border: 1px solid
       color-mix(
         in srgb,
@@ -476,52 +348,50 @@
     );
   }
   .extra-inline-icon {
-    @apply grid overflow-hidden rounded-full bg-white;
-    place-items: center;
-    inline-size: 3rem;
-    block-size: 3rem;
+    @apply grid size-12 shrink-0 place-items-center overflow-hidden rounded-full bg-white;
     aspect-ratio: 1;
-    flex: 0 0 3rem;
     border: 1px solid
       color-mix(in srgb, var(--rich-icon-color, var(--color-brand)) 28%, white);
     color: var(--rich-icon-color, var(--color-brand));
   }
   .extra-inline-icon svg {
-    @apply block h-7 m-0;
-    width: 1.8rem;
+    @apply block size-[1.8rem] m-0;
   }
   .extra-inline-icon i {
-    @apply inline-block w-auto h-auto m-0 text-3xl;
+    @apply inline-block size-auto m-0 text-3xl;
     line-height: 1;
   }
   .extra-inline-item > span:last-child {
-    @apply static font-sans text-sm font-bold text-center text-ink;
+    @apply font-sans text-center text-sm font-bold text-ink;
     max-width: 18ch;
     line-height: 1.35;
   }
 
-  @variant max-lg {
+  @variant md {
     .extra-inline-list {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      @apply grid-cols-2;
     }
   }
+
+  @variant lg {
+    .extra-inline-list {
+      @apply grid-cols-4;
+    }
+  }
+
   @variant max-sm {
     .extra-inline-item {
       min-height: 6.5rem;
       padding: 0.75rem 0.55rem;
     }
     .extra-inline-icon {
-      inline-size: 2.8rem;
-      block-size: 2.8rem;
-      flex-basis: 2.8rem;
+      @apply size-[2.8rem];
     }
     .extra-inline-icon svg {
-      width: 1.55rem;
-      height: 1.55rem;
+      @apply size-[1.55rem];
     }
     .extra-inline-icon i {
-      @apply w-auto h-auto text-2xl;
-      line-height: 1;
+      @apply text-2xl;
     }
     .home-middle-grid-profile {
       grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -536,9 +406,7 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
-}
 
-@layer components {
   .principal-message {
     @apply text-sm;
   }
@@ -549,5 +417,108 @@
 
   .home-middle-section {
     margin-top: 1rem;
+  }
+
+  /* Principal profile responsive deltas stay with the principal component. */
+  @variant lg {
+    .principal-panel {
+      grid-template-columns: 7.3rem minmax(0, 1fr);
+      min-height: 12.35rem;
+    }
+    .principal-photo img {
+      min-height: 12.35rem;
+    }
+    .principal-message {
+      padding: 0.9rem 0.95rem 0.8rem;
+    }
+    .principal-message blockquote {
+      @apply text-lg;
+      margin: 0.45rem 0;
+      line-height: 1.02;
+    }
+    .principal-message strong {
+      @apply text-xs;
+    }
+    .principal-message > span {
+      @apply text-xs;
+    }
+    .principal-facts {
+      @apply gap-1;
+      padding-top: 0.55rem;
+    }
+    .principal-facts > div {
+      padding: 0.35rem 0.3rem;
+    }
+    .principal-facts svg {
+      width: 0.7rem;
+      height: 0.7rem;
+    }
+  }
+
+  @variant 2xl {
+    .principal-panel {
+      grid-template-columns: 10rem minmax(0, 1fr);
+      min-height: 17rem;
+    }
+    .principal-photo img {
+      min-height: 17rem;
+    }
+    .principal-message {
+      padding: 1.5rem 1.6rem 1.3rem;
+    }
+    .principal-message blockquote {
+      @apply text-3xl;
+      line-height: 1.08;
+    }
+    .principal-message strong {
+      @apply text-sm;
+    }
+    .principal-message > span {
+      @apply text-xs;
+    }
+  }
+
+  @variant max-lg {
+    .principal-panel {
+      grid-template-columns: minmax(9.5rem, 10.5rem) minmax(0, 1fr);
+    }
+  }
+
+  @variant max-md {
+    .principal-panel {
+      grid-template-columns: 7.5rem minmax(0, 1fr);
+    }
+    .principal-photo img {
+      @apply min-h-56;
+    }
+    .principal-message blockquote {
+      @apply text-xl;
+    }
+    .principal-facts {
+      @apply grid gap-2;
+      grid-template-columns: 1fr;
+    }
+    .principal-facts > div {
+      @apply min-h-11;
+      padding: 0.65rem 0.7rem;
+    }
+    .principal-facts b {
+      @apply text-xs;
+      line-height: 1.35;
+    }
+    .principal-facts span {
+      @apply text-xs;
+      line-height: 1.4;
+    }
+  }
+
+  @variant max-sm {
+    .principal-panel {
+      grid-template-columns: 1fr;
+    }
+    .principal-photo img {
+      min-height: 18rem;
+      max-height: 21rem;
+    }
   }
 }

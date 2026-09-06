@@ -17,7 +17,6 @@ walk(cssRoot);
 
 const source = files.map((file) => fs.readFileSync(file, 'utf8')).join('\n');
 const required = [
-    '.rich-sidebar-nav a',
     '.rich-program-card p',
     '.rich-program-row p',
     '.rich-person-card span',

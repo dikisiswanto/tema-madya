@@ -4,9 +4,8 @@
     @apply pt-0;
   }
   .download-stat-grid-reference {
-    @apply relative gap-0 rounded-2xl overflow-hidden border-line bg-white;
+    @apply relative grid grid-cols-1 gap-0 rounded-2xl overflow-hidden border-line bg-white;
     z-index: 3;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
     margin-top: -1rem;
     box-shadow: 0 14px 34px rgba(4, 28, 70, 0.08);
   }
@@ -16,7 +15,7 @@
     gap: 0.8rem;
     padding: 1rem 1.25rem;
   }
-  .download-stat-grid-reference .download-stat:last-child {
+  :where(.download-stat-grid-reference) .download-stat:last-child {
     border-right: 0;
   }
   .download-stat-icon {
@@ -76,6 +75,40 @@
   .document-list-reference {
     @apply rounded-xl overflow-hidden border-line bg-white;
   }
+  /* Canonical legacy download row used by PHP + native.js. */
+  .document-row {
+    @apply grid items-center border-line bg-white;
+    grid-template-columns: 3rem 1fr auto;
+    gap: 0.8rem;
+    padding: 0.8rem 0.9rem;
+    border-radius: 0.7rem;
+    transition:
+      background-color 0.18s ease,
+      color 0.18s ease;
+  }
+  .document-row:hover {
+    @apply bg-surface-alt;
+  }
+  .document-type {
+    @apply grid font-extrabold text-brand;
+    place-items: center;
+    width: 2.3rem;
+    height: 2.3rem;
+    border-radius: 0.45rem;
+    background: #eef3f9;
+    letter-spacing: 0.05em;
+  }
+  .document-main strong {
+    @apply block text-brand;
+  }
+  .document-main small {
+    @apply block text-muted;
+    margin-top: 0.2rem;
+  }
+  .document-meta {
+    @apply whitespace-nowrap text-xs text-muted;
+  }
+
   .document-row-reference {
     @apply grid items-center min-h-24 border-b border-line text-ink;
     grid-template-columns: 3.4rem minmax(0, 1fr) auto;
@@ -387,6 +420,18 @@
     }
   }
 
+  @variant md {
+    .download-stat-grid-reference {
+      @apply grid-cols-2;
+    }
+  }
+
+  @variant lg {
+    .download-stat-grid-reference {
+      @apply grid-cols-4;
+    }
+  }
+
   @variant max-xl {
     .download-content-grid {
       grid-template-columns: minmax(0, 1fr) 15rem;
@@ -477,7 +522,7 @@
       @apply border-t border-line;
       border-right: 0;
     }
-    .download-stat-grid-reference .download-stat:first-child {
+    :where(.download-stat-grid-reference) .download-stat:first-child {
       border-top: 0;
     }
     .document-row-reference {
@@ -511,10 +556,7 @@
       @apply hidden;
     }
   }
-}
 
-/* ===== downloads-readability.css ===== */
-@layer components {
   /* Canonical downloads page typography — 2026-08-31
    The downloads surface is utility/information UI. Use Instrument Sans for
    scanning and reserve Newsreader for editorial content elsewhere. */

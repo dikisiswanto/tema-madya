@@ -530,6 +530,12 @@
 
   /* Responsive navigation dimensions formerly isolated in home-responsive.css. */
   @variant xl {
+    .desktop-nav-link,
+    .desktop-nav-trigger,
+    .nav-cta {
+      @apply text-sm;
+    }
+
     .desktop-nav-wrap {
       @apply min-w-0 overflow-visible;
     }
@@ -571,9 +577,7 @@
   }
 
   /* Responsive rules relocated from home-documents-contact.css. */
-}
 
-@layer components {
   @variant max-lg {
     .nav-cta {
       @apply hidden;
@@ -628,9 +632,7 @@
       @apply hidden;
     }
   }
-}
 
-@layer components {
   .mobile-menu-link,
   .mobile-menu-trigger,
   .gallery-lightbox-trigger,

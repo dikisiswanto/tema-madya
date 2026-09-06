@@ -1,0 +1,211 @@
+[
+  {
+    "class": "quick-service-grid",
+    "files": [
+      "src/css/components/home-services.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "home-stat-grid",
+    "files": [
+      "src/css/components/home-stats.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "home-middle-grid",
+    "files": [
+      "src/css/components/home-editorial.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "program-showcase-grid",
+    "files": [
+      "src/css/components/home-editorial.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "teacher-grid",
+    "files": [
+      "src/css/components/home-people.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "news-home-row",
+    "files": [
+      "src/css/components/home-news-agenda.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "gallery-home-grid-compact",
+    "files": [
+      "src/css/components/home-gallery.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "gallery-home-grid",
+    "files": [
+      "src/css/components/home-gallery.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "extra-inline-list",
+    "files": [
+      "src/css/components/home-editorial.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "contact-strip-grid",
+    "files": [
+      "src/css/components/home-documents-contact.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "contact-summary-four",
+    "files": [
+      "src/css/components/contact-page.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "contact-main-grid",
+    "files": [
+      "src/css/components/contact-page.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "contact-main-grid-reference",
+    "files": [
+      "src/css/components/contact-page.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "download-stat-grid-reference",
+    "files": [
+      "src/css/components/downloads-page.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "download-content-grid",
+    "files": [
+      "src/css/components/downloads-page.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "profile-value-grid",
+    "files": [
+      "src/css/components/profile-page.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "article-detail-layout",
+    "files": [
+      "src/css/components/news-detail.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "article-related-grid",
+    "files": [
+      "src/css/components/news-detail.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "static-page-layout",
+    "files": [
+      "src/css/components/static-page-core.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "footer-grid-rich",
+    "files": [
+      "src/css/components/footer-core.css",
+      "src/css/components/home-shell.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "rich-program-grid",
+    "files": [
+      "src/css/components/rich-core.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "rich-people-grid",
+    "files": [
+      "src/css/components/rich-core.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "rich-achievement-grid",
+    "files": [
+      "src/css/components/rich-core.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "rich-gallery-grid",
+    "files": [
+      "src/css/components/rich-core.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "rich-testimonial-grid",
+    "files": [
+      "src/css/components/rich-core.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  },
+  {
+    "class": "rich-extra-grid",
+    "files": [
+      "src/css/components/rich-core.css"
+    ],
+    "mobileOne": true,
+    "hasHigher": false
+  }
+]

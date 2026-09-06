@@ -7,8 +7,7 @@
   }
 
   .quick-service-grid {
-    @apply grid justify-center gap-0 overflow-hidden rounded-lg;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    @apply grid grid-cols-1 justify-center gap-0 overflow-hidden rounded-lg;
     border: 1px solid var(--color-line);
   }
 
@@ -41,12 +40,18 @@
     line-height: 1.3;
   }
 
+  @variant md {
+    .quick-service-grid {
+      @apply grid-cols-2;
+    }
+  }
+
   @variant lg {
     .home-quick-services {
       @apply mt-0;
     }
     .quick-service-grid {
-      @apply border-0 rounded-none p-0 shadow-none;
+      @apply grid-cols-3 border-0 rounded-none p-0 shadow-none;
     }
     .quick-service {
       min-height: 4.95rem;
@@ -61,6 +66,12 @@
     }
   }
 
+  @variant xl {
+    .quick-service strong {
+      @apply text-sm;
+    }
+  }
+
   @variant 2xl {
     .quick-service-grid {
       padding: 1rem 1.15rem;
@@ -69,8 +80,7 @@
 
   @variant max-lg {
     .quick-service-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      @apply border border-line rounded-lg shadow-sm;
+      @apply grid-cols-2 border border-line rounded-lg shadow-sm;
     }
     .quick-service:nth-child(2n) {
       border-right: 0;
@@ -82,7 +92,7 @@
 
   @variant max-sm {
     .quick-service-grid {
-      grid-template-columns: 1fr;
+      @apply grid-cols-1;
       border-radius: 0.4rem;
     }
     .quick-service {

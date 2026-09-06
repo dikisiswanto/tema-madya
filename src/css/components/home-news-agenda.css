@@ -1,9 +1,7 @@
 @layer components {
   /* News + agenda */
   .news-home-row {
-    @apply grid;
-    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
-    gap: 0.7rem;
+    @apply grid grid-cols-[minmax(0,1.18fr)_minmax(0,0.82fr)] gap-[0.7rem];
   }
   .featured-news-home {
     @apply relative overflow-hidden;
@@ -40,9 +38,7 @@
     color: var(--color-brand-deep);
   }
   .featured-news-home h3 {
-    @apply m-0 font-display text-xl font-medium text-white;
-    line-height: 1.03;
-    letter-spacing: -0.02em;
+    @apply m-0 font-display text-xl font-medium leading-[1.03] tracking-[-0.02em] text-white;
   }
   .featured-news-home small {
     @apply block text-xs;
@@ -109,14 +105,10 @@
     color: var(--color-accent);
   }
   .agenda-item h3 {
-    @apply m-0 text-xs font-extrabold;
-    color: var(--color-brand);
-    line-height: 1.25;
+    @apply m-0 text-xs font-extrabold leading-[1.25] text-brand;
   }
   .agenda-item p {
-    @apply text-xs;
-    margin: 0.2rem 0 0;
-    color: var(--color-muted);
+    @apply mt-[0.2rem] text-xs text-muted;
   }
   .agenda-item > svg {
     width: 0.82rem;
@@ -124,20 +116,6 @@
   }
 
   /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
-  @variant md {
-    .news-home-side strong {
-      @apply text-xs;
-    }
-    .news-home-side small {
-      @apply text-xs;
-    }
-    .agenda-item h3 {
-      @apply text-xs;
-    }
-    .agenda-item p {
-      @apply text-xs;
-    }
-  }
 
   @variant lg {
     .news-home-row {
@@ -211,33 +189,9 @@
     }
   }
 
-  @variant xl {
-    .news-home-side strong {
-      @apply text-xs;
-    }
-    .news-home-side small {
-      @apply text-xs;
-    }
-    .agenda-item h3 {
-      @apply text-xs;
-    }
-    .agenda-item p {
-      @apply text-xs;
-    }
-  }
-
   @variant 2xl {
     .featured-news-home h3 {
       @apply text-2xl;
-    }
-    .news-home-side strong {
-      @apply text-xs;
-    }
-    .agenda-item h3 {
-      @apply text-xs;
-    }
-    .agenda-item p {
-      @apply text-xs;
     }
   }
 
@@ -246,49 +200,4 @@
       grid-template-columns: 1fr;
     }
   }
-
-  /* Responsive rules relocated from home-documents-contact.css. */
-  @variant max-md {
-    .news-home-row {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  /* Consolidated from historical institutional shell layer. */
-  .madya-news-card {
-    @apply rounded-2xl overflow-hidden border-line bg-white;
-  }
-  .news-card-media {
-    @apply block overflow-hidden;
-  }
-  .news-card-media img {
-    @apply w-full object-cover;
-    aspect-ratio: 16 / 9;
-    transition: transform 0.45s var(--ease-madya);
-  }
-  .madya-news-card:hover .news-card-media img {
-    transform: scale(1.015);
-  }
-  .news-card-featured .news-card-media img {
-    aspect-ratio: 16 / 9;
-  }
-  .news-card-body {
-    padding: 1rem 1.05rem 1.1rem;
-  }
-  .news-card-featured .news-card-body {
-    padding: 1.2rem 1.25rem 1.3rem;
-  }
-  .madya-news-card h2 {
-    @apply text-brand;
-    margin: 0.55rem 0;
-    line-height: 1.1;
-  }
-  .madya-news-card p {
-    @apply text-muted;
-    line-height: 1.5;
-  }
-}
-
-@layer components {
-  /* Homepage news feature responsive calibration. */
 }

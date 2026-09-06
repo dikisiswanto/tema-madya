@@ -3,9 +3,8 @@
     @apply pt-0;
   }
   .contact-summary-four {
-    @apply relative grid gap-0 rounded-2xl overflow-hidden border-line bg-white max-w-full;
+    @apply relative grid grid-cols-1 gap-0 rounded-2xl overflow-hidden border-line bg-white max-w-full;
     z-index: 3;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
     margin-top: -1.8rem;
     box-shadow: 0 14px 34px rgba(4, 28, 70, 0.08);
   }
@@ -15,12 +14,7 @@
     padding: 1rem 1.1rem;
   }
   .contact-summary-icon {
-    @apply grid rounded-full text-brand;
-    flex: 0 0 2.65rem;
-    width: 2.65rem;
-    height: 2.65rem;
-    place-items: center;
-    background: #f4f7fb;
+    @apply grid size-[2.65rem] shrink-0 place-items-center rounded-full bg-[#f4f7fb] text-brand;
   }
   .contact-summary-icon .icon-tabler {
     width: 1.45rem;
@@ -30,17 +24,14 @@
     @apply min-w-0;
   }
   .contact-summary-item strong {
-    @apply block text-xs text-brand;
-    margin-bottom: 0.3rem;
-    line-height: 1.25;
+    @apply mb-[0.3rem] block text-xs leading-[1.25] text-brand;
   }
   .contact-summary-item small {
-    @apply block text-xs text-muted;
-    line-height: 1.55;
+    @apply block text-xs leading-[1.55] text-muted;
   }
   .contact-main-grid-reference {
-    @apply gap-4;
-    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    @apply grid gap-4;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     margin-top: 1.1rem;
   }
   .contact-reference-card,
@@ -193,27 +184,6 @@
     border: 1px solid #f1d0cb;
   }
 
-  .contact-summary {
-    @apply grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.65rem;
-    margin-bottom: 1.2rem;
-  }
-  .contact-summary-item {
-    @apply p-4 border-line bg-white;
-    border-radius: 0.8rem;
-  }
-  .contact-summary-item .icon {
-    color: #d89a2b;
-  }
-  .contact-summary-item strong {
-    @apply block text-brand;
-    margin-top: 0.55rem;
-    line-height: 1.4;
-  }
-  .contact-summary-item small {
-    @apply text-muted;
-  }
   .contact-main-grid {
     @apply grid gap-6;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
@@ -228,48 +198,33 @@
   }
 
   @variant md {
-    .contact-main-grid-reference {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    .contact-summary-four {
+      @apply grid-cols-2;
+    }
+  }
+
+  @variant lg {
+    .contact-summary-four {
+      @apply grid-cols-4;
     }
   }
 
   @variant max-lg {
-    .contact-main-grid {
-      grid-template-columns: 1fr;
-    }
-    .contact-summary {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
-  @variant max-lg {
     .contact-summary-four {
       margin-top: -0.5rem;
     }
-    .contact-summary-four {
-      grid-template-columns: repeat(2, 1fr);
+    .contact-main-grid {
+      grid-template-columns: 1fr;
+    }
+    .contact-main-grid-reference {
+      grid-template-columns: 1fr;
     }
     .contact-info-body {
       grid-template-columns: minmax(0, 1fr) 9rem;
     }
   }
 
-  /* Mobile/compact shell treatment retained from the former compatibility layer. */
-  .contact-summary-four {
-    @apply rounded-none overflow-visible shadow-none border-0 bg-transparent;
-    margin-top: -1rem;
-  }
-
-  .contact-summary-four .contact-summary-item {
-    @apply rounded-none border border-line;
-  }
-
   @variant max-sm {
-    .contact-summary {
-      grid-template-columns: 1fr 1fr;
-    }
-    .contact-summary-four {
-      grid-template-columns: 1fr;
-    }
     .contact-info-body {
       grid-template-columns: 1fr;
     }
@@ -285,44 +240,9 @@
       grid-column: auto;
     }
   }
-}
 
-@layer components {
   /* Contact page contract: primary content is map/info + form. */
-  .contact-main-grid-reference {
-    @apply grid;
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .contact-main-grid-reference > * {
     @apply min-w-0;
-  }
-}
-
-@layer components {
-  .contact-summary-four {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-  .contact-main-grid-reference {
-    @apply grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  }
-  @variant max-xl {
-    .contact-summary-four {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-  @variant max-lg {
-    .contact-summary-four {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .contact-main-grid-reference {
-      grid-template-columns: minmax(0, 1fr);
-    }
-  }
-  @variant max-sm {
-    .contact-summary-four {
-      grid-template-columns: minmax(0, 1fr);
-    }
   }
 }

@@ -1,0 +1,320 @@
+{
+  "flaggedCount": 63,
+  "flagged": [
+    {
+      "file": "src/css/components/agenda-row.css",
+      "selector": ".agenda-row:hover::after",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/downloads-page.css",
+      "selector": ".document-row-reference:hover .document-download-button",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-core.css",
+      "selector": ".madya-news-card:hover .news-card-media img",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-media.program-showcase-icon :is(svg",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 1) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 2) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 3) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 4) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 5) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 6) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 7) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-editorial.css",
+      "selector": ".program-showcase-card:nth-child(8n + 8) .program-showcase-media",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-services.css",
+      "selector": ".quick-service:nth-child(even) .quick-service-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/home-shell.css",
+      "selector": ":where(.home-page) #documents",
+      "specificity": "1-0-0"
+    },
+    {
+      "file": "src/css/components/home-stats.css",
+      "selector": ".home-stat-item > .home-stat-icon > :is(svg",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/home-stats.css",
+      "selector": ".home-stat-item > .home-stat-icon > :is(svg",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/home-stats.css",
+      "selector": ".home-stat-item > .home-stat-icon > :is(svg",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/icons.css",
+      "selector": ".brand-mark .brand-icon:is(i)",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/icons.css",
+      "selector": ".rich-program-row .rich-data-icon :is(svg",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".desktop-nav > li[data-open=\"true\"] > .desktop-nav-trigger",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".desktop-nav > li[data-open=\"true\"] > .nav-panel",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel[data-placement=\"right\"][data-open=\"true\"]",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel[data-placement=\"left\"][data-open=\"true\"]",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list .desktop-nav-link:hover",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list .desktop-nav-trigger:hover",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list > li[data-open=\"true\"] > .desktop-nav-trigger",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list > li[data-open=\"true\"] > .nav-panel",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list .nav-panel[data-placement=\"left\"]",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list > li[data-open=\"true\"] > .nav-panel[data-placement=\"left\"]",
+      "specificity": "0-4-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": "body.nav-open .menu-icon span:nth-child(1)",
+      "specificity": "0-3-2"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": "body.nav-open .menu-icon span:nth-child(2)",
+      "specificity": "0-3-2"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".mobile-level[data-direction=\"back\"][data-active=\"true\"]",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".mobile-menu-trigger:hover .menu-arrow",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".mobile-menu-link:hover > span:last-child",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".desktop-nav > li[data-open=\"true\"] > .nav-panel",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".desktop-nav > li > .nav-panel[data-placement=\"right\"]",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".desktop-nav > li > .nav-panel[data-placement=\"left\"]",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list > li[data-open=\"true\"] > .desktop-nav-trigger .nav-chevron",
+      "specificity": "0-4-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list .nav-panel::before",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list .nav-panel[data-placement=\"left\"]::before",
+      "specificity": "0-4-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list > li[data-open=\"true\"] > .nav-panel",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list .nav-panel[data-placement=\"left\"]",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": ".nav-panel-list .nav-panel .nav-panel-list",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": "body.nav-open .menu-icon span:nth-child(1)",
+      "specificity": "0-3-2"
+    },
+    {
+      "file": "src/css/components/navigation-core.css",
+      "selector": "body.nav-open .menu-icon span:nth-child(2)",
+      "specificity": "0-3-2"
+    },
+    {
+      "file": "src/css/components/news-detail.css",
+      "selector": ".article-related-card:hover .article-related-media img",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/news-detail.css",
+      "selector": ".article-newsletter .button .icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/news-detail.css",
+      "selector": ".comment-form-footer .button .icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/news-list.css",
+      "selector": ".popular-news-list .side-card-more .icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/news-list.css",
+      "selector": ":where(.news-archive-list) .madya-news-card:hover .news-card-media img",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/news-list.css",
+      "selector": ":where(.news-archive-list) .text-link:hover .icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/news-list.css",
+      "selector": ".news-archive-list .news-card-media .media-placeholder",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/pages-core.css",
+      "selector": ".page-hero:not(.page-hero-has-image) .page-hero-backdrop",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/pages-core.css",
+      "selector": ".page-hero-inner .breadcrumb a:hover",
+      "specificity": "0-3-1"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 1) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 2) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 3) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 4) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 5) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 6) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 7) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/rich-core.css",
+      "selector": ".rich-program-card:nth-child(8n + 8) .rich-card-icon",
+      "specificity": "0-3-0"
+    },
+    {
+      "file": "src/css/components/site-typography.css",
+      "selector": ".madya-theme\n    :where(\n      .news-list-sidebar",
+      "specificity": "0-3-0"
+    }
+  ]
+}

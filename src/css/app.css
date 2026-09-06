@@ -21,7 +21,6 @@
 @import "./components/home-news-agenda.css";
 @import "./components/home-gallery.css";
 @import "./components/home-documents-contact.css";
-@import "./components/home-typography.css";
 @import "./components/pages-core.css";
 @import "./components/profile-page.css";
 @import "./components/static-page-core.css";
@@ -29,7 +28,6 @@
 @import "./components/downloads-page.css";
 @import "./components/news-list.css";
 @import "./components/news-detail.css";
-@import "./components/rich-home.css";
 @import "./components/rich-core.css";
 @import "./components/agenda-row.css";
 @import "./components/media-fallbacks.css";
@@ -64,6 +62,7 @@
 @source "../../playground";
 
 @layer components {
+  /* Public semantic primitives: retained as theme API even when not used by current views. */
   .madya-surface {
     @apply bg-surface text-ink;
   }

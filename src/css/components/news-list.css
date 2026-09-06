@@ -21,7 +21,7 @@
   .news-archive-list .news-card-body {
     @apply flex min-w-0 flex-col justify-center px-5 py-4;
   }
-  .news-archive-list .madya-news-card h2 a:hover {
+  :where(.news-archive-list) .madya-news-card h2 a:hover {
     @apply text-accent;
   }
   .madya-news-pagination {
@@ -75,7 +75,7 @@
   .popular-news-list > a:not(.side-card-more) {
     @apply grid grid-cols-[2rem_minmax(0,1fr)] gap-2.5 border-b border-line py-3;
   }
-  .popular-news-list > a:not(.side-card-more) > b {
+  .popular-news-list > a:where(:not(.side-card-more)) > b {
     @apply inline-grid size-7 place-items-center rounded-md bg-[#FFF7E8] text-xs font-bold text-accent;
   }
   .popular-news-list strong {
@@ -116,16 +116,27 @@
     font-size: clamp(1.7rem, 3vw, 2.6rem);
     line-height: 1;
   }
+
+  @variant max-lg {
+    .newsletter-inner {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @variant max-md {
+    .newsletter-inner {
+      @apply grid-cols-1;
+    }
+    .newsletter-inner > .button {
+      @apply w-full justify-center;
+    }
+  }
+
   .newsletter-inner p:last-child {
     @apply m-0 text-muted;
     max-width: 45ch;
   }
-}
 
-/* Consolidated from historical institutional shell layer. */
-
-/* Consolidated from the former news compatibility layer. */
-@layer components {
   .news-list-page {
     padding-block: clamp(2rem, 4vw, 3.25rem);
   }
@@ -152,7 +163,7 @@
   .news-archive-list .news-card-media img {
     @apply block h-full min-h-39 w-full object-cover transition-transform duration-500;
   }
-  .news-archive-list .madya-news-card:hover .news-card-media img {
+  :where(.news-archive-list) .madya-news-card:hover .news-card-media img {
     transform: scale(1.02);
   }
   .news-card-category {
@@ -185,10 +196,10 @@
   .news-archive-list .text-link {
     @apply inline-flex min-h-9 shrink-0 items-center gap-2 text-xs font-bold leading-5 text-brand;
   }
-  .news-archive-list .text-link .icon {
+  :where(.news-archive-list) .text-link .icon {
     @apply size-4 shrink-0 transition-transform duration-200;
   }
-  .news-archive-list .text-link:hover .icon {
+  :where(.news-archive-list) .text-link:hover .icon {
     transform: translateX(3px);
   }
   .news-side-card h2,
@@ -261,4 +272,34 @@
     }
   }
   /* RC10.12.27 — static-page and profile visual parity with static-page.png. */
+
+  @variant lg {
+    .news-archive-list .madya-news-card p {
+      @apply text-sm;
+      line-height: 1.65;
+    }
+
+    .news-archive-list .madya-news-card h2 {
+      font-size: clamp(1.35rem, 1.7vw, 1.65rem);
+    }
+
+    .news-list-sidebar .news-category-list b,
+    :where(.news-list-sidebar)
+      .popular-news-list
+      > a:where(:not(.side-card-more))
+      > b {
+      @apply text-xs;
+    }
+
+    .news-card-media .media-placeholder {
+      @apply h-full w-full;
+      min-height: inherit;
+      background: #eef2f5;
+      color: #52627a;
+    }
+
+    .news-archive-list .news-card-media .media-placeholder {
+      min-height: 9.75rem;
+    }
+  }
 }

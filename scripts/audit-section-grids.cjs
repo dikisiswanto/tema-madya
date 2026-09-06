@@ -1,0 +1,9 @@
+const fs=require('node:fs'),path=require('node:path');
+const root=process.cwd();
+const sectionClasses=['quick-service-grid','home-stat-grid','home-middle-grid','program-showcase-grid','teacher-grid','news-home-row','gallery-home-grid-compact','gallery-home-grid','extra-inline-list','contact-strip-grid','contact-summary-four','contact-main-grid','contact-main-grid-reference','download-stat-grid-reference','download-content-grid','profile-value-grid','article-detail-layout','article-related-grid','static-page-layout','footer-grid-rich','rich-program-grid','rich-people-grid','rich-achievement-grid','rich-gallery-grid','rich-testimonial-grid','rich-extra-grid'];
+const files=[];function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory())walk(p);else if(p.endsWith('.css'))files.push(p)}}walk(path.join(root,'src/css'));
+const all=files.map(f=>({f,s:fs.readFileSync(f,'utf8')}));
+const result=[];
+for(const c of sectionClasses){const hits=all.filter(x=>new RegExp('\\.'+c+'\\b').test(x.s));if(!hits.length)continue;let joined=hits.map(x=>x.s).join('\n');const baseOne=/\bgrid-cols-1\b/.test(joined)||/grid-template-columns\s*:\s*1fr\s*;/.test(joined);const mobileOne=/@variant\s+max-(?:sm|md|lg)\s*\{[\s\S]{0,600}?\bgrid-cols-1\b|@variant\s+max-(?:sm|md|lg)\s*\{[\s\S]{0,600}?grid-template-columns\s*:\s*1fr\s*;/.test(joined);const hasExplicitHigher=/@variant\s+md[\s\S]{0,500}\\bgrid-cols-2\\b/.test(joined)||/@variant\s+lg[\s\S]{0,500}\\bgrid-cols-[2345]\\b/.test(joined);result.push({class:c,files:hits.map(x=>path.relative(root,x.f)),mobileOne:baseOne||mobileOne,hasHigher:hasExplicitHigher})}
+console.log(JSON.stringify(result,null,2));
+const fail=result.filter(x=>!x.mobileOne);if(fail.length){console.error('Section grid mobile audit failures:',fail.map(x=>x.class).join(', '));process.exitCode=1}

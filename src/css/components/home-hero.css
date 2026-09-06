@@ -86,24 +86,6 @@
     @apply bg-white;
   }
 
-  /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
-  @variant md {
-    .home-hero,
-    .home-hero-grid {
-      min-height: auto;
-    }
-    .home-hero-grid {
-      grid-template-columns: 1fr;
-    }
-    .home-hero-copy {
-      padding: 3.5rem 0 2rem;
-      max-width: 42rem;
-    }
-    .home-hero-copy h1 {
-      font-size: clamp(3rem, 8vw, 4.4rem);
-    }
-  }
-
   @variant lg {
     .home-hero {
       min-height: 19.25rem;
@@ -143,10 +125,11 @@
   @variant xl {
     .home-hero,
     .home-hero-grid {
-      min-height: 27rem;
+      min-height: 35rem;
     }
     .home-hero-grid {
       grid-template-columns: 42% 58%;
+      padding-block: 4rem;
     }
     .home-hero-copy h1 {
       font-size: clamp(3rem, 5vw, 4rem);
@@ -161,11 +144,12 @@
 
   @variant 2xl {
     .home-hero {
-      min-height: 36rem;
+      min-height: 38rem;
     }
     .home-hero-grid {
-      min-height: 36rem;
+      min-height: 38rem;
       grid-template-columns: 38.5% 61.5%;
+      padding-block: 5rem;
     }
     .home-hero-copy {
       padding: 4.5rem 3.5rem 4.5rem 0;
@@ -181,26 +165,6 @@
     .home-hero-actions .button {
       @apply text-sm;
       min-height: 3.1rem;
-    }
-  }
-
-  @variant xl {
-    .home-hero {
-      min-height: 35rem;
-    }
-    .home-hero-grid {
-      min-height: 35rem;
-      padding-block: 4rem;
-    }
-  }
-
-  @variant 2xl {
-    .home-hero {
-      min-height: 38rem;
-    }
-    .home-hero-grid {
-      min-height: 38rem;
-      padding-block: 5rem;
     }
   }
 

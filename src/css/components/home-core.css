@@ -8,14 +8,11 @@
   .section-heading-copy {
     @apply min-w-0;
   }
-  .section-heading h2 {
-    @apply font-medium;
+  :where(.home-page) .section-heading h2 {
+    @apply text-3xl;
     max-width: 16ch;
-    margin: 0.6rem 0 0;
-    font-size: clamp(2rem, 3.8vw, 3.35rem);
-    line-height: 0.99;
+    margin-top: 0.6rem;
     letter-spacing: -0.04em;
-    text-wrap: balance;
   }
   .section-heading-description {
     @apply text-muted;
@@ -43,8 +40,17 @@
   .program-summary {
     @apply text-muted;
   }
+
+  @variant max-md {
+    .program-feature-row {
+      grid-template-columns: 2rem minmax(0, 1fr) auto;
+    }
+    .program-summary {
+      grid-column: 2 / -1;
+    }
+  }
   .madya-news-card {
-    @apply grid gap-5 border-t border-line;
+    @apply grid gap-5 overflow-hidden rounded-2xl border border-line bg-white;
     grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
     padding-block: 1.25rem;
   }
@@ -54,14 +60,15 @@
   }
   .news-card-media img {
     @apply w-full object-cover;
-    aspect-ratio: 16 / 10;
-    transition: transform 0.65s var(--ease);
+    aspect-ratio: 16 / 9;
+    transition: transform 0.45s var(--ease-madya);
   }
   .madya-news-card:hover .news-card-media img {
-    transform: scale(1.025);
+    transform: scale(1.015);
   }
   .news-card-body {
     align-self: center;
+    padding: 1rem 1.05rem 1.1rem;
   }
   .madya-news-card h3 {
     @apply font-medium;
@@ -77,38 +84,12 @@
     margin: 0 0 1rem;
     line-height: 1.75;
   }
-
-  .agenda-list {
-    @apply border-t border-line;
+  .news-card-featured .news-card-media img {
+    aspect-ratio: 16 / 9;
   }
 
-  .gallery-home-grid {
-    @apply grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    grid-auto-rows: 9rem;
-    gap: 0.6rem;
-  }
-  .gallery-home-item {
-    @apply relative m-0 overflow-hidden;
-    grid-column: span 2;
-    background: #dce6e8;
-  }
-  .gallery-home-item img {
-    @apply w-full h-full object-cover;
-    transition: transform 0.7s var(--ease);
-  }
-  .gallery-home-item:hover img {
-    transform: scale(1.03);
-  }
-  .gallery-home-item figcaption {
-    @apply absolute;
-    left: 0.65rem;
-    bottom: 0.65rem;
-    max-width: calc(100% - 1.3rem);
-    padding: 0.42rem 0.55rem;
-    border: 1px solid rgba(255, 255, 255, 0.58);
-    background: rgba(255, 255, 255, 0.88);
-    color: #4d5b61;
+  .news-card-featured .news-card-body {
+    padding: 1.2rem 1.25rem 1.3rem;
   }
 
   .media-placeholder {

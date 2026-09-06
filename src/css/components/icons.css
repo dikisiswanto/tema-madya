@@ -53,37 +53,5 @@
     @apply text-base;
   }
 
-  /* CMS-shaped extracurricular icon presentation. Icon-only rules live here;
-   card/layout ownership remains in rich-intro.css. */
-  .extra-inline-item {
-    @apply flex min-w-0 items-center gap-3;
-  }
-  .extra-inline-icon {
-    @apply grid h-12 shrink-0 place-items-center rounded-full border border-line bg-white;
-    color: var(--rich-icon-color);
-  }
-  .rich-extra-card-head .rich-card-icon {
-    @apply size-12 rounded-full;
-  }
-  .rich-extra-card-head .rich-card-icon svg {
-    @apply size-5;
-  }
-  .rich-extra-card-head .rich-card-icon i {
-    @apply w-auto h-auto text-xl;
-    line-height: 1;
-  }
-  .extra-inline-icon svg {
-    @apply block h-7 m-0;
-    width: 1.8rem;
-  }
-  .extra-inline-icon i {
-    @apply inline-block w-auto h-auto m-0 text-3xl;
-    line-height: 1;
-  }
-  .extra-inline-item > span:last-child {
-    @apply static font-sans text-sm font-bold text-center text-ink;
-    max-width: 18ch;
-    line-height: 1.35;
-  }
   /* RC10.12.41 — final homepage polish and route-safe rich links. */
 }

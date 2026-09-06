@@ -37,8 +37,9 @@
     @apply size-4 text-brand;
   }
   .article-cover {
-    @apply overflow-hidden rounded-2xl border-line;
+    @apply overflow-hidden rounded-2xl border border-line;
     margin: 0 0 1.5rem;
+    background: #dde6e8;
   }
   .article-cover img {
     @apply block w-full object-cover;
@@ -48,59 +49,6 @@
     @apply text-xs text-muted;
     padding: 0.65rem 0.9rem;
     line-height: 1.5;
-  }
-  .article-prose {
-    @apply text-base;
-    max-width: 74ch;
-    color: #2d3b53;
-    line-height: 1.8;
-  }
-  .article-prose p {
-    margin: 0 0 1.1rem;
-  }
-  .article-prose h2,
-  .article-prose h3,
-  .article-prose h4 {
-    @apply font-display font-semibold text-brand;
-    margin: 2rem 0 0.75rem;
-    line-height: 1.12;
-  }
-  .article-prose h2 {
-    @apply text-2xl;
-  }
-  .article-prose h3 {
-    @apply text-xl;
-  }
-  .article-prose h4 {
-    @apply text-lg;
-  }
-  .article-prose ul,
-  .article-prose ol {
-    margin: 0 0 1.15rem;
-    padding-left: 1.3rem;
-  }
-  .article-prose li {
-    margin: 0.35rem 0;
-  }
-  .article-prose blockquote {
-    @apply font-display text-base text-brand;
-    margin: 1.5rem 0;
-    padding: 1rem 1.2rem;
-    border-left: 3px solid #d89a2b;
-    border-radius: 0.45rem;
-    background: #f8fafd;
-    line-height: 1.55;
-  }
-  .article-prose img {
-    @apply w-full h-auto;
-    margin: 1.5rem 0;
-    border-radius: 0.6rem;
-  }
-  .article-prose a {
-    @apply text-brand-deep;
-    text-decoration: underline;
-    text-decoration-color: rgba(216, 154, 43, 0.55);
-    text-underline-offset: 0.16em;
   }
   .article-tags {
     @apply mt-7 flex flex-wrap items-center gap-2 border-t border-line pt-5;
@@ -168,8 +116,7 @@
     line-height: 1.08;
   }
   .article-related-grid {
-    @apply grid gap-3;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    @apply grid grid-cols-1 gap-3;
   }
   .article-related-card {
     @apply block min-w-0 overflow-hidden rounded-lg border border-line bg-white shadow-soft transition-all duration-200;
@@ -344,9 +291,6 @@
     .article-header h1 {
       font-size: clamp(2.35rem, 2.8vw, 2.8rem);
     }
-    .article-prose {
-      @apply text-base;
-    }
   }
   @variant max-lg {
     .article-detail-layout {
@@ -360,6 +304,18 @@
       grid-column: 1 / -1;
     }
   }
+  @variant md {
+    .article-related-grid {
+      @apply grid-cols-2;
+    }
+  }
+
+  @variant lg {
+    .article-related-grid {
+      @apply grid-cols-3;
+    }
+  }
+
   @variant max-md {
     .article-detail-section {
       padding-block: 2.25rem 3.5rem;
@@ -375,10 +331,6 @@
     .article-cover img {
       max-height: 22rem;
     }
-    .article-prose {
-      @apply text-base;
-      line-height: 1.75;
-    }
     .article-nav {
       grid-template-columns: 1fr;
     }
@@ -387,9 +339,6 @@
     }
     .article-nav-next span {
       @apply justify-start;
-    }
-    .article-related-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .article-sidebar {
       grid-template-columns: 1fr;
@@ -514,9 +463,6 @@
     @apply inline-grid min-w-6 place-items-center rounded-full bg-surface-alt px-1.5 py-0.5 text-xs font-bold text-brand;
   }
   @variant max-sm {
-    .article-related-grid {
-      grid-template-columns: 1fr;
-    }
     .share-actions {
       gap: 0.35rem;
     }
@@ -530,5 +476,20 @@
     min-height: 1.8rem;
     margin: 0.25rem 0.35rem 0.25rem 0;
     padding: 0.2rem 0.65rem;
+  }
+
+  @variant lg {
+    .article-sidebar .share-actions a,
+    .article-sidebar .share-actions button,
+    .article-sidebar .sidebar-related-list strong,
+    .article-sidebar .sidebar-related-list small,
+    .article-sidebar .sidebar-category-list a,
+    .article-sidebar .sidebar-more,
+    .article-sidebar .sidebar-category-list b,
+    .article-tags span,
+    .article-tags a {
+      @apply text-xs;
+      line-height: 1.55;
+    }
   }
 }

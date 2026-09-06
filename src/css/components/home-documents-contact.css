@@ -21,7 +21,7 @@
     color: var(--color-brand-deep);
     line-height: 1.02;
   }
-  .spmb-home-banner p:not(.section-kicker) {
+  :where(.spmb-home-banner) p:not(.section-kicker) {
     @apply m-0;
     max-width: 31ch;
     color: rgba(4, 28, 70, 0.76);
@@ -49,8 +49,7 @@
     background: var(--home-soft);
   }
   .contact-strip-grid {
-    @apply grid overflow-hidden rounded-lg bg-white;
-    grid-template-columns: repeat(4, 1fr);
+    @apply grid grid-cols-1 overflow-hidden rounded-lg bg-white;
     border: 1px solid var(--color-line);
   }
   .contact-strip-grid > div {
@@ -86,6 +85,12 @@
     @apply bg-brand-deep;
   }
 
+  @variant md {
+    .contact-strip-grid {
+      @apply grid-cols-2;
+    }
+  }
+
   @variant lg {
     .spmb-home-banner {
       min-height: 8.15rem;
@@ -119,15 +124,36 @@
     }
   }
 
-  @variant max-lg {
+  @variant max-md {
+    .contact-strip-grid > div {
+      border-right: 0;
+    }
+    .contact-strip-grid > div:not(:first-child) {
+      border-top: 1px solid var(--color-line);
+    }
+  }
+
+  @variant md {
     .contact-strip-grid {
-      grid-template-columns: repeat(2, 1fr);
+      @apply grid-cols-2;
     }
     .contact-strip-grid > div:nth-child(2n) {
       border-right: 0;
     }
     .contact-strip-grid > div:nth-child(n + 3) {
       border-top: 1px solid var(--color-line);
+    }
+  }
+
+  @variant lg {
+    .contact-strip-grid {
+      @apply grid-cols-4;
+    }
+    .contact-strip-grid > div {
+      border-top: 0;
+    }
+    .contact-strip-grid > div:not(:last-child) {
+      border-right: 1px solid var(--color-line);
     }
   }
 
@@ -140,7 +166,7 @@
   /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
   @variant max-sm {
     .contact-strip-grid {
-      grid-template-columns: 1fr;
+      @apply grid-cols-1;
     }
     .contact-strip-grid > div {
       border-right: 0;
@@ -148,14 +174,18 @@
     .contact-strip-grid > div:nth-child(n + 2) {
       border-top: 1px solid var(--color-line);
     }
-    .extra-inline-list {
-      grid-template-columns: repeat(2, 1fr);
-    }
     .spmb-home-banner > div {
       max-width: 70%;
     }
     .spmb-home-banner > img {
       width: 55%;
+    }
+  }
+
+  @variant xl {
+    :where(.spmb-home-banner) p:not(.section-kicker) {
+      @apply text-sm;
+      line-height: 1.6;
     }
   }
 }

@@ -15,138 +15,19 @@
   }
 
   /* Main content copy is slightly more generous on large screens. */
-}
-
-/* ===== site-readability.css ===== */
-@layer components {
-  @layer base {
-    :root {
-      --site-accent-text: #965b00;
-    }
-  }
-  body:where(.eyebrow, .section-kicker, .hero-kicker) {
-    color: var(--color-accent-text);
-  }
-
-  body:where(
-    .news-archive-list .madya-news-card h2 a:hover,
-    .news-category-list a:hover
-  ) {
-    color: var(--color-accent-text);
-  }
 
   /* 960px+: one predictable minimum for metadata, labels and supporting copy. */
   @variant lg {
-    body:where(
-        .button,
-        .text-link,
-        .news-category-pills a,
-        .news-sort select,
-        .news-sidebar-search input,
-        .download-category-links a,
-        .download-sidebar-reference a,
-        .document-download-button,
-        .rich-faq-nav button,
-        .rich-toolbar select,
-        .article-tags a
-      ) {
+    .button,
+    .text-link {
       @apply text-xs;
-    }
-
-    .news-archive-list .madya-news-card p {
-      @apply text-sm;
-      line-height: 1.65;
-    }
-
-    .news-archive-list .madya-news-card h2 {
-      font-size: clamp(1.35rem, 1.7vw, 1.65rem);
-    }
-
-    .news-card-media .media-placeholder {
-      @apply w-full h-full;
-      min-height: inherit;
-      background: #eef2f5;
-      color: #52627a;
-    }
-
-    .news-archive-list .news-card-media .media-placeholder {
-      @apply h-full;
-      min-height: 9.75rem;
     }
   }
-
-  /* 1200px+: strengthen the interface slightly, while keeping display hierarchy. */
-  @variant lg {
-    .news-list-sidebar .news-category-list b,
-    .news-list-sidebar .popular-news-list > a:not(.side-card-more) > b {
-      @apply text-xs;
-    }
-
-    .article-sidebar .share-actions a,
-    .article-sidebar .share-actions button,
-    .article-sidebar .sidebar-related-list strong,
-    .article-sidebar .sidebar-related-list small,
-    .article-sidebar .sidebar-category-list a,
-    .article-sidebar .sidebar-more {
-      @apply text-xs;
-      line-height: 1.55;
-    }
-
-    .article-sidebar .sidebar-category-list b {
-      @apply text-xs;
-    }
-
-    .download-sidebar-reference .download-rank {
-      @apply text-xs;
-    }
-
-    .static-page-sidebar .static-sidebar-links a,
-    .static-page-sidebar .static-sidebar-more,
-    .static-page-sidebar .static-help-card p:not(.eyebrow),
-    .static-page-sidebar .static-newsletter-card p:not(.eyebrow),
-    .static-page-sidebar .static-newsletter-card input,
-    .static-page-sidebar .static-document-list strong,
-    .static-page-sidebar .static-document-list small {
-      @apply text-xs;
-      line-height: 1.55;
-    }
-
-    .static-page-sidebar .static-help-card .button,
-    .static-page-sidebar .static-newsletter-card .button {
-      @apply text-xs;
-    }
-
-    .rich-sidebar-nav a,
-    .document-main small,
-    .document-meta,
-    .document-type {
-      @apply text-xs;
-      line-height: 1.5;
-    }
-
-    .article-tags span,
-    .article-tags a {
-      @apply text-xs;
-      line-height: 1.5;
-    }
-  }
-
-  /* Final sidebar/widget readability pass — 2026-08-31.
-   Sidebar utility copy should not fall below 0.8rem on large screens. */
 
   @variant xl {
     .site-topbar,
     .brand-copy small {
       @apply text-xs;
-    }
-
-    .desktop-nav-link,
-    .desktop-nav-trigger {
-      @apply text-sm;
-    }
-
-    .nav-cta {
-      @apply text-sm;
     }
 
     .eyebrow,
@@ -160,109 +41,11 @@
     .button {
       @apply text-sm;
     }
-
-    .quick-service strong {
-      @apply text-sm;
-    }
-
-    .spmb-home-banner p:not(.section-kicker) {
-      @apply text-sm;
-      line-height: 1.6;
-    }
-
-    .article-prose {
-      @apply text-base;
-      line-height: 1.82;
-    }
-
-    .identity-row span {
-      @apply text-sm;
-    }
-
-    .identity-row strong {
-      @apply text-base;
-    }
-
-    .footer-intro > p {
-      @apply text-sm;
-    }
-
-    .footer-title {
-      @apply text-sm;
-    }
-
-    .madya-footer-bottom .theme-container,
-    .madya-footer-bottom p,
-    .madya-footer-bottom a {
-      @apply text-xs;
-    }
   }
 
   /* Final readability + component alignment pass -------------------------------- */
 
   /* Sidebar headings are interface labels, not editorial headlines. */
-  .news-side-card h2,
-  .news-newsletter-card h2,
-  .share-card h2,
-  .sidebar-card h2,
-  .download-widget h2,
-  .download-newsletter-widget h2,
-  .static-sidebar-card h2,
-  .static-help-card h2,
-  .static-newsletter-card h2 {
-    @apply font-sans;
-    letter-spacing: -0.012em;
-  }
-
-  .article-sidebar-tags a,
-  .news-list-sidebar .article-sidebar-tags a {
-    @apply min-h-8 text-xs;
-    padding-inline: 0.75rem;
-    line-height: 1.4;
-  }
-
-  .download-toolbar-reference p,
-  .document-group-reference .document-group-heading > span,
-  .document-main-reference > small,
-  .document-meta-reference,
-  .download-category-links a,
-  .download-category-links b,
-  .download-popular-list strong,
-  .download-popular-list small,
-  .download-widget-link {
-    @apply text-xs;
-    line-height: 1.55;
-  }
-
-  .document-main-reference > strong {
-    @apply font-sans text-base font-bold;
-    line-height: 1.4;
-  }
-
-  .static-sidebar-card h2,
-  .download-widget h2,
-  .share-card h2,
-  .sidebar-card h2,
-  .news-side-card h2 {
-    @apply text-base font-bold;
-    line-height: 1.4;
-  }
-
-  .static-sidebar-links a,
-  .static-sidebar-more,
-  .static-document-list strong,
-  .static-document-list small,
-  .static-help-card p:not(.eyebrow),
-  .static-newsletter-card p:not(.eyebrow) {
-    @apply text-xs;
-    line-height: 1.55;
-  }
-
-  .static-help-card h2,
-  .static-newsletter-card h2 {
-    @apply font-sans text-lg font-bold;
-    line-height: 1.35;
-  }
 
   /* The PHP contract already emits the combined classes; keep the icon/media
      surface as one component rather than two unrelated wrappers. */
@@ -270,37 +53,10 @@
     @apply relative;
   }
 
-  /* On compact screens each principal fact gets its own readable row. */
-  @variant max-md {
-    .principal-facts {
-      @apply gap-2;
-      grid-template-columns: 1fr;
-    }
-
-    .principal-facts > div {
-      @apply min-h-11;
-      padding: 0.65rem 0.7rem;
-    }
-
-    .principal-facts b {
-      @apply text-xs;
-      line-height: 1.35;
-    }
-
-    .principal-facts span {
-      @apply text-xs;
-      line-height: 1.4;
-    }
-  }
-
   /* Final page-specific typography alignment -----------------------------------
    Editorial Newsreader is reserved for editorial/content storytelling. Utility
    surfaces such as documents and sidebars use the interface sans for scanning. */
-}
 
-/* Mobile FAQ CTA contract. */
-
-@layer components {
   @variant max-md {
     .faq-cta-card .button {
       @apply w-full justify-center;
