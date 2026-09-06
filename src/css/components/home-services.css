@@ -5,7 +5,7 @@
   }
 
   .quick-service-grid {
-    @apply grid grid-cols-1 justify-center gap-0 overflow-hidden rounded-lg bg-white border border-line shadow-soft;
+    @apply -mt-5 grid grid-cols-1 justify-center gap-0 overflow-hidden rounded-xl border border-line bg-white shadow-soft;
   }
 
   .quick-service {
@@ -22,7 +22,7 @@
     stroke-width: 1.75;
   }
   .quick-service:nth-child(even) .quick-service-icon {
-    color: var(--color-accent);
+    @apply text-accent;
   }
   .quick-service strong {
     @apply block text-brand;
@@ -52,7 +52,7 @@
 
   @variant lg {
     .quick-service-grid {
-      @apply grid-cols-3 border-0 rounded-none p-0;
+      @apply grid-cols-3 border-0 p-0;
     }
     .quick-service-grid-count-1 {
       @apply grid-cols-1;
@@ -88,7 +88,7 @@
 
   @variant max-lg {
     .quick-service-grid {
-      @apply grid-cols-2 border border-line rounded-lg shadow-soft;
+      @apply grid-cols-2;
     }
     .quick-service:nth-child(2n) {
       border-right: 0;
@@ -100,7 +100,7 @@
 
   @variant max-sm {
     .quick-service-grid {
-      @apply grid-cols-1 rounded-md;
+      @apply grid-cols-1;
     }
     .quick-service {
       @apply min-h-[5.75rem] border-r-0 border-b border-line py-2.5;

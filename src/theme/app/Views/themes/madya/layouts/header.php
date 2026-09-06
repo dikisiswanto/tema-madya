@@ -51,6 +51,7 @@ $themePreloadImage = $themePreloadImageRaw === '' ? null : (preg_match('#^(?:htt
 <link rel="preload" as="image" href="<?= esc($themePreloadImage) ?>" fetchpriority="high">
 <?php endif; ?>
     <link rel="icon" type="image/svg+xml" href="<?= base_url(($theme_asset_base ?? 'themes/madya/assets') . '/favicon.svg') ?>">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">

@@ -14,11 +14,17 @@
     padding: 1rem 1.1rem;
   }
   .contact-summary-icon {
-    @apply grid size-[2.65rem] shrink-0 place-items-center rounded-full bg-[#f4f7fb] text-brand;
+    @apply grid size-[2.65rem] shrink-0 place-items-center rounded-full bg-brand-soft text-brand;
   }
-  .contact-summary-icon .icon-tabler {
-    width: 1.45rem;
-    height: 1.45rem;
+  .contact-summary-icon .icon-tabler,
+  .contact-summary-icon .theme-icon {
+    @apply size-[1.45rem];
+  }
+  .contact-summary-item:nth-child(2n) .contact-summary-icon {
+    @apply bg-accent/10 text-accent;
+  }
+  .contact-summary-item:nth-child(3n) .contact-summary-icon {
+    @apply bg-brand-soft text-brand;
   }
   .contact-summary-item > div {
     @apply min-w-0;

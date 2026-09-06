@@ -118,21 +118,6 @@
     line-height: 1;
   }
 
-  @variant max-lg {
-    .newsletter-inner {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  @variant max-md {
-    .newsletter-inner {
-      @apply grid-cols-1;
-    }
-    .newsletter-inner > .button {
-      @apply w-full justify-center;
-    }
-  }
-
   .newsletter-inner p:last-child {
     @apply m-0 text-muted;
     max-width: 45ch;
@@ -205,7 +190,7 @@
   }
   .news-side-card h2,
   .news-newsletter-card h2 {
-    @apply m-0 mb-4 text-sm font-semibold leading-5 text-brand font-display;
+    @apply m-0 mb-4;
   }
   .news-sidebar-search input {
     @apply min-w-0 flex-1 border-0 px-3 py-2.5 text-xs leading-5 outline-none;
@@ -232,7 +217,49 @@
     @apply max-w-[18rem] text-xs leading-6 text-white/80;
   }
 
+  @variant lg {
+    .news-archive-list .madya-news-card p {
+      @apply text-sm;
+      line-height: 1.65;
+    }
+
+    .news-archive-list .madya-news-card h2 {
+      font-size: clamp(1.35rem, 1.7vw, 1.65rem);
+    }
+
+    .news-list-sidebar .news-category-list b,
+    :where(.news-list-sidebar)
+      .popular-news-list
+      > a:where(:not(.side-card-more))
+      > b {
+      @apply text-xs;
+    }
+
+    .news-card-media .media-placeholder {
+      @apply h-full w-full;
+      min-height: inherit;
+      background: #eef2f5;
+      color: #52627a;
+    }
+
+    .news-archive-list .news-card-media .media-placeholder {
+      min-height: 9.75rem;
+    }
+  }
+
+  @variant max-lg {
+    .newsletter-inner {
+      grid-template-columns: 1fr;
+    }
+  }
+
   @variant max-md {
+    .newsletter-inner {
+      @apply grid-cols-1;
+    }
+    .newsletter-inner > .button {
+      @apply w-full justify-center;
+    }
     .news-list-page {
       @apply pt-5;
     }
@@ -270,37 +297,6 @@
     }
     .news-list-sidebar {
       @apply order-last;
-    }
-  }
-  /* RC10.12.27 — static-page and profile visual parity with static-page.png. */
-
-  @variant lg {
-    .news-archive-list .madya-news-card p {
-      @apply text-sm;
-      line-height: 1.65;
-    }
-
-    .news-archive-list .madya-news-card h2 {
-      font-size: clamp(1.35rem, 1.7vw, 1.65rem);
-    }
-
-    .news-list-sidebar .news-category-list b,
-    :where(.news-list-sidebar)
-      .popular-news-list
-      > a:where(:not(.side-card-more))
-      > b {
-      @apply text-xs;
-    }
-
-    .news-card-media .media-placeholder {
-      @apply h-full w-full;
-      min-height: inherit;
-      background: #eef2f5;
-      color: #52627a;
-    }
-
-    .news-archive-list .news-card-media .media-placeholder {
-      min-height: 9.75rem;
     }
   }
 }

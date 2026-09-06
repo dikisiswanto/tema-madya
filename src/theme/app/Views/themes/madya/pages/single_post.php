@@ -70,7 +70,7 @@ $shareUrl = current_url();
 <?php endif; ?>
                 <h1><?= esc($shareTitle) ?></h1>
                 <div class="article-meta" aria-label="Metadata artikel">
-                    <span><i data-lucide="calendar-days" aria-hidden="true"></i><?= esc($publishedLabel) ?></span>
+                    <time datetime="<?= esc($publishedAt) ?>"><i class="fas fa-calendar-days" aria-hidden="true"></i><?= esc($publishedLabel) ?></time>
                     <?php if (!empty($article['author'])): ?>
 <span><i data-lucide="user-round" aria-hidden="true"></i><?= esc($article['author']) ?></span>
 <?php endif; ?>

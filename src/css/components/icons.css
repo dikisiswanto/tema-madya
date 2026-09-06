@@ -3,9 +3,7 @@
   .program-showcase-icon svg,
   .home-stat-item > svg,
   .brand-mark .brand-icon {
-    width: 1em;
-    height: 1em;
-    flex: none;
+    @apply size-[1em] shrink-0;
   }
 
   /* Font Awesome is a glyph: its visual size comes from font-size, not a box. */
@@ -53,5 +51,10 @@
     @apply text-base;
   }
 
-  /* RC10.12.41 — final homepage polish and route-safe rich links. */
+  .rich-card-icon,
+  .program-showcase-icon,
+  .home-stat-item > svg,
+  .theme-icon {
+    @apply text-brand;
+  }
 }

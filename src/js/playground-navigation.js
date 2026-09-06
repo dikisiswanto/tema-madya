@@ -35,7 +35,7 @@ function renderDesktop(items, level = 0) {
             const panelId = `playground-nav-panel-${key}-${level}-${index}`;
             return `<li data-nav-item data-nav-depth="${level}" data-open="false">
       <button class="desktop-nav-trigger" type="button" data-nav-toggle aria-expanded="false" aria-haspopup="true" aria-controls="${panelId}">
-        <span>${title}</span><span class="nav-chevron" aria-hidden="true"><i data-lucide="chevron-down"></i></span>
+        <span>${title}</span><span class="nav-chevron" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
       </button>
       <div id="${panelId}" class="nav-panel" aria-hidden="true" hidden>
         <div class="nav-panel-heading"><span>${title}</span><small>${children.length} pilihan</small></div>
@@ -68,7 +68,7 @@ function renderMobileLevel(item, key) {
     const children = Array.isArray(item.children) ? item.children : [];
     const title = esc(item.title || 'Menu');
     return `<div class="mobile-level" id="mobile-navigation-panel-${key}" data-mobile-level="${key}" data-active="false" aria-hidden="true">
-    <button class="mobile-back" type="button" data-mobile-back aria-label="Kembali ke menu sebelumnya"><i data-lucide="arrow-left"></i> Kembali</button>
+    <button class="mobile-back" type="button" data-mobile-back aria-label="Kembali ke menu sebelumnya"><i class="fas fa-arrow-left"></i> Kembali</button>
     <p class="mobile-level-title">${title}</p>
     ${children
         .map((child, index) => {
@@ -77,8 +77,8 @@ function renderMobileLevel(item, key) {
             const childTitle = esc(child.title || 'Menu');
             const childKey = safe(child.id || `${key}-${index}`);
             if (hasChildren)
-                return `<button class="mobile-menu-trigger" type="button" data-mobile-trigger="${childKey}" aria-expanded="false" aria-controls="mobile-navigation-panel-${childKey}"><span>${childTitle}</span><span class="menu-arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span></button>`;
-            return `<a class="mobile-menu-link" href="${esc(menuUrl(child))}" data-spa-link${targetAttr(child)}><span>${childTitle}</span><span aria-hidden="true"><i data-lucide="arrow-up-right"></i></span></a>`;
+                return `<button class="mobile-menu-trigger" type="button" data-mobile-trigger="${childKey}" aria-expanded="false" aria-controls="mobile-navigation-panel-${childKey}"><span>${childTitle}</span><span class="menu-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span></button>`;
+            return `<a class="mobile-menu-link" href="${esc(menuUrl(child))}" data-spa-link${targetAttr(child)}><span>${childTitle}</span><span aria-hidden="true"><i class="fas fa-arrow-up-right"></i></span></a>`;
         })
         .join('')}
   </div>`;
@@ -105,8 +105,8 @@ export function hydratePlaygroundNavigation() {
             const title = esc(item.title || 'Menu');
             const key = safe(item.id || `root-${index}`);
             if (children.length)
-                return `<button class="mobile-menu-trigger" type="button" data-mobile-trigger="${key}" aria-expanded="false" aria-controls="mobile-navigation-panel-${key}"><span>${title}</span><span class="menu-arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span></button>`;
-            return `<a class="mobile-menu-link" href="${esc(menuUrl(item))}" data-spa-link${targetAttr(item)}><span>${title}</span><span aria-hidden="true"><i data-lucide="arrow-up-right"></i></span></a>`;
+                return `<button class="mobile-menu-trigger" type="button" data-mobile-trigger="${key}" aria-expanded="false" aria-controls="mobile-navigation-panel-${key}"><span>${title}</span><span class="menu-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span></button>`;
+            return `<a class="mobile-menu-link" href="${esc(menuUrl(item))}" data-spa-link${targetAttr(item)}><span>${title}</span><span aria-hidden="true"><i class="fas fa-arrow-up-right"></i></span></a>`;
         })
         .join('')}`;
 

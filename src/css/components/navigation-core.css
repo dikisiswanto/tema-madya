@@ -488,6 +488,29 @@
 
   /* Responsive visibility follows Tailwind's lg breakpoint.
    JS uses the same 64rem query so desktop submenu behavior and CSS never disagree. */
+
+  /* Responsive navigation dimensions formerly isolated in home-responsive.css. */
+
+  /* Responsive rules relocated from home-documents-contact.css. */
+
+  /* Responsive shell rules consolidated from institutional shell layer. */
+
+  .mobile-menu-link,
+  .mobile-menu-trigger,
+  .gallery-lightbox-trigger,
+  .gallery-lightbox-close,
+  .news-category-pills [data-news-category],
+  .nav-overflow-trigger {
+    @apply cursor-pointer;
+  }
+  .nav-overflow-panel {
+    width: min(38rem, 78vw);
+  }
+  .nav-overflow-panel .nav-panel-list {
+    @apply overflow-auto;
+    max-height: min(55vh, 32rem);
+  }
+
   @variant lg {
     .desktop-nav-wrap {
       @apply flex justify-end;
@@ -500,8 +523,6 @@
     .mobile-nav {
       @apply hidden;
     }
-  }
-  @variant lg {
     .site-topbar,
     .topbar-inner {
       min-height: 1.8rem;
@@ -527,7 +548,6 @@
     }
   }
 
-  /* Responsive navigation dimensions formerly isolated in home-responsive.css. */
   @variant xl {
     .desktop-nav-link,
     .desktop-nav-trigger,
@@ -573,11 +593,6 @@
     .madya-header-inner {
       min-height: 4.4rem;
     }
-  }
-
-  /* Responsive rules relocated from home-documents-contact.css. */
-
-  @variant max-lg {
     .nav-cta {
       @apply hidden;
     }
@@ -625,26 +640,9 @@
     }
   }
 
-  /* Responsive shell rules consolidated from institutional shell layer. */
   @variant max-sm {
     .site-topbar {
       @apply hidden;
     }
-  }
-
-  .mobile-menu-link,
-  .mobile-menu-trigger,
-  .gallery-lightbox-trigger,
-  .gallery-lightbox-close,
-  .news-category-pills [data-news-category],
-  .nav-overflow-trigger {
-    @apply cursor-pointer;
-  }
-  .nav-overflow-panel {
-    width: min(38rem, 78vw);
-  }
-  .nav-overflow-panel .nav-panel-list {
-    @apply overflow-auto;
-    max-height: min(55vh, 32rem);
   }
 }

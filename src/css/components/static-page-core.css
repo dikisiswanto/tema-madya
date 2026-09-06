@@ -49,7 +49,7 @@
     @apply mt-4;
   }
   .static-sidebar-card h2 {
-    @apply m-0 mb-4 font-display text-sm font-semibold leading-tight text-brand;
+    @apply m-0 mb-4;
   }
   .static-sidebar-links {
     @apply grid;
@@ -105,7 +105,7 @@
     @apply text-xs font-bold uppercase tracking-[.08em];
   }
   .static-help-card h2 {
-    @apply mt-1.5 font-display text-xl leading-tight text-brand;
+    @apply mt-1.5;
   }
   .static-help-card p:not(.eyebrow) {
     @apply mt-2 text-xs leading-6 text-muted;
@@ -118,7 +118,7 @@
     @apply rounded-lg border border-line bg-brand-deep p-5 text-white;
   }
   .static-newsletter-card h2 {
-    @apply mt-1.5 font-display text-xl leading-tight text-white;
+    @apply mt-1.5 text-white;
   }
   .static-newsletter-card p:not(.eyebrow) {
     @apply mt-2 text-xs leading-6 text-white/80;
@@ -134,6 +134,28 @@
   }
   .static-newsletter-card .button svg {
     @apply size-4;
+  }
+
+  .static-info-card .static-mission-copy,
+  .static-info-card > div:last-child > p {
+    @apply text-base;
+  }
+
+  @variant lg {
+    .static-sidebar-links a,
+    .static-sidebar-more,
+    .static-document-list strong,
+    .static-document-list small,
+    .static-help-card p:not(.eyebrow),
+    .static-newsletter-card p:not(.eyebrow) {
+      @apply text-xs;
+      line-height: 1.55;
+    }
+
+    .static-help-card .button,
+    .static-newsletter-card .button {
+      @apply text-xs;
+    }
   }
 
   @variant xl {
@@ -180,34 +202,9 @@
     .static-feature-image img {
       @apply aspect-[4/2.2];
     }
-  }
-
-  .static-info-card .static-mission-copy,
-  .static-info-card > div:last-child > p {
-    @apply text-base;
-  }
-
-  @variant max-md {
     .static-info-card .static-mission-copy,
     .static-info-card > div:last-child > p {
       @apply text-sm;
-    }
-  }
-
-  @variant lg {
-    .static-sidebar-links a,
-    .static-sidebar-more,
-    .static-document-list strong,
-    .static-document-list small,
-    .static-help-card p:not(.eyebrow),
-    .static-newsletter-card p:not(.eyebrow) {
-      @apply text-xs;
-      line-height: 1.55;
-    }
-
-    .static-help-card .button,
-    .static-newsletter-card .button {
-      @apply text-xs;
     }
   }
 }

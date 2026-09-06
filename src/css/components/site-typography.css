@@ -62,4 +62,27 @@
       @apply w-full justify-center;
     }
   }
+
+  /* Canonical sidebar widget typography shared by static, downloads and news pages. */
+  :where(
+    .static-sidebar-card,
+    .static-help-card,
+    .static-newsletter-card,
+    .news-side-card,
+    .sidebar-card,
+    .download-widget,
+    .download-newsletter-widget
+  ) > h2 {
+    @apply font-display text-sm font-semibold leading-5 text-brand;
+  }
+  :where(
+    .static-sidebar-links a,
+    .static-document-list strong,
+    .news-category-list a,
+    .popular-news-list strong,
+    .download-category-links a,
+    .download-widget-link
+  ) {
+    @apply font-sans text-sm font-normal leading-5;
+  }
 }

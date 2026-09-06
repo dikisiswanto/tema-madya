@@ -51,7 +51,7 @@ foreach (array_slice($configuredServiceLinks, 0, 4) as $service) {
     if ($label === '' || $url === '' || $url === '#') {
         continue;
     }
-    $serviceItems[] = ['icon' => 'arrow-up-right', 'label' => $label, 'desc' => 'Layanan dan informasi sekolah', 'url' => $url];
+    $serviceItems[] = ['icon' => 'fas fa-link', 'label' => $label, 'desc' => 'Layanan dan informasi sekolah', 'url' => $url];
 }
 if (!$serviceItems) {
     $serviceItems = [
@@ -74,6 +74,7 @@ $achievementItems = array_slice($achievementItems, 0, 3);
 $eventItems = array_slice($eventItems, 0, 4);
 $galleryItems = array_slice($galleryItems, 0, 6);
 $newsFeatured = $newsItems[0] ?? null;
+$newsSecondary = array_slice($newsItems, 1, 3);
 $heroTitle = trim((string) ($hero_title ?? ''));
 $heroTitle = $heroTitle !== '' ? $heroTitle : ('Selamat Datang di ' . ($site_name ?? 'Sekolah'));
 $heroTitleMarkup = esc($heroTitle);

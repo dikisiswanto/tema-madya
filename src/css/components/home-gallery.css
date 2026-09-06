@@ -52,6 +52,28 @@
   }
 
   /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
+
+  .gallery-home-grid {
+    @apply grid grid-cols-1 auto-rows-[10rem] gap-[0.65rem];
+  }
+  .gallery-home-item {
+    @apply relative m-0 overflow-hidden rounded-[0.7rem];
+  }
+  .gallery-home-item img {
+    @apply h-full w-full object-cover;
+    transition: transform 0.45s var(--ease-madya);
+  }
+  .gallery-home-item:hover img {
+    transform: scale(1.018);
+  }
+  .gallery-home-item figcaption {
+    @apply absolute text-white;
+    left: 0.7rem;
+    right: 0.7rem;
+    bottom: 0.65rem;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+  }
+
   @variant md {
     .gallery-home-grid-compact {
       @apply grid-cols-2;
@@ -59,15 +81,15 @@
     .testimonial-feature blockquote {
       @apply text-sm;
     }
+    .gallery-home-grid {
+      @apply grid-cols-2;
+    }
   }
 
   @variant lg {
     .testimonial-feature-grid {
       @apply grid-cols-2;
     }
-  }
-
-  @variant lg {
     .gallery-home-grid-compact {
       @apply grid-cols-4;
       grid-template-rows: 5.4rem;
@@ -93,6 +115,9 @@
       width: 1.7rem;
       height: 1.7rem;
     }
+    .gallery-home-grid {
+      @apply grid-cols-[1.2fr_0.8fr_0.8fr];
+    }
   }
 
   @variant max-lg {
@@ -115,42 +140,6 @@
       grid-template-rows: 6rem 6rem 6rem;
       gap: 0.35rem;
     }
-  }
-
-  .gallery-home-grid {
-    @apply grid grid-cols-1 auto-rows-[10rem] gap-[0.65rem];
-  }
-  .gallery-home-item {
-    @apply relative m-0 overflow-hidden rounded-[0.7rem];
-  }
-  .gallery-home-item img {
-    @apply h-full w-full object-cover;
-    transition: transform 0.45s var(--ease-madya);
-  }
-  .gallery-home-item:hover img {
-    transform: scale(1.018);
-  }
-  .gallery-home-item figcaption {
-    @apply absolute text-white;
-    left: 0.7rem;
-    right: 0.7rem;
-    bottom: 0.65rem;
-    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
-  }
-
-  @variant md {
-    .gallery-home-grid {
-      @apply grid-cols-2;
-    }
-  }
-
-  @variant lg {
-    .gallery-home-grid {
-      @apply grid-cols-[1.2fr_0.8fr_0.8fr];
-    }
-  }
-
-  @variant max-sm {
     .testimonial-feature {
       @apply min-h-56;
     }

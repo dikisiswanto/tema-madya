@@ -80,8 +80,8 @@
       transform 0.2s ease;
   }
   .article-nav-card:hover {
+    @apply shadow-soft;
     border-color: #b9c6d8;
-    box-shadow: var(--shadow-soft);
     transform: translateY(-1px);
   }
   .article-nav-card span {
@@ -163,7 +163,7 @@
   }
   .share-card h2,
   .sidebar-card h2 {
-    @apply m-0 mb-4 text-sm font-semibold leading-5 text-brand font-display;
+    @apply m-0 mb-4;
   }
   .share-actions {
     @apply grid grid-cols-2 gap-2;
@@ -284,83 +284,6 @@
     margin-top: 0.55rem;
   }
 
-  @variant xl {
-    .article-detail-layout {
-      grid-template-columns: minmax(0, 1fr) 17rem;
-    }
-    .article-header h1 {
-      font-size: clamp(2.35rem, 2.8vw, 2.8rem);
-    }
-  }
-  @variant max-lg {
-    .article-detail-layout {
-      grid-template-columns: 1fr;
-    }
-    .article-sidebar {
-      @apply static;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .article-newsletter {
-      grid-column: 1 / -1;
-    }
-  }
-  @variant md {
-    .article-related-grid {
-      @apply grid-cols-2;
-    }
-  }
-
-  @variant lg {
-    .article-related-grid {
-      @apply grid-cols-3;
-    }
-  }
-
-  @variant max-md {
-    .article-detail-section {
-      padding-block: 2.25rem 3.5rem;
-    }
-    .article-header h1 {
-      max-width: 20ch;
-      font-size: clamp(1.95rem, 9vw, 2.5rem);
-    }
-    .article-meta {
-      @apply text-xs;
-      gap: 0.45rem 1rem;
-    }
-    .article-cover img {
-      max-height: 22rem;
-    }
-    .article-nav {
-      grid-template-columns: 1fr;
-    }
-    .article-nav-next {
-      @apply text-left;
-    }
-    .article-nav-next span {
-      @apply justify-start;
-    }
-    .article-sidebar {
-      grid-template-columns: 1fr;
-    }
-    .article-newsletter {
-      grid-column: auto;
-    }
-  }
-  @variant max-md {
-    .comment-form-grid {
-      grid-template-columns: 1fr;
-    }
-    .comment-form-footer {
-      @apply items-start flex-col;
-    }
-    .comment-form-footer .button {
-      @apply w-full justify-center;
-    }
-  }
-
-  /* RC10.12.23 compatibility — discussion form and sidebar data utilities. */
-
   .comment-alert {
     @apply mb-4 rounded-lg border px-4 py-3 text-xs leading-5;
   }
@@ -462,14 +385,6 @@
   .article-archive-list b {
     @apply inline-grid min-w-6 place-items-center rounded-full bg-surface-alt px-1.5 py-0.5 text-xs font-bold text-brand;
   }
-  @variant max-sm {
-    .share-actions {
-      gap: 0.35rem;
-    }
-    .share-actions span {
-      @apply text-xs;
-    }
-  }
 
   .article-tags span {
     @apply inline-flex items-center rounded-full border-line text-xs;
@@ -478,7 +393,16 @@
     padding: 0.2rem 0.65rem;
   }
 
+  @variant md {
+    .article-related-grid {
+      @apply grid-cols-2;
+    }
+  }
+
   @variant lg {
+    .article-related-grid {
+      @apply grid-cols-3;
+    }
     .article-sidebar .share-actions a,
     .article-sidebar .share-actions button,
     .article-sidebar .sidebar-related-list strong,
@@ -490,6 +414,78 @@
     .article-tags a {
       @apply text-xs;
       line-height: 1.55;
+    }
+  }
+
+  @variant xl {
+    .article-detail-layout {
+      grid-template-columns: minmax(0, 1fr) 17rem;
+    }
+    .article-header h1 {
+      font-size: clamp(2.35rem, 2.8vw, 2.8rem);
+    }
+  }
+
+  @variant max-lg {
+    .article-detail-layout {
+      grid-template-columns: 1fr;
+    }
+    .article-sidebar {
+      @apply static;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .article-newsletter {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @variant max-md {
+    .article-detail-section {
+      padding-block: 2.25rem 3.5rem;
+    }
+    .article-header h1 {
+      max-width: 20ch;
+      font-size: clamp(1.95rem, 9vw, 2.5rem);
+    }
+    .article-meta {
+      @apply text-xs;
+      gap: 0.45rem 1rem;
+    }
+    .article-cover img {
+      max-height: 22rem;
+    }
+    .article-nav {
+      grid-template-columns: 1fr;
+    }
+    .article-nav-next {
+      @apply text-left;
+    }
+    .article-nav-next span {
+      @apply justify-start;
+    }
+    .article-sidebar {
+      grid-template-columns: 1fr;
+    }
+    .article-newsletter {
+      grid-column: auto;
+    }
+    .comment-form-grid {
+      grid-template-columns: 1fr;
+    }
+    .comment-form-footer {
+      @apply items-start flex-col;
+    }
+    .comment-form-footer .button {
+      @apply w-full justify-center;
+    }
+  }
+
+  @variant max-sm {
+    .share-actions {
+      gap: 0.35rem;
+    }
+    .share-actions span {
+      @apply text-xs;
     }
   }
 }

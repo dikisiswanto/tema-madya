@@ -111,8 +111,8 @@
     @apply mt-[0.2rem] text-xs text-muted;
   }
   .agenda-item > svg {
+    @apply text-accent;
     width: 0.82rem;
-    color: var(--color-accent);
   }
 
   /* Responsive variants co-located from home-responsive.css; cascade values preserved. */

@@ -131,9 +131,28 @@
     border: 1px solid #d5deeb;
     background: #f6f9fc;
   }
-  .document-file-type .icon-tabler {
-    width: 1.15rem;
-    height: 1.15rem;
+  .document-file-type .icon-tabler,
+  .document-file-type .theme-icon {
+    @apply size-[1.15rem];
+  }
+  .document-file-type-pdf {
+    @apply bg-red-50 text-red-600;
+  }
+  .document-file-type-doc,
+  .document-file-type-docx {
+    @apply bg-blue-50 text-blue-600;
+  }
+  .document-file-type-xls,
+  .document-file-type-xlsx {
+    @apply bg-emerald-50 text-emerald-600;
+  }
+  .document-file-type-ppt,
+  .document-file-type-pptx {
+    @apply bg-orange-50 text-orange-600;
+  }
+  .document-file-type-zip,
+  .document-file-type-rar {
+    @apply bg-violet-50 text-violet-600;
   }
   .document-file-type b {
     @apply text-xs;
@@ -177,10 +196,10 @@
   }
   .download-widget,
   .download-newsletter-widget {
-    @apply rounded-[0.8rem] border border-line bg-white p-4 shadow-[0_5px_16px_rgba(4,28,70,0.035)];
+    @apply rounded-xl border border-line bg-white p-4 shadow-[0_5px_16px_rgba(4,28,70,0.035)];
   }
   .download-widget h2 {
-    @apply m-0 mb-3 font-display text-sm font-semibold text-brand;
+    @apply m-0 mb-3;
   }
   .download-category-links {
     @apply grid;
@@ -306,6 +325,102 @@
     stroke-width: 1;
   }
 
+  /* --------------------------------------------------------------------------
+ * CMS rich-text content defaults
+ * User-authored article/page HTML is intentionally unclassed inside
+ * .article-prose. Keep one predictable editorial contract for PHP + SPA.
+ * -------------------------------------------------------------------------- */
+
+  /* Legacy SPA downloads composition. Kept here because native.js still emits these classes. */
+  .download-stat-grid {
+    @apply grid mb-4;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .download-stat {
+    @apply p-4 border-line rounded-xl;
+
+    background: #f8fafd;
+  }
+  .download-stat strong {
+    @apply block text-brand;
+  }
+  .download-stat span {
+    @apply text-muted;
+  }
+  .document-row {
+    @apply grid items-center border-line bg-white rounded-lg;
+
+    grid-template-columns: 3rem 1fr auto;
+    gap: 0.8rem;
+    padding: 0.8rem 0.9rem;
+  }
+  .document-row + .document-row {
+    margin-top: 0.55rem;
+  }
+  .document-type {
+    @apply grid font-extrabold text-brand rounded-md;
+
+    place-items: center;
+    width: 2.3rem;
+    height: 2.3rem;
+    background: #eef3f9;
+  }
+  .document-main strong {
+    @apply block text-brand;
+  }
+  .document-main small {
+    @apply block text-muted;
+    margin-top: 0.2rem;
+  }
+  .document-meta {
+    @apply whitespace-nowrap text-muted;
+  }
+
+  /* Canonical downloads page typography — 2026-08-31
+   The downloads surface is utility/information UI. Use Instrument Sans for
+   scanning and reserve Newsreader for editorial content elsewhere. */
+
+  :where(.downloads-page) {
+    @apply font-sans;
+  }
+
+  :where(.downloads-page) .download-stat strong,
+  :where(.downloads-page) .download-toolbar-reference h2,
+  :where(.downloads-page) .document-group-heading h2,
+  :where(.downloads-page) .document-main-reference > strong,
+  :where(.downloads-page) .download-widget h2,
+  :where(.downloads-page) .download-newsletter-widget h2,
+  :where(.downloads-page) .download-help-banner h2 {
+    @apply font-sans;
+  }
+
+  :where(.downloads-page) .download-stat strong {
+    font-weight: 750;
+    letter-spacing: -0.02em;
+  }
+
+  :where(.downloads-page) .download-toolbar-reference h2,
+  :where(.downloads-page) .document-group-heading h2,
+  :where(.downloads-page) .download-widget h2,
+  :where(.downloads-page) .download-newsletter-widget h2,
+  :where(.downloads-page) .download-help-banner h2 {
+    letter-spacing: -0.018em;
+  }
+
+  :where(.downloads-page) .document-main-reference > strong {
+    @apply font-bold;
+    letter-spacing: -0.01em;
+  }
+
+  /* Final homepage readability + fallback icon pass — 2026-08-31. */
+
+  @variant md {
+    .download-stat-grid-reference {
+      @apply grid-cols-2;
+    }
+  }
+
   @variant lg {
     .download-toolbar-reference h2 {
       @apply text-2xl;
@@ -340,9 +455,6 @@
       @apply text-xs;
       line-height: 1.55;
     }
-  }
-
-  @variant lg {
     :where(.downloads-page) .download-stat small,
     :where(.downloads-page) .download-toolbar-reference p,
     :where(.downloads-page) .document-group-heading > span,
@@ -399,15 +511,6 @@
     :where(.downloads-page) .download-rank {
       @apply text-xs;
     }
-  }
-
-  @variant md {
-    .download-stat-grid-reference {
-      @apply grid-cols-2;
-    }
-  }
-
-  @variant lg {
     .download-stat-grid-reference {
       @apply grid-cols-4;
     }
@@ -422,6 +525,7 @@
       grid-template-columns: 1fr;
     }
   }
+
   @variant max-lg {
     .download-content-grid {
       @apply grid-cols-1;
@@ -439,63 +543,9 @@
     .download-help-art {
       @apply hidden;
     }
-  }
-  @variant max-lg {
     .download-stat-grid {
       grid-template-columns: repeat(2, 1fr);
     }
-  }
-
-  /* --------------------------------------------------------------------------
- * CMS rich-text content defaults
- * User-authored article/page HTML is intentionally unclassed inside
- * .article-prose. Keep one predictable editorial contract for PHP + SPA.
- * -------------------------------------------------------------------------- */
-
-  /* Legacy SPA downloads composition. Kept here because native.js still emits these classes. */
-  .download-stat-grid {
-    @apply grid mb-4;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.65rem;
-  }
-  .download-stat {
-    @apply p-4 border-line rounded-xl;
-
-    background: #f8fafd;
-  }
-  .download-stat strong {
-    @apply block text-brand;
-  }
-  .download-stat span {
-    @apply text-muted;
-  }
-  .document-row {
-    @apply grid items-center border-line bg-white rounded-lg;
-
-    grid-template-columns: 3rem 1fr auto;
-    gap: 0.8rem;
-    padding: 0.8rem 0.9rem;
-  }
-  .document-row + .document-row {
-    margin-top: 0.55rem;
-  }
-  .document-type {
-    @apply grid font-extrabold text-brand rounded-md;
-
-    place-items: center;
-    width: 2.3rem;
-    height: 2.3rem;
-    background: #eef3f9;
-  }
-  .document-main strong {
-    @apply block text-brand;
-  }
-  .document-main small {
-    @apply block text-muted;
-    margin-top: 0.2rem;
-  }
-  .document-meta {
-    @apply whitespace-nowrap text-muted;
   }
 
   @variant max-sm {
@@ -525,8 +575,6 @@
     .download-help-banner .button {
       grid-column: auto;
     }
-  }
-  @variant max-sm {
     .download-stat-grid {
       grid-template-columns: 1fr 1fr;
     }
@@ -537,42 +585,4 @@
       @apply hidden;
     }
   }
-
-  /* Canonical downloads page typography — 2026-08-31
-   The downloads surface is utility/information UI. Use Instrument Sans for
-   scanning and reserve Newsreader for editorial content elsewhere. */
-
-  :where(.downloads-page) {
-    @apply font-sans;
-  }
-
-  :where(.downloads-page) .download-stat strong,
-  :where(.downloads-page) .download-toolbar-reference h2,
-  :where(.downloads-page) .document-group-heading h2,
-  :where(.downloads-page) .document-main-reference > strong,
-  :where(.downloads-page) .download-widget h2,
-  :where(.downloads-page) .download-newsletter-widget h2,
-  :where(.downloads-page) .download-help-banner h2 {
-    @apply font-sans;
-  }
-
-  :where(.downloads-page) .download-stat strong {
-    font-weight: 750;
-    letter-spacing: -0.02em;
-  }
-
-  :where(.downloads-page) .download-toolbar-reference h2,
-  :where(.downloads-page) .document-group-heading h2,
-  :where(.downloads-page) .download-widget h2,
-  :where(.downloads-page) .download-newsletter-widget h2,
-  :where(.downloads-page) .download-help-banner h2 {
-    letter-spacing: -0.018em;
-  }
-
-  :where(.downloads-page) .document-main-reference > strong {
-    @apply font-bold;
-    letter-spacing: -0.01em;
-  }
-
-  /* Final homepage readability + fallback icon pass — 2026-08-31. */
 }

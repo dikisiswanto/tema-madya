@@ -49,7 +49,7 @@
     background: var(--home-soft);
   }
   .contact-strip-grid {
-    @apply grid grid-cols-1 overflow-hidden rounded-lg bg-white;
+    @apply grid grid-cols-1 overflow-hidden rounded-xl bg-white;
     border: 1px solid var(--color-line);
   }
   .contact-strip-grid > div {
@@ -83,9 +83,26 @@
     @apply bg-brand-deep;
   }
 
+  /* ------------------------------------------------------------
+   Homepage — homepage.png reference lock
+   The supplied reference is 1024px wide. Desktop composition
+   remains active at 960px+ so the reference does not collapse.
+   ------------------------------------------------------------ */
+
+  /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
+
   @variant md {
     .contact-strip-grid {
       @apply grid-cols-2;
+    }
+    .contact-strip-grid {
+      @apply grid-cols-2;
+    }
+    .contact-strip-grid > div:nth-child(2n) {
+      border-right: 0;
+    }
+    .contact-strip-grid > div:nth-child(n + 3) {
+      border-top: 1px solid var(--color-line);
     }
   }
 
@@ -107,7 +124,7 @@
       padding: 0.45rem 0 0.55rem;
     }
     .contact-strip-grid {
-      @apply rounded-md;
+      @apply rounded-xl;
     }
     .contact-strip-grid > div {
       min-height: 3.45rem;
@@ -120,30 +137,6 @@
     .contact-strip-grid small {
       margin-top: 0.08rem;
     }
-  }
-
-  @variant max-md {
-    .contact-strip-grid > div {
-      border-right: 0;
-    }
-    .contact-strip-grid > div:not(:first-child) {
-      border-top: 1px solid var(--color-line);
-    }
-  }
-
-  @variant md {
-    .contact-strip-grid {
-      @apply grid-cols-2;
-    }
-    .contact-strip-grid > div:nth-child(2n) {
-      border-right: 0;
-    }
-    .contact-strip-grid > div:nth-child(n + 3) {
-      border-top: 1px solid var(--color-line);
-    }
-  }
-
-  @variant lg {
     .contact-strip-grid {
       @apply grid-cols-4;
     }
@@ -155,13 +148,22 @@
     }
   }
 
-  /* ------------------------------------------------------------
-   Homepage — homepage.png reference lock
-   The supplied reference is 1024px wide. Desktop composition
-   remains active at 960px+ so the reference does not collapse.
-   ------------------------------------------------------------ */
+  @variant xl {
+    :where(.spmb-home-banner) p:not(.section-kicker) {
+      @apply text-sm;
+      line-height: 1.6;
+    }
+  }
 
-  /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
+  @variant max-md {
+    .contact-strip-grid > div {
+      border-right: 0;
+    }
+    .contact-strip-grid > div:not(:first-child) {
+      border-top: 1px solid var(--color-line);
+    }
+  }
+
   @variant max-sm {
     .contact-strip-grid {
       @apply grid-cols-1;
@@ -177,13 +179,6 @@
     }
     .spmb-home-banner > img {
       width: 55%;
-    }
-  }
-
-  @variant xl {
-    :where(.spmb-home-banner) p:not(.section-kicker) {
-      @apply text-sm;
-      line-height: 1.6;
     }
   }
 }

@@ -60,7 +60,7 @@
     text-wrap: balance;
   }
   .hero-title-accent {
-    color: var(--color-accent);
+    @apply text-accent;
   }
   .home-hero-copy > .hero-lead {
     @apply text-base;

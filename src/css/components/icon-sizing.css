@@ -64,4 +64,16 @@
   .download-help-art .icon-tabler {
     @apply w-28 h-28;
   }
+
+  .download-stat-icon {
+    @apply text-accent;
+  }
+  .document-file-type .theme-icon,
+  .document-file-type .icon-tabler {
+    @apply text-current;
+  }
+  .contact-map-fallback,
+  .contact-map-link {
+    @apply text-accent;
+  }
 }

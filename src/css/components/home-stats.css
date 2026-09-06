@@ -4,7 +4,7 @@
   }
 
   .home-stat-grid {
-    @apply grid grid-cols-2 overflow-hidden rounded-lg bg-brand text-white;
+    @apply grid grid-cols-2 overflow-hidden rounded-xl bg-brand text-white;
   }
 
   .home-stat-item {
