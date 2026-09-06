@@ -4,23 +4,20 @@
       --site-accent-text: #965b00;
     }
   }
-
-  .madya-theme :where(.eyebrow, .section-kicker, .hero-kicker) {
+  body:where(.eyebrow, .section-kicker, .hero-kicker) {
     color: var(--color-accent-text);
   }
 
-  .madya-theme
-    :where(
-      .news-archive-list .madya-news-card h2 a:hover,
-      .news-category-list a:hover
-    ) {
+  body:where(
+    .news-archive-list .madya-news-card h2 a:hover,
+    .news-category-list a:hover
+  ) {
     color: var(--color-accent-text);
   }
 
   /* 960px+: one predictable minimum for metadata, labels and supporting copy. */
   @variant lg {
-    .madya-theme
-      :where(
+    body:where(
         small,
         .meta,
         .card-meta,
@@ -45,8 +42,7 @@
       line-height: 1.5;
     }
 
-    .madya-theme
-      :where(
+    body:where(
         .quick-service strong,
         .quick-service small,
         .home-stat-item span,
@@ -86,8 +82,7 @@
       line-height: 1.5;
     }
 
-    .madya-theme
-      :where(
+    body:where(
         .news-list-sidebar .news-side-card p,
         .news-list-sidebar .popular-news-list strong,
         .news-list-sidebar .popular-news-list small,
@@ -106,8 +101,7 @@
       line-height: 1.55;
     }
 
-    .madya-theme
-      :where(
+    body:where(
         .button,
         .text-link,
         .news-category-pills a,
@@ -123,23 +117,23 @@
       @apply text-xs;
     }
 
-    .madya-theme .news-archive-list .madya-news-card p {
+    .news-archive-list .madya-news-card p {
       @apply text-sm;
       line-height: 1.65;
     }
 
-    .madya-theme .news-archive-list .madya-news-card h2 {
+    .news-archive-list .madya-news-card h2 {
       font-size: clamp(1.35rem, 1.7vw, 1.65rem);
     }
 
-    .madya-theme .news-card-media .media-placeholder {
+    .news-card-media .media-placeholder {
       @apply w-full h-full;
       min-height: inherit;
       background: #eef2f5;
       color: #52627a;
     }
 
-    .madya-theme .news-archive-list .news-card-media .media-placeholder {
+    .news-archive-list .news-card-media .media-placeholder {
       @apply h-full;
       min-height: 9.75rem;
     }
@@ -214,51 +208,43 @@
    Sidebar utility copy should not fall below 0.8rem on large screens. */
 
   @variant lg {
-    .madya-theme .news-list-sidebar .news-category-list a,
-    .madya-theme .news-list-sidebar .popular-news-list strong,
-    .madya-theme .news-list-sidebar .popular-news-list small,
-    .madya-theme .news-list-sidebar .side-card-more,
-    .madya-theme .news-list-sidebar .news-sidebar-search input,
-    .madya-theme .news-list-sidebar .news-side-card p,
-    .madya-theme .news-list-sidebar .article-sidebar-tag {
+    .news-list-sidebar .news-category-list a,
+    .news-list-sidebar .popular-news-list strong,
+    .news-list-sidebar .popular-news-list small,
+    .news-list-sidebar .side-card-more,
+    .news-list-sidebar .news-sidebar-search input,
+    .news-list-sidebar .news-side-card p,
+    .news-list-sidebar .article-sidebar-tag {
       @apply text-xs;
       line-height: 1.55;
     }
 
-    .madya-theme .news-list-sidebar .news-category-list b,
-    .madya-theme
-      .news-list-sidebar
-      .popular-news-list
-      > a:not(.side-card-more)
-      > b {
+    .news-list-sidebar .news-category-list b,
+    .news-list-sidebar .popular-news-list > a:not(.side-card-more) > b {
       @apply text-xs;
     }
 
-    .madya-theme .article-sidebar .share-actions a,
-    .madya-theme .article-sidebar .share-actions button,
-    .madya-theme .article-sidebar .sidebar-related-list strong,
-    .madya-theme .article-sidebar .sidebar-related-list small,
-    .madya-theme .article-sidebar .sidebar-category-list a,
-    .madya-theme .article-sidebar .sidebar-more {
+    .article-sidebar .share-actions a,
+    .article-sidebar .share-actions button,
+    .article-sidebar .sidebar-related-list strong,
+    .article-sidebar .sidebar-related-list small,
+    .article-sidebar .sidebar-category-list a,
+    .article-sidebar .sidebar-more {
       @apply text-xs;
       line-height: 1.55;
     }
 
-    .madya-theme .article-sidebar .sidebar-category-list b {
+    .article-sidebar .sidebar-category-list b {
       @apply text-xs;
     }
 
-    .madya-theme .download-sidebar-reference .download-category-links a,
-    .madya-theme .download-sidebar-reference .download-category-links b,
-    .madya-theme .download-sidebar-reference .download-popular-list strong,
-    .madya-theme .download-sidebar-reference .download-popular-list small,
-    .madya-theme .download-sidebar-reference .download-widget-link,
-    .madya-theme
-      .download-sidebar-reference
-      .download-newsletter-widget
-      > p:not(.eyebrow),
-    .madya-theme
-      .download-sidebar-reference
+    .download-sidebar-reference .download-category-links a,
+    .download-sidebar-reference .download-category-links b,
+    .download-sidebar-reference .download-popular-list strong,
+    .download-sidebar-reference .download-popular-list small,
+    .download-sidebar-reference .download-widget-link,
+    .download-sidebar-reference .download-newsletter-widget > p:not(.eyebrow),
+    .download-sidebar-reference
       .download-newsletter-widget
       .newsletter-form
       input {
@@ -266,45 +252,41 @@
       line-height: 1.55;
     }
 
-    .madya-theme .download-sidebar-reference .download-rank {
+    .download-sidebar-reference .download-rank {
       @apply text-xs;
     }
 
-    .madya-theme .static-page-sidebar .static-sidebar-links a,
-    .madya-theme .static-page-sidebar .static-sidebar-more,
-    .madya-theme .static-page-sidebar .static-help-card p:not(.eyebrow),
-    .madya-theme .static-page-sidebar .static-newsletter-card p:not(.eyebrow),
-    .madya-theme .static-page-sidebar .static-newsletter-card input,
-    .madya-theme .static-page-sidebar .static-document-list strong,
-    .madya-theme .static-page-sidebar .static-document-list small {
+    .static-page-sidebar .static-sidebar-links a,
+    .static-page-sidebar .static-sidebar-more,
+    .static-page-sidebar .static-help-card p:not(.eyebrow),
+    .static-page-sidebar .static-newsletter-card p:not(.eyebrow),
+    .static-page-sidebar .static-newsletter-card input,
+    .static-page-sidebar .static-document-list strong,
+    .static-page-sidebar .static-document-list small {
       @apply text-xs;
       line-height: 1.55;
     }
 
-    .madya-theme .static-page-sidebar .static-help-card .button,
-    .madya-theme .static-page-sidebar .static-newsletter-card .button {
+    .static-page-sidebar .static-help-card .button,
+    .static-page-sidebar .static-newsletter-card .button {
       @apply text-xs;
     }
 
-    .madya-theme .rich-sidebar-nav a,
-    .madya-theme .rich-sidebar-nav a small {
-      @apply text-xs;
-      line-height: 1.5;
-    }
-
-    .madya-theme .document-main small,
-    .madya-theme .document-meta,
-    .madya-theme .document-type {
+    .rich-sidebar-nav a,
+    .rich-sidebar-nav a small {
       @apply text-xs;
       line-height: 1.5;
     }
 
-    .madya-theme .document-download-button {
+    .document-main small,
+    .document-meta,
+    .document-type {
       @apply text-xs;
+      line-height: 1.5;
     }
 
-    .madya-theme .article-tags span,
-    .madya-theme .article-tags a {
+    .article-tags span,
+    .article-tags a {
       @apply text-xs;
       line-height: 1.5;
     }
@@ -313,97 +295,93 @@
   /* Final readability + component alignment pass -------------------------------- */
 
   /* Sidebar headings are interface labels, not editorial headlines. */
-  .madya-theme .news-side-card h2,
-  .madya-theme .news-newsletter-card h2,
-  .madya-theme .share-card h2,
-  .madya-theme .sidebar-card h2,
-  .madya-theme .download-widget h2,
-  .madya-theme .download-newsletter-widget h2,
-  .madya-theme .static-sidebar-card h2,
-  .madya-theme .static-help-card h2,
-  .madya-theme .static-newsletter-card h2 {
+  .news-side-card h2,
+  .news-newsletter-card h2,
+  .share-card h2,
+  .sidebar-card h2,
+  .download-widget h2,
+  .download-newsletter-widget h2,
+  .static-sidebar-card h2,
+  .static-help-card h2,
+  .static-newsletter-card h2 {
     @apply font-sans;
     letter-spacing: -0.012em;
   }
 
-  .madya-theme .article-sidebar-tags a,
-  .madya-theme .news-list-sidebar .article-sidebar-tags a {
+  .article-sidebar-tags a,
+  .news-list-sidebar .article-sidebar-tags a {
     @apply min-h-8 text-xs;
     padding-inline: 0.75rem;
     line-height: 1.4;
   }
 
-  .madya-theme .download-toolbar-reference p,
-  .madya-theme .document-group-reference .document-group-heading > span,
-  .madya-theme .document-main-reference > small,
-  .madya-theme .document-meta-reference,
-  .madya-theme .download-category-links a,
-  .madya-theme .download-category-links b,
-  .madya-theme .download-popular-list strong,
-  .madya-theme .download-popular-list small,
-  .madya-theme .download-widget-link {
+  .download-toolbar-reference p,
+  .document-group-reference .document-group-heading > span,
+  .document-main-reference > small,
+  .document-meta-reference,
+  .download-category-links a,
+  .download-category-links b,
+  .download-popular-list strong,
+  .download-popular-list small,
+  .download-widget-link {
     @apply text-xs;
     line-height: 1.55;
   }
 
-  .madya-theme .document-main-reference > strong {
+  .document-main-reference > strong {
     @apply font-sans text-base font-bold;
     line-height: 1.4;
   }
 
-  .madya-theme .document-download-button {
-    @apply text-xs;
-  }
-
-  .madya-theme .static-sidebar-card h2,
-  .madya-theme .download-widget h2,
-  .madya-theme .share-card h2,
-  .madya-theme .sidebar-card h2,
-  .madya-theme .news-side-card h2 {
+  .static-sidebar-card h2,
+  .download-widget h2,
+  .share-card h2,
+  .sidebar-card h2,
+  .news-side-card h2 {
     @apply text-base font-bold;
     line-height: 1.4;
   }
 
-  .madya-theme .static-sidebar-links a,
-  .madya-theme .static-sidebar-more,
-  .madya-theme .static-document-list strong,
-  .madya-theme .static-document-list small,
-  .madya-theme .static-help-card p:not(.eyebrow),
-  .madya-theme .static-newsletter-card p:not(.eyebrow) {
+  .static-sidebar-links a,
+  .static-sidebar-more,
+  .static-document-list strong,
+  .static-document-list small,
+  .static-help-card p:not(.eyebrow),
+  .static-newsletter-card p:not(.eyebrow) {
     @apply text-xs;
     line-height: 1.55;
   }
 
-  .madya-theme .static-help-card h2,
-  .madya-theme .static-newsletter-card h2 {
+  .static-help-card h2,
+  .static-newsletter-card h2 {
     @apply font-sans text-lg font-bold;
     line-height: 1.35;
   }
 
   /* The PHP contract already emits the combined classes; keep the icon/media
      surface as one component rather than two unrelated wrappers. */
-  .madya-theme .program-showcase-media.program-showcase-icon {
+  .program-showcase-media.program-showcase-icon {
     @apply relative;
   }
 
   /* On compact screens each principal fact gets its own readable row. */
   @variant max-md {
-    .madya-theme .principal-facts {
+    .principal-facts {
       @apply gap-2;
       grid-template-columns: 1fr;
     }
 
-    .madya-theme .principal-facts > div {
+    .principal-facts > div {
       @apply min-h-11;
       padding: 0.65rem 0.7rem;
     }
 
-    .madya-theme .principal-facts b {
+    .principal-facts b {
       @apply text-xs;
       line-height: 1.35;
     }
 
-    .madya-theme .principal-facts span {
+    .principal-facts span {
       @apply text-xs;
       line-height: 1.4;
     }

@@ -106,7 +106,7 @@
     @apply size-4;
   }
   .news-newsletter-card {
-    @apply relative min-h-60 overflow-hidden rounded-lg bg-brand-deep p-5 text-white;
+    @apply relative min-h-60 overflow-hidden rounded-lg border border-line bg-brand-deep p-5 text-white;
   }
   .news-newsletter-form .icon {
     @apply size-4;

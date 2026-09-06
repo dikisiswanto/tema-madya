@@ -44,10 +44,10 @@
     @apply mt-4 mb-0 font-display text-base font-semibold leading-tight text-brand;
   }
   .rich-program-card p {
-    @apply mt-2 text-xs leading-6 text-muted;
+    @apply mt-2 text-sm leading-6 text-muted;
   }
   .rich-program-card .text-link {
-    @apply mt-5 inline-flex text-xs;
+    @apply mt-5 inline-flex text-sm;
   }
   .rich-program-secondary {
     @apply mt-8;
@@ -62,10 +62,10 @@
     @apply m-0 font-display text-sm font-semibold text-brand;
   }
   .rich-program-row p {
-    @apply mt-1 text-xs leading-5 text-muted;
+    @apply mt-1 text-sm leading-5 text-muted;
   }
   .rich-program-row .text-link {
-    @apply text-xs;
+    @apply text-sm;
   }
   .identity-table {
     @apply mt-6 overflow-hidden rounded-md border border-line bg-white;
@@ -74,7 +74,7 @@
     @apply m-0 border-b border-line px-4 py-3 font-display text-sm text-brand;
   }
   .identity-table > .identity-row-legacy {
-    @apply grid grid-cols-[7rem_minmax(0,1fr)] gap-3 border-b border-line px-4 py-2 text-xs;
+    @apply grid grid-cols-[7rem_minmax(0,1fr)] gap-3 border-b border-line px-4 py-2 text-sm;
   }
   .identity-table > .identity-row-legacy:last-child {
     @apply border-b-0;
@@ -95,7 +95,7 @@
   .rich-filters button,
   .rich-selects select,
   .rich-month {
-    @apply min-h-8 rounded border border-line bg-white px-3 text-xs font-semibold text-muted;
+    @apply min-h-8 rounded border border-line bg-white px-3 text-sm font-semibold text-muted;
   }
   .rich-filters button.is-active,
   .rich-filters button:hover {
@@ -117,10 +117,10 @@
     @apply p-3;
   }
   .rich-person-card strong {
-    @apply block text-xs font-bold text-brand;
+    @apply block text-sm font-bold text-brand;
   }
   .rich-person-card span {
-    @apply mt-1 block text-xs text-muted;
+    @apply mt-1 block text-sm text-muted;
   }
   .rich-achievement-grid {
     @apply grid gap-3 md:grid-cols-3;
@@ -135,16 +135,16 @@
     @apply p-3;
   }
   .rich-achievement-card .meta {
-    @apply text-xs font-bold uppercase tracking-[.08em] text-muted;
+    @apply text-sm font-bold uppercase tracking-[.08em] text-muted;
   }
   .rich-achievement-card h2 {
     @apply mt-2 mb-0 font-display text-base leading-tight text-brand;
   }
   .rich-achievement-card p {
-    @apply mt-2 text-xs leading-5 text-muted;
+    @apply mt-2 text-sm leading-5 text-muted;
   }
   .rich-achievement-card small {
-    @apply mt-2 block text-xs font-semibold text-accent;
+    @apply mt-2 block text-sm font-semibold text-accent;
   }
 
   .rich-event-list {
@@ -160,16 +160,16 @@
     @apply font-display text-base leading-none;
   }
   .rich-event-row time span {
-    @apply mt-0.5 text-xs font-bold text-accent;
+    @apply mt-0.5 text-sm font-bold text-accent;
   }
   .rich-event-row h2 {
     @apply m-0 font-display text-sm font-semibold text-brand;
   }
   .rich-event-row p {
-    @apply mt-1 text-xs leading-5 text-muted;
+    @apply mt-1 text-sm leading-5 text-muted;
   }
   .rich-event-tag {
-    @apply rounded bg-brand-soft px-2 py-1 text-xs font-semibold text-brand;
+    @apply rounded bg-brand-soft px-2 py-1 text-sm font-semibold text-brand;
   }
 
   .rich-gallery-grid {
@@ -185,7 +185,7 @@
     @apply scale-[1.025];
   }
   .rich-gallery-item figcaption {
-    @apply absolute inset-x-2 bottom-2 rounded bg-white/90 px-2 py-1 text-xs text-ink;
+    @apply absolute inset-x-2 bottom-2 rounded bg-white/90 px-2 py-1 text-sm text-ink;
   }
 
   .rich-testimonial-grid {
@@ -204,10 +204,10 @@
     @apply size-9 rounded-full object-cover;
   }
   .rich-testimonial strong {
-    @apply block text-xs text-brand;
+    @apply block text-sm text-brand;
   }
   .rich-testimonial small {
-    @apply mt-0.5 block text-xs text-muted;
+    @apply mt-0.5 block text-sm text-muted;
   }
 
   .rich-faq-layout {
@@ -217,7 +217,7 @@
     @apply h-fit rounded-md border border-line bg-white p-1;
   }
   .rich-faq-nav button {
-    @apply flex w-full items-center justify-between rounded px-3 py-2 text-left text-xs text-muted;
+    @apply flex w-full items-center justify-between rounded px-3 py-2 text-left text-sm text-muted;
   }
   .rich-faq-nav button.is-active,
   .rich-faq-nav button:hover {
@@ -233,7 +233,7 @@
     @apply border-b border-line last:border-b-0;
   }
   .rich-faq-list summary {
-    @apply flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 font-display text-xs font-semibold text-brand;
+    @apply flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 font-display text-sm font-semibold text-brand;
   }
   .rich-faq-list summary::-webkit-details-marker {
     @apply hidden;
@@ -245,7 +245,7 @@
     @apply rotate-45;
   }
   .rich-faq-list details p {
-    @apply m-0 px-4 pb-4 text-xs leading-6 text-muted;
+    @apply m-0 px-4 pb-4 text-sm leading-6 text-muted;
   }
   .rich-help {
     @apply mt-5 flex flex-wrap items-center gap-3 rounded-md bg-brand-soft p-4;
@@ -260,10 +260,10 @@
     @apply min-w-0 flex-1;
   }
   .rich-help strong {
-    @apply block text-xs text-brand;
+    @apply block text-sm text-brand;
   }
   .rich-help small {
-    @apply mt-1 block text-xs text-muted;
+    @apply mt-1 block text-sm text-muted;
   }
   .rich-pager button.is-active,
   .rich-pager button:hover {
@@ -315,10 +315,10 @@
     @apply mt-3 text-base;
   }
   .rich-program-card p {
-    @apply mt-2 text-xs leading-6;
+    @apply mt-2 text-sm leading-6;
   }
   .rich-program-card .text-link {
-    @apply mt-4 text-xs;
+    @apply mt-4 text-sm;
   }
   .rich-card-icon {
     @apply size-8 rounded-md;
@@ -336,10 +336,10 @@
     @apply text-sm;
   }
   .rich-program-row p {
-    @apply text-xs leading-5;
+    @apply text-sm leading-5;
   }
   .rich-program-row .text-link {
-    @apply text-xs;
+    @apply text-sm;
   }
   .identity-table {
     @apply mt-5 rounded-lg;
@@ -348,7 +348,7 @@
     @apply px-4 py-2.5 text-sm;
   }
   .identity-table > .identity-row-legacy {
-    @apply py-1.5 text-xs;
+    @apply py-1.5 text-sm;
   }
 
   .rich-toolbar {
@@ -360,7 +360,7 @@
   .rich-filters button,
   .rich-selects select,
   .rich-month {
-    @apply min-h-9 rounded-md px-3 text-xs;
+    @apply min-h-9 rounded-md px-3 text-sm;
   }
 
   .rich-people-grid {
@@ -376,10 +376,10 @@
     @apply p-2.5;
   }
   .rich-person-card strong {
-    @apply text-xs;
+    @apply text-sm;
   }
   .rich-person-card span {
-    @apply text-xs;
+    @apply text-sm;
   }
 
   .rich-achievement-grid {
@@ -395,16 +395,16 @@
     @apply p-3.5;
   }
   .rich-achievement-card .meta {
-    @apply text-xs;
+    @apply text-sm;
   }
   .rich-achievement-card h2 {
     @apply text-base;
   }
   .rich-achievement-card p {
-    @apply text-xs leading-6;
+    @apply text-sm leading-6;
   }
   .rich-achievement-card small {
-    @apply text-xs;
+    @apply text-sm;
   }
 
   .rich-event-list {
@@ -420,18 +420,15 @@
     @apply text-base;
   }
   .rich-event-row time span {
-    @apply text-xs;
+    @apply text-sm;
   }
   .rich-event-row h2 {
     @apply text-sm;
   }
   .rich-event-row p {
-    @apply text-xs leading-5;
+    @apply text-sm leading-5;
   }
 
-  /* The supplied rich-section reference uses a calm 4-column gallery.
-     Avoid the previous 12-column span arithmetic, which left irregular gaps
-     when the CMS returned fewer than eight items. */
   .rich-gallery-grid {
     @apply grid grid-cols-2 gap-2 md:grid-cols-4 md:grid-rows-2;
   }
@@ -450,7 +447,7 @@
     @apply aspect-[4/3] object-cover;
   }
   .rich-gallery-item figcaption {
-    @apply text-xs;
+    @apply text-sm;
   }
 
   .rich-testimonial-grid {
@@ -463,10 +460,10 @@
     @apply text-base leading-[1.45];
   }
   .rich-testimonial strong {
-    @apply text-xs;
+    @apply text-sm;
   }
   .rich-testimonial small {
-    @apply text-xs;
+    @apply text-sm;
   }
 
   .rich-faq-layout {
@@ -476,7 +473,7 @@
     @apply rounded-lg;
   }
   .rich-faq-nav button {
-    @apply text-xs;
+    @apply text-sm;
   }
   .rich-faq-list {
     @apply rounded-lg;
@@ -485,7 +482,7 @@
     @apply px-4 py-3.5 text-sm;
   }
   .rich-faq-list details p {
-    @apply text-xs leading-6;
+    @apply text-sm leading-6;
   }
   .rich-help {
     @apply rounded-lg p-3.5;
@@ -521,17 +518,17 @@
       @apply text-base;
     }
     .rich-main .rich-sidebar-nav a {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .rich-sidebar-nav a small {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .rich-program-card p,
     .rich-main .identity-copy > p,
     .rich-main .rich-achievement-card p,
     .rich-main .rich-event-row p,
     .rich-main .rich-faq-list details p {
-      @apply text-xs leading-6;
+      @apply text-sm leading-6;
     }
     .rich-main .rich-achievement-card h2 {
       @apply text-base;
@@ -540,34 +537,31 @@
       @apply text-sm;
     }
     .rich-main .rich-event-tag {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .rich-gallery-item figcaption {
-      @apply text-xs leading-5;
+      @apply text-sm leading-5;
     }
     .rich-main .rich-testimonial blockquote {
       @apply text-lg;
     }
     .rich-main .rich-testimonial strong {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .rich-testimonial small {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .rich-faq-nav button {
-      @apply text-xs;
-    }
-    .rich-main .rich-faq-list summary {
       @apply text-sm;
     }
     .rich-main .rich-help strong {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .rich-help small {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .rich-pager button {
-      @apply size-8 text-xs;
+      @apply size-8 text-sm;
     }
   }
 
@@ -577,7 +571,7 @@
     .rich-main .rich-achievement-card p,
     .rich-main .rich-event-row p,
     .rich-main .rich-faq-list details p {
-      @apply text-xs leading-5;
+      @apply text-sm leading-5;
     }
     .rich-main .rich-achievement-card h2 {
       @apply text-base;
@@ -586,7 +580,7 @@
       @apply text-sm;
     }
     .rich-main .rich-faq-list summary {
-      @apply text-xs;
+      @apply text-sm;
     }
   }
 
@@ -608,29 +602,29 @@
     @apply text-lg leading-tight;
   }
   .rich-program-card p {
-    @apply text-xs leading-6;
+    @apply text-sm leading-6;
   }
   .rich-program-card .text-link {
-    @apply mt-4 min-h-9 px-1 text-xs leading-5;
+    @apply mt-4 min-h-9 px-1 text-sm leading-5;
   }
 
   .rich-program-row h3 {
     @apply text-base leading-tight;
   }
   .rich-program-row p {
-    @apply text-xs leading-5;
+    @apply text-sm leading-5;
   }
   .rich-program-row .text-link {
-    @apply min-h-9 px-1 text-xs leading-5;
+    @apply min-h-9 px-1 text-sm leading-5;
   }
   .rich-achievement-card h2 {
     @apply text-base leading-tight;
   }
   .rich-achievement-card p {
-    @apply text-xs leading-6;
+    @apply text-sm leading-6;
   }
   .rich-event-row p {
-    @apply text-xs leading-5;
+    @apply text-sm leading-5;
   }
   .rich-event-row time b {
     @apply text-base;
@@ -640,24 +634,24 @@
   }
 
   .rich-gallery-item figcaption {
-    @apply px-2.5 py-1.5 text-xs leading-5;
+    @apply px-2.5 py-1.5 text-sm leading-5;
   }
 
   .rich-faq-nav button {
-    @apply min-h-9 text-xs leading-5;
+    @apply min-h-9 text-sm leading-5;
   }
   .rich-faq-list summary {
     @apply min-h-12 text-sm leading-5;
   }
   .rich-faq-list details p {
-    @apply text-xs leading-6;
+    @apply text-sm leading-6;
   }
   .rich-help strong {
-    @apply text-xs leading-5;
+    @apply text-sm leading-5;
   }
 
   .rich-main .text-link {
-    @apply inline-flex min-h-9 items-center gap-2 rounded-sm px-1.5 text-xs font-semibold leading-5;
+    @apply inline-flex min-h-9 items-center gap-2 rounded-sm px-1.5 text-sm font-semibold leading-5;
   }
   .rich-main .text-link svg {
     @apply size-4 shrink-0;
@@ -668,7 +662,7 @@
   }
 
   .rich-main .button {
-    @apply min-h-10 gap-2 px-4 py-2 text-xs leading-5;
+    @apply min-h-10 gap-2 px-4 py-2 text-sm leading-5;
   }
   .rich-main .button svg {
     @apply size-4 shrink-0;
@@ -676,58 +670,58 @@
 
   @variant xl {
     .rich-program-card p {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-program-card .text-link {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-program-row h3 {
       @apply text-base;
     }
     .rich-program-row p {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-program-row .text-link {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-achievement-card .meta {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-achievement-card h2 {
       @apply text-base;
     }
     .rich-achievement-card p {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-event-row p {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-gallery-item figcaption {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-testimonial blockquote {
       @apply text-lg;
     }
     .rich-testimonial strong {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-testimonial small {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-faq-nav button {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-faq-list details p {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-main .text-link {
-      @apply min-h-10 text-xs;
+      @apply min-h-10 text-sm;
     }
     .rich-main .text-link svg {
       @apply size-[1.05rem];
     }
     .rich-main .button {
-      @apply min-h-11 text-xs;
+      @apply min-h-11 text-sm;
     }
   }
 
@@ -736,31 +730,31 @@
       @apply text-lg;
     }
     .rich-program-card p {
-      @apply text-xs leading-5;
+      @apply text-sm leading-5;
     }
     .rich-program-card .text-link {
-      @apply min-h-9 text-xs;
+      @apply min-h-9 text-sm;
     }
     .rich-program-row h3 {
       @apply text-sm;
     }
     .rich-program-row p {
-      @apply text-xs leading-5;
+      @apply text-sm leading-5;
     }
     .rich-program-row .text-link {
-      @apply min-h-9 text-xs;
+      @apply min-h-9 text-sm;
     }
     .rich-achievement-card h2 {
       @apply text-base;
     }
     .rich-achievement-card p {
-      @apply text-xs leading-5;
+      @apply text-sm leading-5;
     }
     .rich-event-row h2 {
       @apply text-sm;
     }
     .rich-event-row p {
-      @apply text-xs leading-5;
+      @apply text-sm leading-5;
     }
     .rich-event-tag {
       @apply min-h-7;
@@ -769,22 +763,22 @@
       @apply text-base;
     }
     .rich-faq-nav button {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-faq-list summary {
-      @apply text-xs;
+      @apply text-sm;
     }
     .rich-faq-list details p {
-      @apply text-xs leading-5;
+      @apply text-sm leading-5;
     }
     .rich-main .text-link {
-      @apply min-h-9 text-xs;
+      @apply min-h-9 text-sm;
     }
     .rich-main .text-link svg {
       @apply size-4;
     }
     .rich-main .button {
-      @apply min-h-10 px-3 text-xs;
+      @apply min-h-10 px-3 text-sm;
     }
   }
 

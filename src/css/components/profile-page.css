@@ -29,9 +29,6 @@
   .profile-main .static-info-card p {
     @apply mt-1.5 text-xs leading-6 text-muted;
   }
-  .profile-main .static-mission-copy p {
-    @apply text-xs leading-6 text-muted;
-  }
   .profile-value-grid {
     @apply grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5;
   }

@@ -87,7 +87,7 @@
   }
 
   .static-help-card {
-    @apply relative overflow-hidden rounded-lg bg-brand-soft p-5;
+    @apply relative overflow-hidden rounded-lg border border-line bg-brand-soft p-5;
   }
   .static-help-card > div {
     @apply relative z-10 max-w-[18rem];
@@ -110,7 +110,7 @@
   }
 
   .static-newsletter-card {
-    @apply rounded-lg bg-brand-deep p-5 text-white;
+    @apply rounded-lg border border-line bg-brand-deep p-5 text-white;
   }
   .static-newsletter-card h2 {
     @apply mt-1.5 font-display text-xl leading-tight text-white;

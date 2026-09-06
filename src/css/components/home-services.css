@@ -52,10 +52,8 @@
       @apply mt-0;
     }
     .quick-service-grid {
-      @apply p-0 rounded-none;
+      @apply p-0 rounded-none shadow-none border-0;
       grid-template-columns: repeat(6, minmax(0, 1fr));
-      border: 0;
-      box-shadow: none;
     }
     .quick-service {
       min-height: 4.95rem;
@@ -109,12 +107,13 @@
 
   @variant max-md {
     .quick-service-grid {
+      @apply bg-white shadow-sm border border-line rounded-lg;
       grid-template-columns: repeat(2, 1fr);
     }
     .quick-service:nth-child(2n) {
       border-right: 0;
     }
-    .quick-service:nth-child(n + 3) {
+    .quick-service:nth-child(n + 4) {
       border-top: 1px solid var(--color-line);
     }
   }
@@ -122,12 +121,12 @@
   /* Responsive rules relocated from home-documents-contact.css. */
   @variant max-lg {
     .quick-service-grid {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(1, 1fr);
     }
     .quick-service:nth-child(2n) {
       border-right: 0;
     }
-    .quick-service:nth-child(n + 3) {
+    .quick-service:nth-child(n + 4) {
       border-top: 1px solid var(--color-line);
     }
   }
@@ -138,7 +137,7 @@
     .quick-service {
       border-right: 0;
     }
-    .quick-service:nth-child(n + 2) {
+    .quick-service:nth-child(n + 4) {
       border-top: 1px solid var(--color-line);
     }
   }

@@ -70,8 +70,4 @@
     @apply block h-full w-full object-cover;
   }
 
-  /* CMS icon contract -------------------------------------------------------
-   Sekolahku stores configurable icon values as Font Awesome classes and,
-   for extracurriculars, a per-item hex color. Keep FA and bundled SVG
-   icons visually equivalent while preserving the administrator's color. */
 }

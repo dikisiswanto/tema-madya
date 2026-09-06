@@ -1,25 +1,18 @@
 @layer components {
-  /* ------------------------------------------------------------
-   Contact + Downloads — reference parity pass
-   Baseline: contact.png / download.png
-   ------------------------------------------------------------ */
   .contact-overlap-section {
     @apply pt-0;
   }
   .contact-summary-four {
-    @apply relative grid gap-0 rounded-2xl overflow-hidden border-line bg-white;
+    @apply relative grid gap-0 rounded-2xl overflow-hidden border-line bg-white max-w-full;
     z-index: 3;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     margin-top: -1.8rem;
     box-shadow: 0 14px 34px rgba(4, 28, 70, 0.08);
   }
   .contact-summary-four .contact-summary-item {
-    @apply flex items-center gap-3 border-r border-line bg-white;
+    @apply flex items-center gap-3 border border-line bg-white max-w-full;
     min-height: 7.1rem;
     padding: 1rem 1.1rem;
-  }
-  .contact-summary-four .contact-summary-item:last-child {
-    border-right: 0;
   }
   .contact-summary-icon {
     @apply grid rounded-full text-brand;
@@ -321,7 +314,6 @@
     opacity: 0.45;
   }
 
-  /* Legacy SPA contact composition. Kept here because native.js still emits these classes. */
   .contact-summary {
     @apply grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -372,15 +364,12 @@
 
   /* Mobile/compact shell treatment retained from the former compatibility layer. */
   .contact-summary-four {
-    @apply rounded-none overflow-visible;
-    margin-top: -1.2rem;
-    border: 0;
-    background: transparent;
-    box-shadow: none;
+    @apply rounded-none overflow-visible shadow-none border-0 bg-transparent;
+    margin-top: -1rem;
   }
 
   .contact-summary-four .contact-summary-item {
-    @apply rounded-none border-t border-line;
+    @apply rounded-none border border-line;
   }
 
   @variant max-lg {
@@ -389,30 +378,9 @@
     }
   }
 
-  @variant max-xl {
-    .contact-summary-four {
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .contact-summary-four .contact-summary-item:nth-child(3) {
-      border-right: 0;
-    }
-    .contact-summary-four .contact-summary-item:nth-child(n + 4) {
-      @apply border-t border-line;
-    }
-    .contact-summary-four .contact-summary-item:nth-child(4) {
-      @apply border-r border-line;
-    }
-  }
-
   @variant max-lg {
     .contact-summary-four {
       grid-template-columns: repeat(2, 1fr);
-    }
-    .contact-summary-four .contact-summary-item {
-      border-right: 0;
-    }
-    .contact-summary-four .contact-summary-item:nth-child(n + 3) {
-      @apply border-t border-line;
     }
     .contact-main-grid-reference,
     .contact-lower-grid {
@@ -426,13 +394,6 @@
   @variant max-sm {
     .contact-summary-four {
       grid-template-columns: 1fr;
-    }
-    .contact-summary-four .contact-summary-item {
-      @apply border-t border-line;
-      min-height: 5.5rem;
-    }
-    .contact-summary-four .contact-summary-item:first-child {
-      border-top: 0;
     }
     .contact-info-body {
       grid-template-columns: 1fr;

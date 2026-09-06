@@ -225,10 +225,8 @@
 }
 
 @layer components {
-  @variant max-sm {
-    .footer-main :is(p, address, li, a, small, .footer-links) {
-      @apply text-sm leading-5;
-    }
+  .footer-main :is(p, address, li, a, small, .footer-links) {
+    @apply text-sm leading-5;
   }
 }
 

@@ -1,5 +1,4 @@
 @layer components {
-  /* Canonical legacy agenda row. Historical polish layers are folded here. */
   .agenda-row {
     @apply relative grid rounded-lg bg-white/35 transition-[background-color,padding] duration-200 items-center border-b border-line;
     grid-template-columns: 3.2rem 1fr auto;
