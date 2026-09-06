@@ -165,8 +165,6 @@
     .contact-strip-grid {
       @apply grid-cols-1;
     }
-    .contact-strip-grid > div {
-    }
     .contact-strip-grid > div:nth-child(n + 2) {
       border-top: 1px solid var(--color-line);
     }
