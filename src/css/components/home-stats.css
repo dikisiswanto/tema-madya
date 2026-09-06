@@ -33,13 +33,12 @@
   }
 
   .home-stat-item > .home-stat-icon {
-    @apply grid size-12 shrink-0 place-items-center rounded-lg p-1.5;
+    @apply flex size-12 shrink-0 justify-center items-center rounded-lg p-1.5;
     background: var(--stat-icon-bg);
     color: var(--stat-icon-color);
   }
   .home-stat-item > .home-stat-icon > :is(svg, i) {
-    @apply size-8 text-inherit;
-    filter: drop-shadow(0 2px 3px rgb(4 28 70 / 12%));
+    @apply text-2xl;
   }
   .home-stat-item strong {
     @apply block text-2xl font-extrabold leading-none;
@@ -67,9 +66,6 @@
     .home-stat-item > .home-stat-icon {
       @apply size-14;
     }
-    .home-stat-item > .home-stat-icon > :is(svg, i) {
-      @apply size-10;
-    }
   }
 
   @variant max-sm {
@@ -79,9 +75,6 @@
     }
     .home-stat-item > .home-stat-icon {
       @apply size-10;
-    }
-    .home-stat-item > .home-stat-icon > :is(svg, i) {
-      @apply size-7;
     }
   }
 }

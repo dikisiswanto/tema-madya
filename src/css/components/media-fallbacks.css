@@ -59,7 +59,6 @@
   :where(.madya-theme) .program-row-image .madya-media-fallback,
   :where(.madya-theme) .gallery-home-item .madya-media-fallback {
     @apply w-full h-full;
-    min-height: 140px;
   }
   :where(.madya-theme) .madya-media-fallback-principal {
     @apply w-full h-full;

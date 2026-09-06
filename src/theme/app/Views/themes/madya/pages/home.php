@@ -51,7 +51,7 @@ foreach (array_slice($configuredServiceLinks, 0, 4) as $service) {
     if ($label === '' || $url === '' || $url === '#') {
         continue;
     }
-    $serviceItems[] = ['icon' => 'fas fa-link', 'label' => $label, 'desc' => 'Layanan dan informasi sekolah', 'url' => $url];
+    $serviceItems[] = ['icon' => 'fas fa-arrow-right', 'label' => $label, 'desc' => 'Layanan dan informasi sekolah', 'url' => $url];
 }
 if (!$serviceItems) {
     $serviceItems = [
@@ -243,7 +243,6 @@ $themeStateJson = json_encode($themeState, JSON_UNESCAPED_SLASHES | JSON_UNESCAP
         <?= $service['url'] === '#' ? ' aria-disabled="true" tabindex="-1"' : '' ?>>
         <span class="quick-service-icon"><?= view('themes/madya/components/ui/icon', ['name' => $service['icon'] ?? 'arrow-up-right']) ?></span>
         <span><strong><?= esc($service['label']) ?></strong><small><?= esc($service['desc']) ?></small></span>
-        <span class="quick-service-arrow" aria-hidden="true"><i class="fas fa-link"></i></span>
       </a>
       
 <?php endforeach; ?>

@@ -50,11 +50,4 @@
   .program-showcase-icon .program-icon {
     @apply text-base;
   }
-
-  .rich-card-icon,
-  .program-showcase-icon,
-  .home-stat-item > svg,
-  .theme-icon {
-    @apply text-brand;
-  }
 }

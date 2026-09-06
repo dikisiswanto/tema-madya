@@ -63,7 +63,7 @@
     border-right: 0;
   }
   .contact-strip-grid > div > :is(i, svg) {
-    @apply grid size-9 shrink-0 place-items-center rounded-lg bg-brand-soft p-2 text-brand;
+    @apply grid size-9 shrink-0 place-items-center rounded-full bg-brand-soft p-2 text-brand;
   }
   .contact-strip-grid b {
     @apply block;
@@ -127,9 +127,6 @@
       min-height: 3.45rem;
       padding: 0.55rem 0.7rem;
       gap: 0.4rem;
-    }
-    .contact-strip-grid > div > svg {
-      @apply w-3.5 h-3.5;
     }
     .contact-strip-grid small {
       margin-top: 0.08rem;

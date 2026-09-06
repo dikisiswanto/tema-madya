@@ -207,8 +207,7 @@
   }
 
   .rich-person-placeholder {
-    @apply grid h-full w-full bg-surface-alt text-muted;
-    place-items: center;
+    @apply !flex items-center justify-center h-full w-full bg-surface-alt text-muted;
   }
 
   .rich-person-placeholder i {
