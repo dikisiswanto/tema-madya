@@ -13,25 +13,6 @@
       transition-duration: 0.01ms !important;
     }
 
-    .hero-note:hover,
-    .brand:hover .brand-mark,
-    .brand:focus-visible .brand-mark,
-    .button:hover,
-    .desktop-nav-link:hover,
-    .desktop-nav-trigger:hover,
-    .program-feature-row:hover,
-    .achievement-row:hover,
-    .news-feature-item:hover,
-    .news-compact-row:hover,
-    .agenda-row:hover,
-    .collection-card:hover,
-    .document-item:hover,
-    .activity-card:hover,
-    .teacher-portrait:hover,
-    .hero-principal-card:hover {
-      transform: none !important;
-    }
-
     .nav-panel,
     .mobile-nav,
     .mobile-level,

@@ -85,13 +85,25 @@
   .home-hero-actions .button-secondary {
     @apply bg-white;
   }
-  .hero-photo img,
-  .hero-photo .media-placeholder {
-    @apply w-full h-full object-cover object-center;
-    min-height: 31rem;
-  }
 
   /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
+  @variant md {
+    .home-hero,
+    .home-hero-grid {
+      min-height: auto;
+    }
+    .home-hero-grid {
+      grid-template-columns: 1fr;
+    }
+    .home-hero-copy {
+      padding: 3.5rem 0 2rem;
+      max-width: 42rem;
+    }
+    .home-hero-copy h1 {
+      font-size: clamp(3rem, 8vw, 4.4rem);
+    }
+  }
+
   @variant lg {
     .home-hero {
       min-height: 19.25rem;
@@ -126,41 +138,6 @@
     .home-hero-actions .button svg {
       @apply w-3 h-3;
     }
-    .hero-photo img,
-    .hero-photo .media-placeholder {
-      min-height: 19.25rem;
-    }
-  }
-
-  @variant 2xl {
-    .home-hero {
-      min-height: 36rem;
-    }
-    .home-hero-grid {
-      min-height: 36rem;
-      grid-template-columns: 38.5% 61.5%;
-    }
-    .home-hero-copy {
-      padding: 4.5rem 3.5rem 4.5rem 0;
-    }
-    .home-hero-copy h1 {
-      max-width: 10.5ch;
-      font-size: clamp(4.1rem, 4.8vw, 6rem);
-      line-height: 0.95;
-    }
-    .home-hero-copy > .hero-lead {
-      @apply text-base;
-      max-width: 37rem;
-      line-height: 1.7;
-    }
-    .home-hero-actions .button {
-      @apply text-sm;
-      min-height: 3.1rem;
-    }
-    .hero-photo img,
-    .hero-photo .media-placeholder {
-      min-height: 36rem;
-    }
   }
 
   @variant xl {
@@ -182,56 +159,51 @@
     }
   }
 
-  @variant md {
-    .home-hero,
-    .home-hero-grid {
-      min-height: auto;
+  @variant 2xl {
+    .home-hero {
+      min-height: 36rem;
     }
     .home-hero-grid {
-      grid-template-columns: 1fr;
+      min-height: 36rem;
+      grid-template-columns: 38.5% 61.5%;
     }
     .home-hero-copy {
-      padding: 3.5rem 0 2rem;
-      max-width: 42rem;
+      padding: 4.5rem 3.5rem 4.5rem 0;
     }
     .home-hero-copy h1 {
-      max-width: 12ch;
-      font-size: clamp(3rem, 8vw, 4.4rem);
-    }
-    .hero-photo img,
-    .hero-photo .media-placeholder {
-      min-height: 25rem;
-    }
-  }
-
-  @variant max-md {
-    .home-hero::before {
-      background: linear-gradient(
-        180deg,
-        rgb(255 255 255 / 97%) 0%,
-        rgb(255 255 255 / 91%) 55%,
-        rgb(255 255 255 / 68%) 100%
-      );
-    }
-    .home-hero-copy {
-      padding: 2.75rem 0 1.75rem;
-    }
-    .home-hero-copy h1 {
-      max-width: 11ch;
-      font-size: clamp(2.7rem, 13vw, 3.75rem);
-      line-height: 0.96;
+      max-width: 10.5ch;
+      font-size: clamp(4.1rem, 4.8vw, 6rem);
+      line-height: 0.95;
     }
     .home-hero-copy > .hero-lead {
-      @apply text-base;
-      line-height: 1.65;
+      max-width: 37rem;
     }
-    .hero-photo img,
-    .hero-photo .media-placeholder {
-      min-height: 21rem;
+    .home-hero-actions .button {
+      @apply text-sm;
+      min-height: 3.1rem;
     }
   }
 
-  /* Responsive variants kept with the canonical hero owner. */
+  @variant xl {
+    .home-hero {
+      min-height: 35rem;
+    }
+    .home-hero-grid {
+      min-height: 35rem;
+      padding-block: 4rem;
+    }
+  }
+
+  @variant 2xl {
+    .home-hero {
+      min-height: 38rem;
+    }
+    .home-hero-grid {
+      min-height: 38rem;
+      padding-block: 5rem;
+    }
+  }
+
   @variant max-lg {
     .home-hero-copy {
       @apply pr-8;
@@ -253,9 +225,29 @@
     .home-hero-copy > .hero-lead {
       @apply text-sm;
     }
-    .hero-photo img,
-    .hero-photo .media-placeholder {
-      min-height: 25rem;
+  }
+
+  /* Responsive variants kept with the canonical hero owner. */
+  @variant max-md {
+    .home-hero::before {
+      background: linear-gradient(
+        180deg,
+        rgb(255 255 255 / 97%) 0%,
+        rgb(255 255 255 / 91%) 55%,
+        rgb(255 255 255 / 68%) 100%
+      );
+    }
+    .home-hero-copy {
+      padding: 2.75rem 0 1.75rem;
+    }
+    .home-hero-copy h1 {
+      max-width: 11ch;
+      font-size: clamp(2.7rem, 13vw, 3.75rem);
+      line-height: 0.96;
+    }
+    .home-hero-copy > .hero-lead {
+      @apply text-base;
+      line-height: 1.65;
     }
   }
   @variant max-sm {
@@ -267,27 +259,6 @@
     }
     .home-hero-actions .button {
       @apply w-full;
-    }
-  }
-}
-
-@layer components {
-  @variant xl {
-    .home-hero {
-      min-height: 35rem;
-    }
-    .home-hero-grid {
-      min-height: 35rem;
-      padding-block: 4rem;
-    }
-  }
-  @variant 2xl {
-    .home-hero {
-      min-height: 38rem;
-    }
-    .home-hero-grid {
-      min-height: 38rem;
-      padding-block: 5rem;
     }
   }
 }

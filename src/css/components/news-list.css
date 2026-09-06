@@ -21,14 +21,6 @@
   .news-archive-list .news-card-body {
     @apply flex min-w-0 flex-col justify-center px-5 py-4;
   }
-  .news-archive-list .card-meta {
-    @apply flex flex-wrap items-center gap-2 text-xs leading-5 text-muted;
-  }
-  .news-archive-list .card-meta span + span::before {
-    @apply mr-2;
-    content: "•";
-    color: #b4bec5;
-  }
   .news-archive-list .madya-news-card h2 a:hover {
     @apply text-accent;
   }
@@ -38,14 +30,7 @@
   .madya-news-pagination :where(a, span) {
     @apply inline-grid size-9 place-items-center rounded-md border border-line bg-white text-xs font-semibold text-brand;
   }
-
-  .madya-news-pagination :where(.page-item.disabled > span) {
-    @apply opacity-50;
-  }
   .madya-news-pagination :where(a:hover) {
-    @apply border-brand bg-brand text-white;
-  }
-  .madya-news-pagination :where(a.is-active, .page-item.active > a) {
     @apply border-brand bg-brand text-white;
   }
   .madya-news-pagination .icon {
@@ -108,9 +93,6 @@
   .news-newsletter-card {
     @apply relative min-h-60 overflow-hidden rounded-lg border border-line bg-brand-deep p-5 text-white;
   }
-  .news-newsletter-form .icon {
-    @apply size-4;
-  }
   .news-newsletter-art {
     @apply absolute -bottom-5 right-4 opacity-20;
   }
@@ -141,52 +123,6 @@
 }
 
 /* Consolidated from historical institutional shell layer. */
-.madya-news-filter a.is-active,
-.madya-news-filter a:hover {
-  @apply bg-brand text-white;
-  border-color: var(--color-brand);
-}
-.news-archive-grid .madya-news-card {
-  @apply grid;
-  grid-template-columns: 15rem 1fr;
-}
-.news-archive-grid .news-card-media img {
-  @apply h-full min-h-40;
-  aspect-ratio: auto;
-}
-.news-archive-grid .madya-news-card:first-child {
-  @apply grid;
-  grid-template-columns: 18rem 1fr;
-}
-
-@layer components {
-  @variant max-lg {
-    .news-layout-theme {
-      grid-template-columns: 1fr;
-    }
-    .news-feature-grid > .madya-news-card:first-child {
-      grid-row: auto;
-    }
-    .news-archive-grid .madya-news-card,
-    .news-archive-grid .madya-news-card:first-child {
-      grid-template-columns: 8rem 1fr;
-    }
-    .news-archive-grid .news-card-media img {
-      @apply min-h-28;
-    }
-  }
-  @variant max-sm {
-    .news-archive-grid .madya-news-card,
-    .news-archive-grid .madya-news-card:first-child,
-    .news-archive-list .madya-news-card,
-    .news-archive-list .madya-news-card:first-child {
-      @apply grid-cols-1;
-    }
-    .news-archive-grid .news-card-media img {
-      @apply h-48;
-    }
-  }
-}
 
 /* Consolidated from the former news compatibility layer. */
 @layer components {

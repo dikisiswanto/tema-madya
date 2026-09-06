@@ -26,9 +26,6 @@
     width: 1.45rem;
     height: 1.45rem;
   }
-  .contact-summary-icon-social {
-    color: #12a05a;
-  }
   .contact-summary-item > div {
     @apply min-w-0;
   }
@@ -64,30 +61,6 @@
   .contact-info-body {
     @apply grid gap-4 items-start;
     grid-template-columns: minmax(0, 1fr) 10.5rem;
-  }
-  .contact-facts-list {
-    @apply grid gap-3;
-  }
-  .contact-facts-list > div {
-    @apply flex items-start;
-    gap: 0.7rem;
-  }
-  .contact-fact-icon {
-    @apply w-8 h-8 grid rounded-full text-accent;
-    flex: 0 0 2rem;
-    place-items: center;
-    background: #fff6e8;
-  }
-  .contact-fact-icon .icon-tabler {
-    @apply w-4 h-4;
-  }
-  .contact-facts-list strong {
-    @apply block text-xs text-brand;
-  }
-  .contact-facts-list small {
-    @apply block text-xs text-muted;
-    margin-top: 0.12rem;
-    line-height: 1.5;
   }
   .contact-campus-photo {
     @apply m-0 overflow-hidden bg-surface-alt;
@@ -219,100 +192,6 @@
     color: #8b3027;
     border: 1px solid #f1d0cb;
   }
-  .contact-lower-grid {
-    @apply grid gap-4 mt-4;
-    grid-template-columns: minmax(0, 1.55fr) minmax(18rem, 0.9fr);
-  }
-  .contact-help-panel {
-    @apply grid gap-4 items-center min-w-0 rounded-2xl overflow-hidden border-line;
-    grid-template-columns: 7.5rem minmax(0, 1fr);
-    padding: 1.1rem;
-    background: #f5f8fc;
-  }
-  .contact-help-panel > img {
-    @apply w-full object-cover object-center;
-    height: 8.5rem;
-    border-radius: 0.6rem;
-  }
-  .contact-help-copy h2 {
-    @apply font-display text-2xl font-medium text-brand;
-    margin: 0.3rem 0 0.45rem;
-    line-height: 1.05;
-  }
-  .contact-help-copy p:last-child {
-    @apply m-0 text-xs text-muted;
-    line-height: 1.5;
-  }
-  .contact-help-links {
-    @apply grid gap-2;
-    grid-column: 1 / -1;
-    grid-template-columns: repeat(4, 1fr);
-  }
-  .contact-help-links a {
-    @apply grid border-line bg-white text-brand;
-    gap: 0.18rem;
-    min-height: 5.6rem;
-    padding: 0.7rem;
-    border-radius: 0.55rem;
-  }
-  .contact-help-links a:hover {
-    border-color: #c9d4e2;
-    transform: translateY(-1px);
-  }
-  .contact-help-links .icon-tabler {
-    @apply w-5 h-5 text-accent;
-  }
-  .contact-help-links strong {
-    @apply text-xs;
-  }
-  .contact-help-links small {
-    @apply text-xs text-muted;
-    line-height: 1.35;
-  }
-  .contact-newsletter-card {
-    @apply relative overflow-hidden rounded-2xl bg-brand-deep text-white;
-    min-height: 15rem;
-    padding: 1.35rem;
-  }
-  .contact-newsletter-card h2 {
-    @apply font-display text-2xl font-medium;
-    max-width: 16ch;
-    margin: 0.35rem 0 0.55rem;
-    line-height: 1.02;
-  }
-  .contact-newsletter-card > p:not(.eyebrow) {
-    @apply text-xs;
-    max-width: 37ch;
-    margin: 0 0 1rem;
-    color: rgba(255, 255, 255, 0.76);
-    line-height: 1.55;
-  }
-  .contact-newsletter-card .newsletter-form {
-    @apply relative flex gap-0 max-w-full;
-    z-index: 2;
-  }
-  .contact-newsletter-card .newsletter-form input {
-    @apply text-xs;
-    min-height: 2.65rem;
-    border: 0;
-    border-radius: 0.45rem 0 0 0.45rem;
-  }
-  .contact-newsletter-card .newsletter-form .button {
-    @apply min-w-12;
-    border-radius: 0 0.45rem 0.45rem 0;
-    padding-inline: 0.7rem;
-  }
-  .contact-newsletter-card .newsletter-form .icon-tabler {
-    @apply w-4 h-4;
-  }
-  .contact-newsletter-card > img {
-    @apply absolute object-contain;
-    right: -1.5rem;
-    bottom: -2.7rem;
-    width: 13rem;
-    height: 9.5rem;
-    opacity: 0.45;
-  }
 
   .contact-summary {
     @apply grid;
@@ -348,6 +227,12 @@
     @apply text-brand;
   }
 
+  @variant md {
+    .contact-main-grid-reference {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+  }
+
   @variant max-lg {
     .contact-main-grid {
       grid-template-columns: 1fr;
@@ -356,9 +241,15 @@
       grid-template-columns: repeat(2, 1fr);
     }
   }
-  @variant max-sm {
-    .contact-summary {
-      grid-template-columns: 1fr 1fr;
+  @variant max-lg {
+    .contact-summary-four {
+      margin-top: -0.5rem;
+    }
+    .contact-summary-four {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .contact-info-body {
+      grid-template-columns: minmax(0, 1fr) 9rem;
     }
   }
 
@@ -372,26 +263,10 @@
     @apply rounded-none border border-line;
   }
 
-  @variant max-lg {
-    .contact-summary-four {
-      margin-top: -0.5rem;
-    }
-  }
-
-  @variant max-lg {
-    .contact-summary-four {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .contact-main-grid-reference,
-    .contact-lower-grid {
-      grid-template-columns: 1fr;
-    }
-    .contact-info-body {
-      grid-template-columns: minmax(0, 1fr) 9rem;
-    }
-  }
-
   @variant max-sm {
+    .contact-summary {
+      grid-template-columns: 1fr 1fr;
+    }
     .contact-summary-four {
       grid-template-columns: 1fr;
     }
@@ -409,15 +284,6 @@
     .contact-form-grid > div:last-child {
       grid-column: auto;
     }
-    .contact-help-panel {
-      grid-template-columns: 1fr;
-    }
-    .contact-help-panel > img {
-      @apply h-40 object-contain;
-    }
-    .contact-help-links {
-      grid-template-columns: 1fr 1fr;
-    }
   }
 }
 
@@ -427,11 +293,7 @@
     @apply grid;
     grid-template-columns: minmax(0, 1fr);
   }
-  @variant md {
-    .contact-main-grid-reference {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-  }
+
   .contact-main-grid-reference > * {
     @apply min-w-0;
   }

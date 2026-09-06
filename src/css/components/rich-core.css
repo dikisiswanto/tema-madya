@@ -1,10 +1,11 @@
+/* ===== rich-core.css ===== */
 @layer components {
   /* Rich section components. */
 
   .rich-section {
     @apply py-8 md:py-10 lg:py-12;
   }
-  .rich-main {
+  :where(.rich-main) {
     @apply min-w-0;
   }
   .rich-sidebar-nav a.is-active,
@@ -15,7 +16,7 @@
     @apply text-white;
   }
 
-  .rich-main > section + section {
+  :where(.rich-main) > section + section {
     @apply mt-8;
   }
   .rich-section-label {
@@ -72,12 +73,6 @@
   }
   .identity-table h3 {
     @apply m-0 border-b border-line px-4 py-3 font-display text-sm text-brand;
-  }
-  .identity-table > .identity-row-legacy {
-    @apply grid grid-cols-[7rem_minmax(0,1fr)] gap-3 border-b border-line px-4 py-2 text-sm;
-  }
-  .identity-table > .identity-row-legacy:last-child {
-    @apply border-b-0;
   }
   .identity-table span {
     @apply text-muted;
@@ -265,27 +260,46 @@
   .rich-help small {
     @apply mt-1 block text-sm text-muted;
   }
-  .rich-pager button.is-active,
-  .rich-pager button:hover {
-    @apply border-brand bg-brand text-white;
-  }
 
-  @variant max-md {
-    .rich-program-grid,
-    .rich-achievement-grid {
-      @apply grid-cols-1;
+  @variant xl {
+    :where(.rich-main) {
+      @apply text-base;
     }
-    .rich-toolbar {
-      @apply items-stretch;
+    :where(.rich-main) .rich-sidebar-nav a {
+      @apply text-sm;
     }
-    .rich-gallery-grid {
-      @apply grid-cols-2 grid-rows-[7rem_7rem_7rem_7rem];
+    :where(.rich-main) .rich-sidebar-nav a small {
+      @apply text-sm;
     }
-    .rich-event-row {
-      @apply grid-cols-[2.5rem_minmax(0,1fr)];
+    :where(.rich-main) .rich-achievement-card h2 {
+      @apply text-base;
     }
-    .rich-event-tag {
-      @apply col-start-2 w-fit;
+    :where(.rich-main) .rich-event-row h2 {
+      @apply text-sm;
+    }
+    :where(.rich-main) .rich-event-tag {
+      @apply text-sm;
+    }
+    :where(.rich-main) .rich-gallery-item figcaption {
+      @apply text-sm leading-5;
+    }
+    :where(.rich-main) .rich-testimonial blockquote {
+      @apply text-lg;
+    }
+    :where(.rich-main) .rich-testimonial strong {
+      @apply text-sm;
+    }
+    :where(.rich-main) .rich-testimonial small {
+      @apply text-sm;
+    }
+    :where(.rich-main) .rich-faq-nav button {
+      @apply text-sm;
+    }
+    :where(.rich-main) .rich-help strong {
+      @apply text-sm;
+    }
+    :where(.rich-main) .rich-help small {
+      @apply text-sm;
     }
   }
 
@@ -295,7 +309,7 @@
     @apply py-7 md:py-9 lg:py-10;
   }
 
-  .rich-main > section + section {
+  :where(.rich-main) > section + section {
     @apply mt-6;
   }
   .rich-section-label {
@@ -338,17 +352,11 @@
   .rich-program-row p {
     @apply text-sm leading-5;
   }
-  .rich-program-row .text-link {
-    @apply text-sm;
-  }
   .identity-table {
     @apply mt-5 rounded-lg;
   }
   .identity-table h3 {
     @apply px-4 py-2.5 text-sm;
-  }
-  .identity-table > .identity-row-legacy {
-    @apply py-1.5 text-sm;
   }
 
   .rich-toolbar {
@@ -432,17 +440,6 @@
   .rich-gallery-grid {
     @apply grid grid-cols-2 gap-2 md:grid-cols-4 md:grid-rows-2;
   }
-  .rich-gallery-item,
-  .rich-gallery-item-0,
-  .rich-gallery-item-1,
-  .rich-gallery-item-2,
-  .rich-gallery-item-3,
-  .rich-gallery-item-4,
-  .rich-gallery-item-5,
-  .rich-gallery-item-6,
-  .rich-gallery-item-7 {
-    @apply col-span-1 row-span-1;
-  }
   .rich-gallery-item img {
     @apply aspect-[4/3] object-cover;
   }
@@ -486,186 +483,6 @@
   }
   .rich-help {
     @apply rounded-lg p-3.5;
-  }
-
-  @variant max-md {
-    .rich-gallery-grid {
-      @apply grid-cols-2 grid-rows-3;
-    }
-    .rich-gallery-item,
-    .rich-gallery-item-0,
-    .rich-gallery-item-1,
-    .rich-gallery-item-2,
-    .rich-gallery-item-3,
-    .rich-gallery-item-4,
-    .rich-gallery-item-5,
-    .rich-gallery-item-6,
-    .rich-gallery-item-7 {
-      @apply col-span-1 row-span-1;
-    }
-    .rich-event-row {
-      @apply grid-cols-[2.5rem_minmax(0,1fr)];
-    }
-    .rich-event-tag {
-      @apply col-start-2;
-    }
-  }
-
-  /* Large-screen rich content readability. */
-
-  @variant xl {
-    .rich-main {
-      @apply text-base;
-    }
-    .rich-main .rich-sidebar-nav a {
-      @apply text-sm;
-    }
-    .rich-main .rich-sidebar-nav a small {
-      @apply text-sm;
-    }
-    .rich-main .rich-program-card p,
-    .rich-main .identity-copy > p,
-    .rich-main .rich-achievement-card p,
-    .rich-main .rich-event-row p,
-    .rich-main .rich-faq-list details p {
-      @apply text-sm leading-6;
-    }
-    .rich-main .rich-achievement-card h2 {
-      @apply text-base;
-    }
-    .rich-main .rich-event-row h2 {
-      @apply text-sm;
-    }
-    .rich-main .rich-event-tag {
-      @apply text-sm;
-    }
-    .rich-main .rich-gallery-item figcaption {
-      @apply text-sm leading-5;
-    }
-    .rich-main .rich-testimonial blockquote {
-      @apply text-lg;
-    }
-    .rich-main .rich-testimonial strong {
-      @apply text-sm;
-    }
-    .rich-main .rich-testimonial small {
-      @apply text-sm;
-    }
-    .rich-main .rich-faq-nav button {
-      @apply text-sm;
-    }
-    .rich-main .rich-help strong {
-      @apply text-sm;
-    }
-    .rich-main .rich-help small {
-      @apply text-sm;
-    }
-    .rich-main .rich-pager button {
-      @apply size-8 text-sm;
-    }
-  }
-
-  @variant max-md {
-    .rich-main .rich-program-card p,
-    .rich-main .identity-copy > p,
-    .rich-main .rich-achievement-card p,
-    .rich-main .rich-event-row p,
-    .rich-main .rich-faq-list details p {
-      @apply text-sm leading-5;
-    }
-    .rich-main .rich-achievement-card h2 {
-      @apply text-base;
-    }
-    .rich-main .rich-event-row h2 {
-      @apply text-sm;
-    }
-    .rich-main .rich-faq-list summary {
-      @apply text-sm;
-    }
-  }
-
-  /* Rich content actions and typography refinements. */
-
-  .rich-main,
-  .rich-sidebar,
-  .rich-section-label,
-  .rich-toolbar {
-    @apply text-base;
-  }
-
-  .rich-section-label h2 {
-    @apply text-xl leading-tight;
-  }
-
-  .rich-program-card h3,
-  .rich-program-card h2 {
-    @apply text-lg leading-tight;
-  }
-  .rich-program-card p {
-    @apply text-sm leading-6;
-  }
-  .rich-program-card .text-link {
-    @apply mt-4 min-h-9 px-1 text-sm leading-5;
-  }
-
-  .rich-program-row h3 {
-    @apply text-base leading-tight;
-  }
-  .rich-program-row p {
-    @apply text-sm leading-5;
-  }
-  .rich-program-row .text-link {
-    @apply min-h-9 px-1 text-sm leading-5;
-  }
-  .rich-achievement-card h2 {
-    @apply text-base leading-tight;
-  }
-  .rich-achievement-card p {
-    @apply text-sm leading-6;
-  }
-  .rich-event-row p {
-    @apply text-sm leading-5;
-  }
-  .rich-event-row time b {
-    @apply text-base;
-  }
-  .rich-event-tag {
-    @apply min-h-7 px-2 leading-5;
-  }
-
-  .rich-gallery-item figcaption {
-    @apply px-2.5 py-1.5 text-sm leading-5;
-  }
-
-  .rich-faq-nav button {
-    @apply min-h-9 text-sm leading-5;
-  }
-  .rich-faq-list summary {
-    @apply min-h-12 text-sm leading-5;
-  }
-  .rich-faq-list details p {
-    @apply text-sm leading-6;
-  }
-  .rich-help strong {
-    @apply text-sm leading-5;
-  }
-
-  .rich-main .text-link {
-    @apply inline-flex min-h-9 items-center gap-2 rounded-sm px-1.5 text-sm font-semibold leading-5;
-  }
-  .rich-main .text-link svg {
-    @apply size-4 shrink-0;
-    transition: transform 0.2s var(--ease);
-  }
-  .rich-main .text-link:hover svg {
-    transform: translateX(3px);
-  }
-
-  .rich-main .button {
-    @apply min-h-10 gap-2 px-4 py-2 text-sm leading-5;
-  }
-  .rich-main .button svg {
-    @apply size-4 shrink-0;
   }
 
   @variant xl {
@@ -714,14 +531,118 @@
     .rich-faq-list details p {
       @apply text-sm;
     }
-    .rich-main .text-link {
+    :where(.rich-main) .text-link {
       @apply min-h-10 text-sm;
     }
-    .rich-main .text-link svg {
+    :where(.rich-main) .text-link svg {
       @apply size-[1.05rem];
     }
-    .rich-main .button {
+    :where(.rich-main) .button {
       @apply min-h-11 text-sm;
+    }
+  }
+
+  /* Large-screen rich content readability. */
+
+  @variant max-md {
+    .rich-program-grid,
+    .rich-achievement-grid {
+      @apply grid-cols-1;
+    }
+    .rich-toolbar {
+      @apply items-stretch;
+    }
+    .rich-gallery-grid {
+      @apply grid-cols-2 grid-rows-[7rem_7rem_7rem_7rem];
+    }
+    .rich-event-row {
+      @apply grid-cols-[2.5rem_minmax(0,1fr)];
+    }
+    .rich-event-tag {
+      @apply col-start-2 w-fit;
+    }
+  }
+
+  @variant max-md {
+    .rich-gallery-grid {
+      @apply grid-cols-2 grid-rows-3;
+    }
+    .rich-event-tag {
+      @apply col-start-2;
+    }
+  }
+
+  /* Rich content actions and typography refinements. */
+
+  .rich-section-label h2 {
+    @apply text-xl leading-tight;
+  }
+
+  .rich-program-card h3,
+  .rich-program-card h2 {
+    @apply text-lg leading-tight;
+  }
+  .rich-program-card p {
+    @apply text-sm leading-6;
+  }
+  .rich-program-card .text-link {
+    @apply mt-4 min-h-9 px-1 text-sm leading-5;
+  }
+
+  .rich-program-row h3 {
+    @apply text-base leading-tight;
+  }
+  .rich-program-row .text-link {
+    @apply min-h-9 px-1 text-sm leading-5;
+  }
+  .rich-achievement-card h2 {
+    @apply text-base leading-tight;
+  }
+  .rich-event-tag {
+    @apply min-h-7 px-2 leading-5;
+  }
+
+  .rich-gallery-item figcaption {
+    @apply px-2.5 py-1.5 text-sm leading-5;
+  }
+
+  .rich-faq-nav button {
+    @apply min-h-9 text-sm leading-5;
+  }
+  .rich-faq-list summary {
+    @apply min-h-12 text-sm leading-5;
+  }
+  .rich-help strong {
+    @apply text-sm leading-5;
+  }
+
+  :where(.rich-main) .text-link {
+    @apply inline-flex min-h-9 items-center gap-2 rounded-sm px-1.5 text-sm font-semibold leading-5;
+  }
+  :where(.rich-main) .text-link svg {
+    @apply size-4 shrink-0;
+    transition: transform 0.2s var(--ease);
+  }
+  :where(.rich-main) .text-link:hover svg {
+    transform: translateX(3px);
+  }
+
+  :where(.rich-main) .button {
+    @apply min-h-10 gap-2 px-4 py-2 text-sm leading-5;
+  }
+  :where(.rich-main) .button svg {
+    @apply size-4 shrink-0;
+  }
+
+  @variant max-md {
+    :where(.rich-main) .rich-achievement-card h2 {
+      @apply text-base;
+    }
+    :where(.rich-main) .rich-event-row h2 {
+      @apply text-sm;
+    }
+    :where(.rich-main) .rich-faq-list summary {
+      @apply text-sm;
     }
   }
 
@@ -771,16 +692,512 @@
     .rich-faq-list details p {
       @apply text-sm leading-5;
     }
-    .rich-main .text-link {
+    :where(.rich-main) .text-link {
       @apply min-h-9 text-sm;
     }
-    .rich-main .text-link svg {
+    :where(.rich-main) .text-link svg {
       @apply size-4;
     }
-    .rich-main .button {
+    :where(.rich-main) .button {
       @apply min-h-10 px-3 text-sm;
     }
   }
 
   /* Rich typography scale audit. */
+}
+
+/* ===== rich-visual.css ===== */
+/* Consolidated Rich visual/CMS exceptions. */
+@layer components {
+  /* Rich component visual/CMS compatibility exceptions. */
+  .rich-program-card .rich-card-icon {
+    @apply w-14 h-14 text-2xl;
+  }
+
+  .rich-program-card .rich-card-icon svg {
+    width: 1.45rem;
+    height: 1.45rem;
+  }
+
+  .rich-program-card .rich-card-icon i {
+    @apply w-auto h-auto text-2xl;
+    line-height: 1;
+  }
+
+  .rich-program-card:nth-child(8n + 1) .rich-card-icon {
+    color: #2563eb;
+    background: #eff6ff;
+    border-color: #bfdbfe;
+  }
+
+  .rich-program-card:nth-child(8n + 2) .rich-card-icon {
+    color: #16805f;
+    background: #effaf5;
+    border-color: #bce8d6;
+  }
+
+  .rich-program-card:nth-child(8n + 3) .rich-card-icon {
+    color: #a56a08;
+    background: #fff8e8;
+    border-color: #f3d89a;
+  }
+
+  .rich-program-card:nth-child(8n + 4) .rich-card-icon {
+    color: #7c3aed;
+    background: #f5f3ff;
+    border-color: #ddd6fe;
+  }
+
+  .rich-program-card:nth-child(8n + 5) .rich-card-icon {
+    color: #db2777;
+    background: #fdf2f8;
+    border-color: #fbcfe8;
+  }
+
+  .rich-program-card:nth-child(8n + 6) .rich-card-icon {
+    color: #0891b2;
+    background: #ecfeff;
+    border-color: #a5f3fc;
+  }
+
+  .rich-program-card:nth-child(8n + 7) .rich-card-icon {
+    color: #16a34a;
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+  }
+
+  .rich-program-card:nth-child(8n + 8) .rich-card-icon {
+    color: #c026d3;
+    background: #fdf4ff;
+    border-color: #f0abfc;
+  }
+
+  .rich-extra-card-head .rich-card-icon {
+    @apply grid;
+    place-items: center;
+  }
+
+  .rich-extra-card-head .rich-card-icon svg {
+    width: 1.35rem;
+    height: 1.35rem;
+  }
+
+  .rich-filters button,
+  .rich-faq-nav button {
+    @apply cursor-pointer;
+  }
+
+  .rich-person-card,
+  .rich-achievement-card,
+  .rich-testimonial {
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      border-color 0.2s ease;
+  }
+
+  .rich-person-card:hover,
+  .rich-achievement-card:hover,
+  .rich-testimonial:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .rich-person-media {
+    @apply overflow-hidden bg-surface-alt;
+    aspect-ratio: 4 / 5;
+  }
+
+  .rich-person-media img {
+    @apply w-full h-full object-cover;
+    object-position: center top;
+  }
+
+  .rich-person-placeholder {
+    @apply grid w-full h-full text-muted bg-surface-alt;
+    place-items: center;
+  }
+
+  .rich-person-placeholder i {
+    @apply text-5xl;
+  }
+
+  .rich-person-role {
+    @apply inline-flex text-xs font-extrabold uppercase text-accent;
+    margin-bottom: 0.45rem;
+    letter-spacing: 0.08em;
+  }
+
+  .rich-achievement-card {
+    @apply overflow-hidden border-line bg-white;
+  }
+
+  .rich-achievement-media {
+    @apply min-h-40 bg-surface-alt;
+  }
+
+  .rich-achievement-media img {
+    @apply w-full h-full min-h-40 object-cover;
+  }
+
+  .rich-achievement-placeholder {
+    @apply grid;
+    place-items: center;
+    color: var(--achievement-accent);
+    background: color-mix(in srgb, var(--achievement-accent) 8%, white);
+  }
+
+  .rich-achievement-placeholder svg {
+    @apply w-12 h-12;
+  }
+
+  .rich-achievement-body {
+    padding: 1.1rem;
+  }
+
+  .rich-achievement-body h2 {
+    margin: 0.35rem 0 0.45rem;
+  }
+
+  .rich-achievement-body p,
+  .rich-achievement-body small,
+  .rich-person-card figcaption > span:last-child,
+  .rich-testimonial small {
+    @apply font-sans;
+  }
+
+  .rich-testimonial {
+    @apply border-line bg-white;
+  }
+
+  .rich-testimonial blockquote {
+    @apply font-sans text-lg text-ink;
+    line-height: 1.7;
+  }
+
+  .rich-toolbar {
+    @apply flex items-center justify-between gap-3 flex-wrap mb-5 pb-3 border-b border-line;
+  }
+
+  .rich-filters {
+    @apply flex flex-wrap;
+    gap: 0.35rem;
+  }
+
+  .rich-filters button,
+  .rich-faq-nav button {
+    @apply text-xs font-bold border-line bg-white text-muted;
+    padding: 0.55rem 0.75rem;
+    border-radius: 0.35rem;
+  }
+
+  .rich-filters button:hover,
+  .rich-filters button.is-active,
+  .rich-faq-nav button:hover,
+  .rich-faq-nav button.is-active {
+    @apply text-brand;
+    border-color: var(--color-brand);
+    background: var(--color-brand-soft, #eef4ff);
+  }
+
+  .rich-toolbar select {
+    @apply text-xs border-line bg-white text-ink;
+    min-height: 2.35rem;
+    padding: 0.45rem 0.7rem;
+    border-radius: 0.35rem;
+  }
+
+  @variant max-sm {
+    .rich-toolbar {
+      @apply items-stretch;
+    }
+
+    .rich-filters {
+      @apply w-full overflow-x-auto flex-nowrap;
+      padding-bottom: 0.15rem;
+    }
+
+    .rich-filters button {
+      flex: none;
+    }
+  }
+
+  :where(.rich-main) p,
+  :where(.rich-main) small,
+  :where(.rich-main) figcaption,
+  :where(.rich-main) label,
+  :where(.rich-main) select,
+  :where(.rich-main) .meta,
+  :where(.rich-main) .rich-event-tag {
+    @apply font-sans;
+  }
+
+  :where(.rich-main) .rich-section-label p,
+  :where(.rich-main) .rich-intro-panel > p {
+    @apply font-sans text-base;
+    line-height: 1.75;
+  }
+
+  :where(.rich-main) .rich-person-card strong,
+  :where(.rich-main) .rich-achievement-card h2,
+  :where(.rich-main) .rich-event-row h2,
+  :where(.rich-main) .rich-program-card h2,
+  :where(.rich-main) .rich-program-card h3,
+  :where(.rich-main) .rich-extra-copy h2 {
+    @apply font-display;
+  }
+
+  :where(.rich-main) .rich-person-card figcaption,
+  :where(.rich-main) .rich-achievement-body,
+  :where(.rich-main) .rich-event-row > div {
+    @apply min-w-0;
+  }
+
+  :where(.rich-main) .rich-person-card figcaption {
+    @apply p-4;
+  }
+
+  :where(.rich-main) .rich-person-card strong {
+    @apply block text-base;
+    line-height: 1.15;
+  }
+
+  :where(.rich-main) .rich-person-card figcaption > span:last-child {
+    @apply mt-1 block text-sm text-muted;
+    line-height: 1.5;
+  }
+
+  .rich-program-card,
+  .rich-extra-card {
+    @apply relative overflow-hidden;
+  }
+
+  .rich-program-card::after,
+  .rich-extra-card::after {
+    @apply absolute opacity-75;
+    content: "";
+    inset: auto 0 0;
+    height: 0.2rem;
+    background: var(--rich-icon-color, var(--color-brand));
+  }
+
+  .rich-program-card .rich-card-icon {
+    @apply grid;
+    place-items: center;
+  }
+
+  .rich-extra-card .rich-card-icon {
+    @apply grid;
+    place-items: center;
+  }
+
+  .rich-testimonial-grid {
+    @apply items-stretch;
+  }
+
+  .rich-testimonial {
+    @apply p-6;
+    min-height: 100%;
+  }
+
+  .rich-testimonial blockquote {
+    @apply m-0;
+  }
+
+  .rich-testimonial figcaption {
+    @apply flex items-center pt-4 border-t border-line;
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+  }
+
+  .rich-testimonial figcaption img {
+    @apply w-11 h-11 rounded-full object-cover;
+    flex: none;
+  }
+
+  .rich-gallery-grid {
+    @apply min-w-0;
+  }
+
+  .rich-gallery-item {
+    @apply min-w-0;
+  }
+
+  .rich-gallery-item figcaption {
+    @apply text-xs text-muted;
+    padding: 0.65rem 0.1rem;
+    line-height: 1.5;
+  }
+}
+
+/* ===== rich-intro.css ===== */
+@layer components {
+  /* Rich intro shell — canonical ownership for rich-extra components. */
+  .rich-intro-panel {
+    @apply mb-8 grid gap-4 rounded-xl border border-line bg-surface p-6 md:grid-cols-[minmax(0,1fr)_minmax(18rem,28rem)] md:items-end md:p-8;
+  }
+  .rich-intro-panel h2 {
+    @apply mt-2 max-w-2xl text-2xl font-semibold tracking-[-.025em] text-brand md:text-3xl;
+  }
+  .rich-intro-panel > p {
+    @apply max-w-xl text-base leading-7 text-slate-600;
+  }
+  .rich-extra-grid {
+    @apply grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3;
+  }
+  .rich-extra-card {
+    @apply flex min-w-0 min-h-48 flex-col rounded-lg border border-line bg-white p-5 shadow-soft transition-[transform,box-shadow,border-color] duration-200;
+  }
+  .rich-extra-card:hover {
+    @apply -translate-y-0.5 border-slate-300 shadow-float;
+  }
+  .rich-extra-card-head {
+    @apply flex items-center justify-between gap-3;
+  }
+  .rich-extra-index {
+    @apply text-xs font-bold tracking-[.12em] text-muted;
+  }
+  .rich-extra-copy {
+    @apply mt-6 min-w-0;
+  }
+  .rich-extra-copy h2 {
+    @apply m-0 font-display text-lg font-semibold leading-tight text-brand;
+  }
+  .rich-extra-copy p {
+    @apply mt-2 text-xs leading-6 text-muted;
+  }
+  .rich-extra-card .text-link {
+    @apply mt-6 inline-flex w-fit items-center gap-2 text-sm font-semibold text-brand;
+  }
+  .rich-extra-card .text-link svg {
+    @apply size-4;
+  }
+}
+
+/* ===== rich-readability.css ===== */
+@layer components {
+  /* Final typography system — all CMS pages + all rich components — 2026-08-31.
+   Informational text is never allowed to fall into the legacy micro-type scale.
+   Decorative micro labels (eyebrows, badges, compact counters) remain compact. */
+
+  /* Rich component information floor. */
+
+  /* Rich sidebar/navigation: readable scanning size. */
+  .rich-section-label h2 {
+    @apply text-lg;
+    line-height: 1.35;
+  }
+
+  .rich-program-card h3,
+  .rich-program-card h2 {
+    @apply text-base;
+    line-height: 1.35;
+  }
+  .rich-program-card p {
+    @apply text-sm;
+    line-height: 1.65;
+  }
+  .rich-program-card .text-link {
+    @apply text-xs;
+  }
+  .rich-program-row h3 {
+    @apply text-base;
+  }
+  .rich-program-row p {
+    @apply text-xs;
+    line-height: 1.55;
+  }
+  .rich-program-row .text-link {
+    @apply text-xs;
+  }
+  .identity-table h3 {
+    @apply text-base;
+  }
+
+  .rich-filters button,
+  .rich-selects select,
+  .rich-month {
+    @apply text-xs min-h-9;
+  }
+  .rich-toolbar {
+    @apply text-sm;
+  }
+
+  .rich-person-card strong {
+    @apply text-sm;
+    line-height: 1.4;
+  }
+  .rich-person-card span {
+    @apply text-xs;
+    line-height: 1.45;
+  }
+
+  .rich-achievement-card .meta {
+    @apply text-xs;
+    line-height: 1.35;
+  }
+  .rich-achievement-card h2 {
+    @apply text-base;
+    line-height: 1.4;
+  }
+  .rich-achievement-card p {
+    @apply text-xs;
+    line-height: 1.6;
+  }
+  .rich-achievement-card small {
+    @apply text-xs;
+    line-height: 1.4;
+  }
+
+  .rich-event-row time b {
+    @apply text-base;
+  }
+  .rich-event-row time span {
+    @apply text-xs;
+  }
+  .rich-event-row h2 {
+    @apply text-base;
+    line-height: 1.4;
+  }
+  .rich-event-row p {
+    @apply text-xs;
+    line-height: 1.55;
+  }
+  .rich-event-tag {
+    @apply text-xs;
+  }
+
+  .rich-gallery-item figcaption {
+    @apply text-xs;
+    line-height: 1.4;
+  }
+
+  .rich-testimonial blockquote {
+    @apply text-lg;
+  }
+  .rich-testimonial strong {
+    @apply text-sm;
+  }
+  .rich-testimonial small {
+    @apply text-xs;
+  }
+
+  .rich-faq-nav button {
+    @apply text-sm;
+  }
+  .rich-faq-list summary {
+    @apply text-base;
+  }
+}
+
+/* Shared rich helper typography. */
+@layer components {
+  /* Rich helper copy not covered by the consolidated rich readability rules. */
+  .rich-help strong {
+    @apply text-sm leading-5;
+  }
+
+  .rich-help small {
+    @apply text-xs leading-5;
+  }
 }

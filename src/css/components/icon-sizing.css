@@ -15,10 +15,6 @@
     width: 1.45rem;
     height: 1.45rem;
   }
-  .contact-fact-icon .theme-icon,
-  .contact-fact-icon .icon-tabler {
-    @apply w-4 h-4;
-  }
   .contact-map-fallback .theme-icon,
   .contact-map-fallback .icon-tabler {
     width: 1.7rem;
@@ -34,14 +30,6 @@
   }
   .button-contact-submit .theme-icon,
   .button-contact-submit .icon-tabler {
-    @apply w-4 h-4;
-  }
-  .contact-help-links .theme-icon,
-  .contact-help-links .icon-tabler {
-    @apply w-5 h-5;
-  }
-  .contact-newsletter-card .newsletter-form .theme-icon,
-  .contact-newsletter-card .newsletter-form .icon-tabler {
     @apply w-4 h-4;
   }
 
@@ -71,11 +59,6 @@
   .download-widget-link .icon-tabler {
     width: 0.85rem;
     height: 0.85rem;
-  }
-  .download-newsletter-widget .newsletter-form .theme-icon,
-  .download-newsletter-widget .newsletter-form .icon-tabler {
-    width: 0.95rem;
-    height: 0.95rem;
   }
   .download-help-art .theme-icon,
   .download-help-art .icon-tabler {

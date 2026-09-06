@@ -398,9 +398,6 @@
   .nav-panel-heading span {
     @apply font-display text-xl leading-none text-brand-deep;
   }
-  .nav-panel-heading small {
-    @apply text-xs text-muted;
-  }
   .nav-panel-list {
     @apply mt-3 grid grid-cols-2 gap-1 p-0;
     list-style: none;
@@ -411,11 +408,6 @@
   .nav-panel-list .desktop-nav-link,
   .nav-panel-list .desktop-nav-trigger {
     @apply min-h-12 w-full justify-between rounded-md px-3 py-2 text-left text-sm font-semibold;
-  }
-  .nav-panel-list .desktop-nav-link:hover,
-  .nav-panel-list .desktop-nav-trigger:hover,
-  .nav-panel-list > li[data-open="true"] > .desktop-nav-trigger {
-    @apply bg-surface-alt;
   }
   .nav-panel-list .nav-chevron {
     transform: rotate(-90deg);
@@ -509,19 +501,6 @@
       @apply hidden;
     }
   }
-  @variant max-lg {
-    .desktop-nav-wrap {
-      @apply hidden;
-    }
-    .mobile-toggle {
-      display: inline-grid;
-    }
-    .mobile-nav {
-      @apply block;
-    }
-  }
-
-  /* Responsive navigation dimensions formerly isolated in home-responsive.css. */
   @variant lg {
     .site-topbar,
     .topbar-inner {
@@ -533,9 +512,6 @@
     }
     .brand-copy strong {
       line-height: 1.05;
-    }
-    .desktop-nav-wrap {
-      @apply flex justify-end;
     }
     .desktop-nav-link,
     .desktop-nav-trigger {
@@ -552,8 +528,29 @@
     }
   }
 
-  /* Responsive rules relocated from home-documents-contact.css. */
+  /* Responsive navigation dimensions formerly isolated in home-responsive.css. */
+  @variant xl {
+    .desktop-nav-wrap {
+      @apply min-w-0 overflow-visible;
+    }
+    .desktop-nav {
+      @apply min-w-0 flex-nowrap;
+    }
+    .desktop-nav > li {
+      flex: none;
+    }
+  }
+
   @variant max-lg {
+    .desktop-nav-wrap {
+      @apply hidden;
+    }
+    .mobile-toggle {
+      display: inline-grid;
+    }
+    .mobile-nav {
+      @apply block;
+    }
     .brand-copy strong {
       @apply text-base;
     }
@@ -572,6 +569,8 @@
       min-height: 4.4rem;
     }
   }
+
+  /* Responsive rules relocated from home-documents-contact.css. */
 }
 
 @layer components {
@@ -586,9 +585,6 @@
       @apply min-w-0 mr-auto;
       flex: 1 1 auto;
       gap: 0.65rem;
-    }
-    .desktop-nav-wrap {
-      @apply hidden;
     }
     .brand-copy {
       @apply min-w-0;
@@ -617,10 +613,6 @@
     .mobile-menu-cta {
       @apply mt-5 min-h-12;
     }
-  }
-
-  /* Responsive shell rules consolidated from institutional shell layer. */
-  @variant max-lg {
     .topbar-contact span:first-child,
     .topbar-links a:nth-child(n + 3) {
       @apply hidden;
@@ -629,6 +621,8 @@
       @apply justify-between;
     }
   }
+
+  /* Responsive shell rules consolidated from institutional shell layer. */
   @variant max-sm {
     .site-topbar {
       @apply hidden;
@@ -651,16 +645,5 @@
   .nav-overflow-panel .nav-panel-list {
     @apply overflow-auto;
     max-height: min(55vh, 32rem);
-  }
-  @variant xl {
-    .desktop-nav-wrap {
-      @apply min-w-0 overflow-visible;
-    }
-    .desktop-nav {
-      @apply min-w-0 flex-nowrap;
-    }
-    .desktop-nav > li {
-      flex: none;
-    }
   }
 }

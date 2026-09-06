@@ -69,5 +69,4 @@
   .gallery-lightbox-trigger img {
     @apply block h-full w-full object-cover;
   }
-
 }

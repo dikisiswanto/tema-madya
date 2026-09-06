@@ -53,25 +53,14 @@
     @apply text-base;
   }
 
-  /* RC10.12.38 — CMS-shaped extracurricular icon presentation. */
+  /* CMS-shaped extracurricular icon presentation. Icon-only rules live here;
+   card/layout ownership remains in rich-intro.css. */
   .extra-inline-item {
     @apply flex min-w-0 items-center gap-3;
   }
   .extra-inline-icon {
     @apply grid h-12 shrink-0 place-items-center rounded-full border border-line bg-white;
     color: var(--rich-icon-color);
-  }
-  .rich-extra-grid {
-    @apply grid gap-4 sm:grid-cols-2 xl:grid-cols-3;
-  }
-  .rich-extra-card {
-    @apply flex min-w-0 min-h-48 flex-col rounded-lg border border-line bg-white p-5 shadow-soft transition-[transform,box-shadow,border-color] duration-200;
-  }
-  .rich-extra-card:hover {
-    @apply -translate-y-0.5 border-slate-300 shadow-float;
-  }
-  .rich-extra-card-head {
-    @apply flex items-center justify-between gap-3;
   }
   .rich-extra-card-head .rich-card-icon {
     @apply size-12 rounded-full;
@@ -83,18 +72,18 @@
     @apply w-auto h-auto text-xl;
     line-height: 1;
   }
-  .rich-extra-copy {
-    @apply mt-6 min-w-0;
+  .extra-inline-icon svg {
+    @apply block h-7 m-0;
+    width: 1.8rem;
   }
-  .rich-extra-copy h2 {
-    @apply m-0 font-display text-lg font-semibold leading-tight text-brand;
+  .extra-inline-icon i {
+    @apply inline-block w-auto h-auto m-0 text-3xl;
+    line-height: 1;
   }
-  .rich-extra-copy p {
-    @apply mt-2 text-xs leading-6 text-muted;
+  .extra-inline-item > span:last-child {
+    @apply static font-sans text-sm font-bold text-center text-ink;
+    max-width: 18ch;
+    line-height: 1.35;
   }
-  .rich-extra-index {
-    @apply text-xs font-bold tracking-[.12em] text-muted;
-  }
-
   /* RC10.12.41 — final homepage polish and route-safe rich links. */
 }

@@ -1,26 +1,5 @@
 @layer components {
-  @variant xl {
-    .madya-theme .home-page .quick-service-grid-count-1 {
-      grid-template-columns: 1fr;
-    }
-    .madya-theme .home-page .quick-service-grid-count-2 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .madya-theme .home-page .quick-service-grid-count-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    .madya-theme .home-page .quick-service-grid-count-4 {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-    .madya-theme .home-page .quick-service-grid-count-5 {
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-    }
-    .madya-theme .home-page .quick-service-grid-count-6 {
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-    }
-  }
-
-  .madya-theme .home-stat-icon {
+  :where(.madya-theme) .home-stat-icon {
     @apply w-10 h-10 text-2xl;
     display: inline-grid;
     place-items: center;
@@ -28,151 +7,78 @@
     color: var(--color-accent);
     line-height: 1;
   }
-  .madya-theme .home-stat-icon i {
+  :where(.madya-theme) .home-stat-icon i {
     font-size: inherit;
     line-height: 1;
   }
 
-  .madya-theme .madya-media-fallback {
+  :where(.madya-theme) .madya-media-fallback {
     @apply grid w-full min-h-48;
     place-items: center;
     background: #eef2f5;
     color: var(--color-brand);
   }
-  .madya-theme .madya-media-fallback i {
+  :where(.madya-theme) .madya-media-fallback i {
     @apply text-5xl;
     line-height: 1;
   }
-  .madya-theme .madya-media-fallback-teacher {
+  :where(.madya-theme) .madya-media-fallback-teacher {
     @apply min-h-0;
     aspect-ratio: 9 / 11;
   }
 
   @variant xl {
-    .madya-theme .home-page .quick-service strong,
-    .madya-theme .home-page .quick-service small,
-    .madya-theme .home-page .home-stat-item span,
-    .madya-theme .home-page .principal-description,
-    .madya-theme .home-page .principal-message strong,
-    .madya-theme .home-page .program-showcase-body p,
-    .madya-theme .home-page .program-showcase-body h3,
-    .madya-theme .home-page .extra-inline-item > span:last-child,
-    .madya-theme .home-page .madya-teacher-card strong,
-    .madya-theme .home-page .madya-teacher-card span,
-    .madya-theme .home-page .achievement-list-row strong,
-    .madya-theme .home-page .achievement-list-row small,
-    .madya-theme .home-page .achievement-list-row time,
-    .madya-theme .home-page .news-home-side strong,
-    .madya-theme .home-page .news-home-side small,
-    .madya-theme .home-page .agenda-item h3,
-    .madya-theme .home-page .agenda-item p,
-    .madya-theme .home-page .testimonial-person strong,
-    .madya-theme .home-page .testimonial-person small,
-    .madya-theme .home-page .document-home-row strong,
-    .madya-theme .home-page .document-home-row small,
-    .madya-theme .home-page .contact-strip-grid b,
-    .madya-theme .home-page .contact-strip-grid small,
-    .madya-theme .home-page .spmb-home-banner p:not(.section-kicker) {
-      @apply text-sm;
-      line-height: 1.55;
-    }
-    .madya-theme .home-page .program-showcase-body h3,
-    .madya-theme .home-page .madya-teacher-card strong,
-    .madya-theme .home-page .achievement-list-row strong,
-    .madya-theme .home-page .document-home-row strong {
-      font-weight: 650;
-    }
-
-    .madya-theme .home-page .contact-strip-grid {
+    :where(.home-page) .contact-strip-grid {
       @apply gap-4;
     }
-    .madya-theme .home-page .contact-strip-grid > div {
+    :where(.home-page) .contact-strip-grid > div {
       min-height: 4.5rem;
       padding: 0.85rem 1rem;
       gap: 0.65rem;
     }
-    .madya-theme .home-page .contact-strip-grid > div > :is(svg, i) {
+    :where(.home-page) .contact-strip-grid > div > :is(svg, i) {
       @apply w-5 h-5 text-xl;
       flex: 0 0 1.25rem;
     }
-    .madya-theme .home-page .contact-strip-grid b {
+    :where(.home-page) .contact-strip-grid b {
       @apply text-base;
       line-height: 1.35;
     }
-    .madya-theme .home-page .contact-strip-grid small {
+    :where(.home-page) .contact-strip-grid small {
       @apply text-sm;
       line-height: 1.5;
     }
-    .madya-theme .home-page .quick-service strong {
+    :where(.home-page) .quick-service strong {
       @apply text-base;
       line-height: 1.4;
     }
-    .madya-theme .home-page .quick-service small {
+    :where(.home-page) .quick-service small {
       @apply text-sm;
       line-height: 1.5;
     }
   }
 
   @variant max-md {
-    .madya-theme .site-footer .footer-newsletter-column > p {
+    :where(.madya-theme) .site-footer .footer-newsletter-column > p {
       @apply text-xs;
       line-height: 1.5;
     }
-    .madya-theme .site-footer .footer-newsletter-column .footer-title {
+    .site-footer .footer-newsletter-column .footer-title {
       @apply text-base;
       line-height: 1.35;
     }
-    .madya-theme .home-page .home-stat-icon {
+    :where(.home-page) .home-stat-icon {
       @apply w-9 h-9 text-2xl;
       flex-basis: 2.25rem;
     }
-    .madya-theme .home-page .madya-media-fallback i {
+    :where(.home-page) .madya-media-fallback i {
       @apply text-4xl;
-    }
-  }
-
-  @variant xl {
-    .madya-theme .home-page .quick-service-grid-count-1 .quick-service,
-    .madya-theme .home-page .quick-service-grid-count-2 .quick-service,
-    .madya-theme .home-page .quick-service-grid-count-3 .quick-service,
-    .madya-theme .home-page .quick-service-grid-count-4 .quick-service,
-    .madya-theme .home-page .quick-service-grid-count-5 .quick-service,
-    .madya-theme .home-page .quick-service-grid-count-6 .quick-service {
-      @apply justify-center;
-      border-top: 0;
-      border-right: 1px solid var(--color-line);
-    }
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-1
-      .quick-service:last-child,
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-2
-      .quick-service:last-child,
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-3
-      .quick-service:last-child,
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-4
-      .quick-service:last-child,
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-5
-      .quick-service:last-child,
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-6
-      .quick-service:last-child {
-      border-right: 0;
     }
   }
 }
 
 @layer components {
-  .home-page .section-heading h2 {
+  :where(.home-page) .section-heading h2 {
     @apply text-3xl;
   }
 }

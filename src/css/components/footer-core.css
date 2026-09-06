@@ -16,12 +16,6 @@
   .footer-intro address {
     margin-top: 0.9rem;
   }
-  .footer-kicker,
-  .footer-title {
-    @apply font-extrabold uppercase;
-    color: #d5b26a;
-    letter-spacing: 0.14em;
-  }
   .footer-title {
     margin: 0 0 0.8rem;
   }
@@ -44,13 +38,6 @@
   }
 
   @variant md {
-    .editorial-split,
-    .dark-feature-grid,
-    .section-cta-inner,
-    .contact-page-grid,
-    .article-layout {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
     .madya-news-card,
     .news-card-featured {
       grid-template-columns: 1fr;
@@ -61,13 +48,6 @@
     .madya-footer-grid {
       grid-template-columns: 1.7fr repeat(3, 1fr);
     }
-  }
-  .news-feature-item,
-  .collection-card,
-  .activity-card,
-  .teacher-portrait,
-  .hero-principal-card {
-    transform: translateZ(0);
   }
 
   @variant max-md {

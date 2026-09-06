@@ -155,15 +155,6 @@
     font-weight: 650;
     line-height: 1.55;
   }
-  .identity-table > .identity-row-legacy {
-    padding: 1rem 0;
-  }
-  .identity-table > .identity-row-legacy span {
-    @apply font-sans text-xs;
-  }
-  .identity-table > .identity-row-legacy strong {
-    @apply font-sans text-base;
-  }
   @variant max-sm {
     .identity-row {
       @apply gap-1;

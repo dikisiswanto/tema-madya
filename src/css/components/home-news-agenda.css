@@ -124,6 +124,21 @@
   }
 
   /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
+  @variant md {
+    .news-home-side strong {
+      @apply text-xs;
+    }
+    .news-home-side small {
+      @apply text-xs;
+    }
+    .agenda-item h3 {
+      @apply text-xs;
+    }
+    .agenda-item p {
+      @apply text-xs;
+    }
+  }
+
   @variant lg {
     .news-home-row {
       grid-template-columns: 1fr 1fr;
@@ -146,7 +161,6 @@
     }
     .featured-news-home h3 {
       @apply text-sm;
-      line-height: 1.03;
     }
     .featured-news-home small {
       @apply text-xs;
@@ -165,11 +179,9 @@
       height: 2.3rem;
     }
     .news-home-side strong {
-      @apply text-xs;
       line-height: 1.2;
     }
     .news-home-side small {
-      @apply text-xs;
       margin-top: 0.1rem;
     }
     .agenda-item {
@@ -192,26 +204,10 @@
       @apply text-xs;
     }
     .agenda-item p {
-      @apply text-xs;
       margin-top: 0.1rem;
     }
     .agenda-item > svg {
       width: 0.65rem;
-    }
-  }
-
-  @variant 2xl {
-    .featured-news-home h3 {
-      @apply text-2xl;
-    }
-    .news-home-side strong {
-      @apply text-xs;
-    }
-    .agenda-item h3 {
-      @apply text-xs;
-    }
-    .agenda-item p {
-      @apply text-xs;
     }
   }
 
@@ -230,11 +226,11 @@
     }
   }
 
-  @variant md {
-    .news-home-side strong {
-      @apply text-xs;
+  @variant 2xl {
+    .featured-news-home h3 {
+      @apply text-2xl;
     }
-    .news-home-side small {
+    .news-home-side strong {
       @apply text-xs;
     }
     .agenda-item h3 {
@@ -245,23 +241,20 @@
     }
   }
 
-  @variant max-md {
-    .news-home-row {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  /* Responsive rules relocated from home-documents-contact.css. */
   @variant max-lg {
     .news-home-row {
       grid-template-columns: 1fr;
     }
   }
 
-  /* Consolidated from historical institutional shell layer. */
-  .news-feature-grid > .madya-news-card:first-child {
-    grid-row: span 2;
+  /* Responsive rules relocated from home-documents-contact.css. */
+  @variant max-md {
+    .news-home-row {
+      grid-template-columns: 1fr;
+    }
   }
+
+  /* Consolidated from historical institutional shell layer. */
   .madya-news-card {
     @apply rounded-2xl overflow-hidden border-line bg-white;
   }

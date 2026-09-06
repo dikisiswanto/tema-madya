@@ -11,23 +11,24 @@
     @apply min-w-0;
   }
   .article-header {
-    max-width: 48rem;
-    margin-bottom: 1.35rem;
+    max-width: 50rem;
+    margin-bottom: 1.4rem;
   }
   .article-category {
     @apply inline-flex min-h-7 items-center rounded-md bg-brand-soft px-3 text-xs font-bold uppercase tracking-[.06em] text-brand;
   }
   .article-header h1 {
     @apply font-display font-semibold text-brand;
-    margin: 0.7rem 0 0.8rem;
+    margin: 0.55rem 0 0.8rem;
     max-width: 24ch;
-    font-size: clamp(2rem, 3vw, 2.65rem);
-    line-height: 1.06;
-    letter-spacing: -0.025em;
+    font-size: clamp(2.2rem, 4.3vw, 4rem);
+    line-height: 0.98;
+    letter-spacing: -0.045em;
     text-wrap: balance;
   }
   .article-meta {
-    @apply flex flex-wrap items-center gap-x-5 gap-y-2 text-xs leading-5 text-muted;
+    @apply flex flex-wrap text-muted;
+    gap: 0.7rem;
   }
   .article-meta span {
     @apply inline-flex items-center gap-1.5;
@@ -36,9 +37,8 @@
     @apply size-4 text-brand;
   }
   .article-cover {
-    @apply overflow-hidden border-line bg-surface-alt;
-    margin: 1.3rem 0 1.65rem;
-    border-radius: 0.65rem;
+    @apply overflow-hidden rounded-2xl border-line;
+    margin: 0 0 1.5rem;
   }
   .article-cover img {
     @apply block w-full object-cover;
@@ -51,9 +51,9 @@
   }
   .article-prose {
     @apply text-base;
-    max-width: 70ch;
-    color: #263750;
-    line-height: 1.82;
+    max-width: 74ch;
+    color: #2d3b53;
+    line-height: 1.8;
   }
   .article-prose p {
     margin: 0 0 1.1rem;
@@ -83,11 +83,12 @@
     margin: 0.35rem 0;
   }
   .article-prose blockquote {
-    @apply font-display text-base bg-brand-soft text-brand;
+    @apply font-display text-base text-brand;
     margin: 1.5rem 0;
     padding: 1rem 1.2rem;
-    border-left: 3px solid var(--color-accent);
+    border-left: 3px solid #d89a2b;
     border-radius: 0.45rem;
+    background: #f8fafd;
     line-height: 1.55;
   }
   .article-prose img {
@@ -121,8 +122,8 @@
     padding-top: 1.2rem;
   }
   .article-nav-card {
-    @apply min-w-0 border-line bg-white;
-    padding: 1rem 1.1rem;
+    @apply block min-w-0 border-line bg-white;
+    padding: 1rem 1.5rem;
     border-radius: 0.65rem;
     box-shadow: var(--shadow-soft);
     transition:
@@ -397,44 +398,15 @@
       grid-column: auto;
     }
   }
-  @variant max-sm {
-    .article-related-grid {
+  @variant max-md {
+    .comment-form-grid {
       grid-template-columns: 1fr;
     }
-    .share-actions {
-      gap: 0.35rem;
+    .comment-form-footer {
+      @apply items-start flex-col;
     }
-    .share-actions span {
-      @apply text-xs;
-    }
-  }
-  .page-hero-article-detail-hero .page-hero-inner {
-    @apply pb-8;
-    padding-top: 2.1rem;
-  }
-  .page-hero-article-detail-hero .page-hero-inner .breadcrumb {
-    @apply mb-3 text-xs;
-  }
-  .page-hero-article-detail-hero .page-hero-inner h1 {
-    max-width: 12ch;
-    font-size: clamp(2rem, 3.4vw, 2.65rem);
-  }
-  .page-hero-article-detail-hero .page-hero-inner > p:last-child {
-    @apply text-xs;
-    max-width: 42rem;
-    margin-top: 0.65rem;
-    line-height: 1.55;
-  }
-  @variant max-md {
-    .page-hero-article-detail-hero .page-hero-inner {
-      padding-top: 1.8rem;
-      padding-bottom: 1.7rem;
-    }
-    .page-hero-article-detail-hero .page-hero-inner h1 {
-      font-size: clamp(2rem, 9vw, 2.6rem);
-    }
-    .page-hero-article-detail-hero .page-hero-inner > p:last-child {
-      @apply text-xs;
+    .comment-form-footer .button {
+      @apply w-full justify-center;
     }
   }
 
@@ -541,77 +513,20 @@
   .article-archive-list b {
     @apply inline-grid min-w-6 place-items-center rounded-full bg-surface-alt px-1.5 py-0.5 text-xs font-bold text-brand;
   }
-  @variant max-md {
-    .comment-form-grid {
+  @variant max-sm {
+    .article-related-grid {
       grid-template-columns: 1fr;
     }
-    .comment-form-footer {
-      @apply items-start flex-col;
+    .share-actions {
+      gap: 0.35rem;
     }
-    .comment-form-footer .button {
-      @apply w-full justify-center;
-    }
-  }
-
-  /* RC10.12.24 — Canonical news-list parity: PHP + playground share one visual contract. */
-
-  /* Consolidated from historical institutional shell layer. */
-  .article-header {
-    max-width: 50rem;
-    margin-bottom: 1.4rem;
-  }
-  .article-header h1 {
-    @apply text-brand;
-    margin: 0.55rem 0 0.8rem;
-    font-size: clamp(2.2rem, 4.3vw, 4rem);
-    line-height: 0.98;
-    letter-spacing: -0.045em;
-  }
-  .article-meta {
-    @apply flex flex-wrap text-muted;
-    gap: 0.7rem;
-  }
-  .article-cover {
-    @apply overflow-hidden rounded-2xl border-line;
-    margin: 0 0 1.5rem;
-  }
-  .article-cover img {
-    @apply w-full object-cover;
-    max-height: 34rem;
-  }
-  .article-prose {
-    max-width: 74ch;
-    color: #2d3b53;
-    line-height: 1.8;
-  }
-  .article-prose h2,
-  .article-prose h3 {
-    @apply text-brand;
-  }
-  .article-prose blockquote {
-    @apply text-brand;
-    margin: 1.5rem 0;
-    padding: 1rem 1.2rem;
-    border-left: 3px solid #d89a2b;
-    background: #f8fafd;
-  }
-}
-
-@layer components {
-  @variant max-lg {
-    .article-layout {
-      grid-template-columns: 1fr;
+    .share-actions span {
+      @apply text-xs;
     }
   }
-}
 
-@layer components {
-  .article-nav-card {
-    @apply block;
-    padding: 1rem 1.5rem;
-  }
   .article-tags span {
-    @apply inline-flex items-center rounded-full text-xs border-line;
+    @apply inline-flex items-center rounded-full border-line text-xs;
     min-height: 1.8rem;
     margin: 0.25rem 0.35rem 0.25rem 0;
     padding: 0.2rem 0.65rem;

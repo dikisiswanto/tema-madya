@@ -1,162 +1,20 @@
 @layer components {
   /* Six service rail */
   .home-quick-services {
-    @apply relative;
+    @apply relative pt-0;
     z-index: 8;
     margin-top: -1.15rem;
   }
-  .quick-service-grid {
-    @apply grid gap-0 py-2;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    border-radius: 0.55rem;
-  }
-  .quick-service:last-child {
-    border-right: 0;
-  }
 
-  .quick-service:nth-child(even) .quick-service-icon {
-    color: #d89a2b;
+  .quick-service-grid {
+    @apply grid justify-center gap-0 overflow-hidden rounded-lg;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border: 1px solid var(--color-line);
   }
 
   .quick-service {
-    min-height: 4.1rem;
-    gap: 0.7rem;
-    padding: 0.5rem 1rem;
-    border-right: 1px solid var(--color-line);
-  }
-  .quick-service-icon {
-    width: 2.2rem;
-    height: 2.2rem;
-    color: var(--color-brand);
-  }
-  .quick-service-icon svg {
-    width: 1.55rem;
-    height: 1.55rem;
-    stroke-width: 1.75;
-  }
-  .quick-service strong {
-    @apply text-xs font-extrabold;
-    color: var(--color-brand);
-    line-height: 1.2;
-  }
-  .quick-service small {
-    @apply text-xs;
-    margin-top: 0.22rem;
-    color: var(--color-muted);
-    line-height: 1.35;
-  }
-
-  /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
-  @variant lg {
-    .home-quick-services {
-      @apply mt-0;
-    }
-    .quick-service-grid {
-      @apply p-0 rounded-none shadow-none border-0;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-    }
-    .quick-service {
-      min-height: 4.95rem;
-      gap: 0.55rem;
-      padding: 0.65rem 0.8rem;
-    }
-    .quick-service-icon {
-      width: 1.65rem;
-      height: 1.65rem;
-    }
-    .quick-service-icon svg {
-      @apply w-5 h-5;
-    }
-    .quick-service strong {
-      @apply text-xs;
-    }
-    .quick-service small {
-      @apply text-xs;
-      margin-top: 0.14rem;
-      line-height: 1.3;
-    }
-  }
-
-  @variant 2xl {
-    .quick-service-grid {
-      padding: 1rem 1.15rem;
-    }
-    .quick-service {
-      min-height: 4.75rem;
-      padding: 0.65rem 1.15rem;
-    }
-    .quick-service strong {
-      @apply text-xs;
-    }
-    .quick-service small {
-      @apply text-xs;
-    }
-  }
-
-  @variant xl {
-    .quick-service-grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .quick-service:nth-child(3) {
-      border-right: 0;
-    }
-    .quick-service:nth-child(n + 4) {
-      border-top: 1px solid var(--color-line);
-    }
-  }
-
-  @variant max-md {
-    .quick-service-grid {
-      @apply bg-white shadow-sm border border-line rounded-lg;
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .quick-service:nth-child(2n) {
-      border-right: 0;
-    }
-    .quick-service:nth-child(n + 4) {
-      border-top: 1px solid var(--color-line);
-    }
-  }
-
-  /* Responsive rules relocated from home-documents-contact.css. */
-  @variant max-lg {
-    .quick-service-grid {
-      grid-template-columns: repeat(1, 1fr);
-    }
-    .quick-service:nth-child(2n) {
-      border-right: 0;
-    }
-    .quick-service:nth-child(n + 4) {
-      border-top: 1px solid var(--color-line);
-    }
-  }
-  @variant max-sm {
-    .quick-service-grid {
-      grid-template-columns: 1fr;
-    }
-    .quick-service {
-      border-right: 0;
-    }
-    .quick-service:nth-child(n + 4) {
-      border-top: 1px solid var(--color-line);
-    }
-  }
-
-  /* Consolidated from historical institutional shell layer. */
-  .madya-section {
-    padding-block: clamp(3.75rem, 7vw, 6rem);
-  }
-
-  .home-quick-services {
-    @apply pt-0;
-  }
-  .quick-service-grid {
-    @apply grid rounded-2xl border-line;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 0.65rem;
-  }
-  .quick-service {
-    @apply flex items-center min-w-0 border-r border-line;
+    @apply flex min-w-0 items-center rounded-none border-r border-line;
+    min-height: 6rem;
     gap: 0.65rem;
     padding: 0.55rem 0.45rem;
   }
@@ -164,15 +22,14 @@
     border-right: 0;
   }
   .quick-service-icon {
-    @apply grid w-8 h-8 text-brand;
-    place-items: center;
-    flex: none;
-  }
-  .quick-service:nth-child(even) .quick-service-icon {
-    color: #d89a2b;
+    @apply grid h-8 w-8 shrink-0 place-items-center text-brand;
   }
   .quick-service-icon svg {
-    @apply w-5 h-5;
+    @apply h-5 w-5;
+    stroke-width: 1.75;
+  }
+  .quick-service:nth-child(even) .quick-service-icon {
+    color: var(--color-accent);
   }
   .quick-service strong {
     @apply block text-brand;
@@ -180,118 +37,62 @@
   }
   .quick-service small {
     @apply block text-muted;
-    line-height: 1.3;
     margin-top: 0.15rem;
+    line-height: 1.3;
   }
-}
 
-@layer components {
-  @variant max-sm {
-    .quick-service {
-      @apply border-b border-line;
-      border-right: 0;
-      padding-block: 0.65rem;
+  @variant lg {
+    .home-quick-services {
+      @apply mt-0;
     }
-    .quick-service:nth-last-child(-n + 2) {
-      border-bottom: 0;
-    }
-  }
-}
-
-@layer components {
-  .quick-service-grid {
-    @apply grid justify-center gap-0 overflow-hidden rounded-lg;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-  }
-
-  .quick-service-grid .quick-service {
-    @apply min-w-0 rounded-none min-h-24;
-    border-right: 1px solid var(--color-line);
-    border-bottom: 0;
-  }
-  .quick-service-grid .quick-service:last-child {
-    border-right: 0;
-  }
-
-  @variant max-xl {
     .quick-service-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      @apply border-0 rounded-none p-0 shadow-none;
     }
-    .quick-service-grid .quick-service:nth-child(3n) {
-      border-right: 0;
+    .quick-service {
+      min-height: 4.95rem;
+      gap: 0.55rem;
+      padding: 0.65rem 0.8rem;
     }
-    .madya-theme
-      .home-page
-      .quick-service-grid
-      .quick-service:nth-child(n + 4) {
-      border-top: 1px solid var(--color-line);
+    .quick-service-icon {
+      @apply h-[1.65rem] w-[1.65rem];
+    }
+    .quick-service-icon svg {
+      @apply h-5 w-5;
+    }
+  }
+
+  @variant 2xl {
+    .quick-service-grid {
+      padding: 1rem 1.15rem;
     }
   }
 
   @variant max-lg {
     .quick-service-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      @apply border border-line rounded-lg shadow-sm;
     }
-    .quick-service-grid .quick-service:nth-child(3n) {
-      border-right: 1px solid var(--color-line);
-    }
-    .quick-service-grid .quick-service:nth-child(2n) {
+    .quick-service:nth-child(2n) {
       border-right: 0;
     }
-    .madya-theme
-      .home-page
-      .quick-service-grid
-      .quick-service:nth-child(n + 3) {
+    .quick-service:nth-child(n + 3) {
       border-top: 1px solid var(--color-line);
-    }
-
-    /* Center incomplete final rows without introducing a third column. */
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-3
-      .quick-service:last-child,
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-5
-      .quick-service:last-child {
-      grid-column: 1 / -1;
-      width: 50%;
-      justify-self: center;
-      border-right: 0;
-    }
-    .quick-service-grid-count-1 .quick-service,
-    .quick-service-grid-count-2 .quick-service {
-      border-top: 0;
     }
   }
 
   @variant max-sm {
     .quick-service-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr;
       border-radius: 0.4rem;
     }
-    .quick-service-grid .quick-service {
+    .quick-service {
       min-height: 5.75rem;
+      border-right: 0;
+      border-bottom: 1px solid var(--color-line);
       padding-block: 0.7rem;
     }
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-3
-      .quick-service:last-child,
-    .madya-theme
-      .home-page
-      .quick-service-grid-count-5
-      .quick-service:last-child {
-      width: 50%;
-    }
-  }
-
-  @variant min-md {
-    .quick-service-grid-count-1 .quick-service {
-      grid-column: 1 / -1;
-      width: min(50%, 20rem);
-      justify-self: center;
-      border-right: 0;
+    .quick-service:nth-last-child(-n + 2) {
+      border-bottom: 0;
     }
   }
 }

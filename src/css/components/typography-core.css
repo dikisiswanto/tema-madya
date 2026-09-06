@@ -54,15 +54,6 @@
   .button-light:hover {
     background: #f8f8f3;
   }
-  .section-heading h2,
-  .madya-section-title,
-  .contact-display-title,
-  .page-hero-inner h1,
-  .display-title,
-  .program-feature-panel h3,
-  .testimonial-feature-card blockquote {
-    text-wrap: balance;
-  }
 
   /* Canonical shared section heading scale. */
   .section-heading h2 {

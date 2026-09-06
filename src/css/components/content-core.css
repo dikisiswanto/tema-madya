@@ -1,8 +1,4 @@
 @layer components {
-  .madya-news-filter a.is-active,
-  .madya-news-filter a:hover {
-    @apply text-brand-deep;
-  }
   .madya-news-pagination {
     @apply mt-8;
   }
@@ -98,21 +94,21 @@
   }
 
   /* Consolidated from historical institutional shell layer. */
-  .madya-theme input,
-  .madya-theme textarea,
-  .madya-theme select {
+  :where(.madya-theme) input,
+  :where(.madya-theme) textarea,
+  :where(.madya-theme) select {
     @apply w-full border-line bg-white text-ink;
     border-radius: 0.55rem;
     padding: 0.72rem 0.8rem;
     outline: none;
   }
-  .madya-theme input:focus,
-  .madya-theme textarea:focus,
-  .madya-theme select:focus {
+  :where(.madya-theme) input:focus,
+  :where(.madya-theme) textarea:focus,
+  :where(.madya-theme) select:focus {
     border-color: #8aa0bf;
     box-shadow: 0 0 0 3px rgba(7, 42, 99, 0.08);
   }
-  .madya-theme textarea {
+  :where(.madya-theme) textarea {
     @apply min-h-36;
     resize: vertical;
   }

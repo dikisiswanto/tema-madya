@@ -57,6 +57,12 @@
   }
 
   /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
+  @variant md {
+    .testimonial-feature blockquote {
+      @apply text-sm;
+    }
+  }
+
   @variant lg {
     .gallery-home-grid-compact {
       grid-template-columns: repeat(4, 1fr);
@@ -73,7 +79,6 @@
       left: 0.65rem;
     }
     .testimonial-feature blockquote {
-      @apply text-xs;
       line-height: 1.5;
     }
     .testimonial-person {
@@ -104,12 +109,13 @@
     }
   }
 
-  @variant md {
-    .testimonial-feature blockquote {
-      @apply text-sm;
+  @variant max-lg {
+    .gallery-home-grid-compact {
+      grid-template-rows: 6.5rem;
     }
   }
 
+  /* Responsive rules relocated from home-documents-contact.css. */
   @variant max-md {
     .gallery-home-grid-compact {
       grid-template-columns: repeat(2, 1fr);
@@ -119,17 +125,9 @@
       min-height: 13rem;
     }
   }
-
-  /* Responsive rules relocated from home-documents-contact.css. */
-  @variant max-lg {
-    .gallery-home-grid-compact {
-      grid-template-rows: 6.5rem;
-    }
-  }
-  @variant max-sm {
-    .gallery-home-grid-compact {
-      grid-template-columns: repeat(2, 1fr);
-      grid-template-rows: 6.5rem 6.5rem;
+  @variant max-md {
+    .gallery-home-grid {
+      gap: 0.45rem;
     }
   }
 
@@ -159,9 +157,10 @@
     text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
   }
 
-  @variant max-md {
-    .gallery-home-grid {
-      gap: 0.45rem;
+  @variant max-sm {
+    .gallery-home-grid-compact {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: 6.5rem 6.5rem;
     }
   }
 }

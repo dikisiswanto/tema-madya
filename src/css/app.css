@@ -4,7 +4,6 @@
 @import "./components/primitives.css";
 @import "./components/typography-core.css";
 @import "./components/site-typography.css";
-@import "./components/site-readability.css";
 @import "./components/navigation-core.css";
 @import "./components/content-core.css";
 @import "./components/content-prose.css";
@@ -28,14 +27,10 @@
 @import "./components/static-page-core.css";
 @import "./components/contact-page.css";
 @import "./components/downloads-page.css";
-@import "./components/downloads-readability.css";
 @import "./components/news-list.css";
 @import "./components/news-detail.css";
 @import "./components/rich-home.css";
 @import "./components/rich-core.css";
-@import "./components/rich-visual.css";
-@import "./components/rich-intro.css";
-@import "./components/rich-readability.css";
 @import "./components/agenda-row.css";
 @import "./components/media-fallbacks.css";
 @import "./components/footer-core.css";

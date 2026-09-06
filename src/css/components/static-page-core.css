@@ -131,12 +131,6 @@
     @apply size-4;
   }
 
-  @variant max-lg {
-    .static-page-layout {
-      @apply grid-cols-1;
-    }
-  }
-
   @variant xl {
     .static-page-layout {
       grid-template-columns: minmax(0, 1fr) 19rem;
@@ -159,6 +153,12 @@
     }
     .static-newsletter-card p:not(.eyebrow) {
       @apply text-xs;
+    }
+  }
+
+  @variant max-lg {
+    .static-page-layout {
+      @apply grid-cols-1;
     }
   }
 }

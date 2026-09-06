@@ -137,14 +137,14 @@
   }
 }
 
-@variant max-md {
-  body.madya-theme {
-    @apply text-sm;
-  }
-}
-
 @variant lg {
   body.madya-theme {
     @apply text-base;
+  }
+}
+
+@variant max-md {
+  body.madya-theme {
+    @apply text-sm;
   }
 }

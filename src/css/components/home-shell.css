@@ -1,33 +1,33 @@
 @layer components {
-  .home-page {
+  :where(.home-page) {
     @apply text-base;
     --home-container: min(90vw, 108rem);
     --home-soft: #f7f9fc;
     color: var(--color-ink);
   }
 
-  .home-page .theme-container,
-  .home-page + .site-footer .theme-container,
-  .home-page + .site-footer .footer-grid-rich {
+  :where(.home-page) .theme-container,
+  :where(.home-page) + .site-footer .theme-container,
+  :where(.home-page) + .site-footer .footer-grid-rich {
     width: min(calc(100% - 3rem), var(--home-container));
   }
 
-  .home-page .home-section {
+  :where(.home-page) .home-section {
     padding-block: clamp(3.5rem, 4.4vw, 5.25rem);
   }
-  .home-page .section-soft {
+  :where(.home-page) .section-soft {
     background: var(--home-soft);
   }
-  .home-page .section-kicker,
-  .home-page .hero-kicker {
+  :where(.home-page) .section-kicker,
+  :where(.home-page) .hero-kicker {
     @apply inline-flex items-center m-0 text-xs font-extrabold uppercase;
     gap: 0.55rem;
     color: var(--color-accent);
     line-height: 1.2;
     letter-spacing: 0.075em;
   }
-  .home-page .section-kicker::before,
-  .home-page .hero-kicker::before {
+  :where(.home-page) .section-kicker::before,
+  :where(.home-page) .hero-kicker::before {
     content: "";
     width: 1.8rem;
     height: 2px;
@@ -35,34 +35,39 @@
   }
 
   /* Canonical homepage viewport/gutter system. */
-  .home-page {
+  :where(.home-page) {
     --home-max: 108rem;
     --home-gutter: clamp(1rem, 3.35vw, 4rem);
   }
-  .home-page .theme-container,
-  .home-page + .site-footer .theme-container,
-  .home-page + .site-footer .footer-grid-rich,
+  :where(.home-page) .theme-container,
+  :where(.home-page) + .site-footer .theme-container,
+  :where(.home-page) + .site-footer .footer-grid-rich,
   .site-topbar .theme-container,
   .site-header .theme-container {
     width: min(calc(100% - (2 * var(--home-gutter))), var(--home-max));
   }
-  .home-page .home-section {
+  :where(.home-page) .home-section {
     padding-block: clamp(2.75rem, 4vw, 4.5rem);
   }
+  @variant md {
+    .home-page,
+    .site-topbar,
+    .site-header {
+      --home-gutter: 1.5rem;
+    }
+  }
   @variant lg {
-    .home-page .theme-container,
-    .home-page + .site-footer .theme-container,
-    .home-page + .site-footer .footer-grid-rich,
+    :where(.home-page) .theme-container,
+    :where(.home-page) + .site-footer .theme-container,
+    :where(.home-page) + .site-footer .footer-grid-rich,
     .site-topbar .theme-container,
     .site-header .theme-container {
       width: min(87.5vw, 105rem);
     }
   }
-  @variant 2xl {
-    .home-page,
-    .site-topbar,
-    .site-header {
-      --home-gutter: 4rem;
+  @variant lg {
+    :where(.home-page) #documents {
+      padding-block: 0.55rem;
     }
   }
   @variant xl {
@@ -72,11 +77,23 @@
       --home-gutter: 2rem;
     }
   }
-  @variant md {
+  @variant 2xl {
     .home-page,
     .site-topbar,
     .site-header {
-      --home-gutter: 1.5rem;
+      --home-gutter: 4rem;
+    }
+  }
+
+  /* Responsive rules relocated from home-documents-contact.css. */
+  @variant max-lg {
+    :where(.home-page) .theme-container,
+    :where(.home-page) + .site-footer .theme-container,
+    :where(.home-page) + .site-footer .footer-grid-rich {
+      width: min(calc(100% - 2rem), 42rem);
+    }
+    :where(.home-page) .home-section {
+      padding-block: 3.5rem;
     }
   }
   @variant max-md {
@@ -85,39 +102,22 @@
     .site-header {
       --home-gutter: 1rem;
     }
-    .home-page .home-section {
+    :where(.home-page) .home-section {
       padding-block: 2.75rem;
     }
   }
-
-  /* Responsive rules relocated from home-documents-contact.css. */
-  @variant max-lg {
-    .home-page .theme-container,
-    .home-page + .site-footer .theme-container,
-    .home-page + .site-footer .footer-grid-rich {
-      width: min(calc(100% - 2rem), 42rem);
-    }
-    .home-page .home-section {
-      padding-block: 3.5rem;
-    }
-  }
   @variant max-sm {
-    .home-page .theme-container,
-    .home-page + .site-footer .theme-container,
-    .home-page + .site-footer .footer-grid-rich {
+    :where(.home-page) .theme-container,
+    :where(.home-page) + .site-footer .theme-container,
+    :where(.home-page) + .site-footer .footer-grid-rich {
       width: calc(100% - 1.5rem);
-    }
-  }
-  @variant lg {
-    .home-page #documents {
-      padding-block: 0.55rem;
     }
   }
 }
 
 /* Consolidated from legacy compatibility layer. */
 @layer components {
-  .home-page .hero-kicker {
+  :where(.home-page) .hero-kicker {
     @apply mb-1;
   }
 }

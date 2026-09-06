@@ -1,8 +1,4 @@
 @layer components {
-  .documents-spmb-grid {
-    grid-template-columns: 1fr;
-  }
-
   .spmb-home-banner {
     @apply relative flex overflow-hidden items-center rounded-lg;
     min-height: 12.8rem;
@@ -90,49 +86,6 @@
     @apply bg-brand-deep;
   }
 
-  @variant max-lg {
-    .contact-strip-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .contact-strip-grid > div:nth-child(2n) {
-      border-right: 0;
-    }
-    .contact-strip-grid > div:nth-child(n + 3) {
-      border-top: 1px solid var(--color-line);
-    }
-    .documents-spmb-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  @variant max-sm {
-    .contact-strip-grid {
-      grid-template-columns: 1fr;
-    }
-    .contact-strip-grid > div {
-      border-right: 0;
-    }
-    .contact-strip-grid > div:nth-child(n + 2) {
-      border-top: 1px solid var(--color-line);
-    }
-    .extra-inline-list {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .spmb-home-banner > div {
-      max-width: 70%;
-    }
-    .spmb-home-banner > img {
-      width: 55%;
-    }
-  }
-
-  /* ------------------------------------------------------------
-   Homepage — homepage.png reference lock
-   The supplied reference is 1024px wide. Desktop composition
-   remains active at 960px+ so the reference does not collapse.
-   ------------------------------------------------------------ */
-
-  /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
   @variant lg {
     .spmb-home-banner {
       min-height: 8.15rem;
@@ -165,61 +118,44 @@
       margin-top: 0.08rem;
     }
   }
-}
 
-@layer components {
-  .home-faq-cta {
-    @apply flex flex-col items-start justify-between gap-5 rounded-2xl bg-surface-alt text-ink;
-    padding: clamp(1.5rem, 3vw, 2.5rem);
-    border: 1px solid var(--color-line);
-  }
-  .home-faq-cta h2 {
-    @apply font-display text-3xl;
-    max-width: 24ch;
-    margin: 0.35rem 0 0;
-    line-height: 1.05;
-  }
-  .home-faq-cta p:last-child {
-    @apply text-sm leading-6 text-muted;
-    max-width: 42rem;
-    margin: 0.65rem 0 0;
-  }
-  .home-faq-cta .section-kicker {
-    color: var(--color-accent);
-  }
-  .home-faq-cta .button {
-    @apply w-full justify-center bg-brand text-white;
-    border-color: var(--color-brand);
-  }
-  .home-faq-cta .button:hover {
-    @apply bg-brand-deep;
-    border-color: var(--color-brand-deep);
-  }
-  @variant md {
-    .home-faq-cta {
-      @apply flex-row items-center gap-8;
+  @variant max-lg {
+    .contact-strip-grid {
+      grid-template-columns: repeat(2, 1fr);
     }
-    .home-faq-cta .button {
-      @apply w-auto;
+    .contact-strip-grid > div:nth-child(2n) {
+      border-right: 0;
+    }
+    .contact-strip-grid > div:nth-child(n + 3) {
+      border-top: 1px solid var(--color-line);
     }
   }
-}
 
-@layer components {
-  .home-page .home-faq-cta {
-    @apply grid;
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .home-page .home-faq-cta .button {
-    @apply w-full justify-center;
-  }
-  @variant md {
-    .home-page .home-faq-cta {
-      @apply items-center;
-      grid-template-columns: minmax(0, 1fr) auto;
+  /* ------------------------------------------------------------
+   Homepage — homepage.png reference lock
+   The supplied reference is 1024px wide. Desktop composition
+   remains active at 960px+ so the reference does not collapse.
+   ------------------------------------------------------------ */
+
+  /* Responsive variants co-located from home-responsive.css; cascade values preserved. */
+  @variant max-sm {
+    .contact-strip-grid {
+      grid-template-columns: 1fr;
     }
-    .home-page .home-faq-cta .button {
-      @apply w-auto;
+    .contact-strip-grid > div {
+      border-right: 0;
+    }
+    .contact-strip-grid > div:nth-child(n + 2) {
+      border-top: 1px solid var(--color-line);
+    }
+    .extra-inline-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .spmb-home-banner > div {
+      max-width: 70%;
+    }
+    .spmb-home-banner > img {
+      width: 55%;
     }
   }
 }

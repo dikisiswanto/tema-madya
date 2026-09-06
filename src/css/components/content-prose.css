@@ -187,10 +187,6 @@
   }
 
   /* Tables are user-authored and may be wider than the reading column. */
-  .article-prose > table,
-  .article-prose .table-wrap {
-    @apply max-w-full overflow-x-auto;
-  }
   .article-prose > table {
     @apply block;
   }

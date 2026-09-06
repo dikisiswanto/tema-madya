@@ -5,15 +5,6 @@
     margin: 1.55rem 0 0;
     line-height: 1.8;
   }
-
-  .editorial-split,
-  .dark-feature-grid,
-  .section-cta-inner,
-  .contact-page-grid,
-  .article-layout {
-    @apply grid items-start;
-    gap: clamp(2.5rem, 6vw, 6rem);
-  }
   .section-heading-copy {
     @apply min-w-0;
   }
@@ -135,12 +126,3 @@
 }
 
 /* Mobile CTA contract. */
-
-@layer components {
-  @variant max-md {
-    .section-cta-inner .button,
-    .spmb-home-banner .button {
-      @apply w-full justify-center;
-    }
-  }
-}

@@ -1,3 +1,4 @@
+/* ===== downloads-page.css ===== */
 @layer components {
   .downloads-reference-section {
     @apply pt-0;
@@ -230,26 +231,6 @@
     color: rgba(255, 255, 255, 0.75);
     line-height: 1.5;
   }
-  .download-newsletter-widget .newsletter-form {
-    @apply relative flex gap-0;
-    z-index: 2;
-    margin-top: 0.9rem;
-  }
-  .download-newsletter-widget .newsletter-form input {
-    @apply text-xs;
-    min-height: 2.45rem;
-    border: 0;
-    border-radius: 0.45rem 0 0 0.45rem;
-  }
-  .download-newsletter-widget .newsletter-form .button {
-    min-width: 2.7rem;
-    border-radius: 0 0.45rem 0.45rem 0;
-    padding: 0.55rem;
-  }
-  .download-newsletter-widget .newsletter-form .icon-tabler {
-    width: 0.95rem;
-    height: 0.95rem;
-  }
   .download-newsletter-widget > img {
     @apply absolute w-48;
     right: -1.2rem;
@@ -293,6 +274,119 @@
     stroke-width: 1;
   }
 
+  @variant lg {
+    .download-toolbar-reference h2 {
+      @apply text-2xl;
+      line-height: 1.3;
+    }
+
+    .document-group-reference .document-group-heading h2 {
+      @apply text-xl font-bold;
+      line-height: 1.4;
+    }
+
+    .download-help-banner h2 {
+      @apply text-2xl font-bold;
+      line-height: 1.35;
+    }
+
+    .download-widget h2,
+    .download-newsletter-widget h2,
+    .news-side-card h2,
+    .news-newsletter-card h2,
+    .share-card h2,
+    .sidebar-card h2,
+    .static-sidebar-card h2 {
+      @apply text-base font-bold;
+      line-height: 1.4;
+    }
+
+    .static-help-card h2,
+    .static-newsletter-card h2 {
+      @apply text-lg font-bold;
+      line-height: 1.4;
+    }
+
+    .document-main-reference > strong {
+      @apply text-base;
+      line-height: 1.45;
+    }
+
+    .document-main-reference > small,
+    .document-meta-reference,
+    .download-category-links a,
+    .download-popular-list strong,
+    .download-popular-list small,
+    .download-widget-link,
+    .document-download-button {
+      @apply text-xs;
+      line-height: 1.55;
+    }
+  }
+
+  @variant lg {
+    :where(.downloads-page) .download-stat small,
+    :where(.downloads-page) .download-toolbar-reference p,
+    :where(.downloads-page) .document-group-heading > span,
+    :where(.downloads-page) .document-main-reference > small,
+    :where(.downloads-page) .document-meta-reference,
+    :where(.downloads-page) .document-download-button,
+    :where(.downloads-page) .download-category-links a,
+    :where(.downloads-page) .download-category-links b,
+    :where(.downloads-page) .download-popular-list strong,
+    :where(.downloads-page) .download-popular-list small,
+    :where(.downloads-page) .download-widget-link,
+    :where(.downloads-page) .download-newsletter-widget > p:not(.eyebrow),
+    :where(.downloads-page) .download-newsletter-widget .button,
+    :where(.downloads-page) .download-help-banner p:last-of-type,
+    :where(.downloads-page) .download-help-banner .button {
+      @apply text-sm;
+      line-height: 1.55;
+    }
+
+    :where(.downloads-page) .download-stat small {
+      margin-top: 0.3rem;
+    }
+
+    :where(.downloads-page) .download-toolbar-reference h2 {
+      @apply text-xl;
+      line-height: 1.3;
+      font-weight: 750;
+    }
+
+    :where(.downloads-page) .document-group-heading h2 {
+      @apply text-lg;
+      line-height: 1.35;
+      font-weight: 750;
+    }
+
+    :where(.downloads-page) .document-main-reference > strong {
+      @apply text-base;
+    }
+
+    :where(.downloads-page) .download-widget h2 {
+      @apply text-base;
+      line-height: 1.35;
+      font-weight: 750;
+    }
+
+    :where(.downloads-page) .download-newsletter-widget h2 {
+      @apply text-lg;
+      line-height: 1.35;
+      font-weight: 750;
+    }
+
+    :where(.downloads-page) .download-help-banner h2 {
+      @apply text-xl;
+      line-height: 1.35;
+      font-weight: 750;
+    }
+
+    :where(.downloads-page) .download-rank {
+      @apply text-xs;
+    }
+  }
+
   @variant max-xl {
     .download-content-grid {
       grid-template-columns: minmax(0, 1fr) 15rem;
@@ -320,32 +414,9 @@
       @apply hidden;
     }
   }
-  @variant max-sm {
-    .download-stat-grid-reference .download-stat {
-      @apply border-t border-line;
-      border-right: 0;
-    }
-    .download-stat-grid-reference .download-stat:first-child {
-      border-top: 0;
-    }
-    .document-row-reference {
-      @apply p-3;
-      grid-template-columns: 2.8rem minmax(0, 1fr);
-      gap: 0.65rem;
-    }
-    .document-download-button {
-      grid-column: 2;
-      justify-self: start;
-      margin-top: 0.1rem;
-    }
-    .download-help-banner {
-      grid-template-columns: 1fr;
-    }
-    .download-help-banner > img {
-      @apply h-28;
-    }
-    .download-help-banner .button {
-      grid-column: auto;
+  @variant max-lg {
+    .download-stat-grid {
+      grid-template-columns: repeat(2, 1fr);
     }
   }
 
@@ -401,12 +472,32 @@
     @apply whitespace-nowrap text-muted;
   }
 
-  @variant max-lg {
-    .download-layout {
+  @variant max-sm {
+    .download-stat-grid-reference .download-stat {
+      @apply border-t border-line;
+      border-right: 0;
+    }
+    .download-stat-grid-reference .download-stat:first-child {
+      border-top: 0;
+    }
+    .document-row-reference {
+      @apply p-3;
+      grid-template-columns: 2.8rem minmax(0, 1fr);
+      gap: 0.65rem;
+    }
+    .document-download-button {
+      grid-column: 2;
+      justify-self: start;
+      margin-top: 0.1rem;
+    }
+    .download-help-banner {
       grid-template-columns: 1fr;
     }
-    .download-stat-grid {
-      grid-template-columns: repeat(2, 1fr);
+    .download-help-banner > img {
+      @apply h-28;
+    }
+    .download-help-banner .button {
+      grid-column: auto;
     }
   }
   @variant max-sm {
@@ -420,4 +511,45 @@
       @apply hidden;
     }
   }
+}
+
+/* ===== downloads-readability.css ===== */
+@layer components {
+  /* Canonical downloads page typography — 2026-08-31
+   The downloads surface is utility/information UI. Use Instrument Sans for
+   scanning and reserve Newsreader for editorial content elsewhere. */
+
+  :where(.downloads-page) {
+    @apply font-sans;
+  }
+
+  :where(.downloads-page) .download-stat strong,
+  :where(.downloads-page) .download-toolbar-reference h2,
+  :where(.downloads-page) .document-group-heading h2,
+  :where(.downloads-page) .document-main-reference > strong,
+  :where(.downloads-page) .download-widget h2,
+  :where(.downloads-page) .download-newsletter-widget h2,
+  :where(.downloads-page) .download-help-banner h2 {
+    @apply font-sans;
+  }
+
+  :where(.downloads-page) .download-stat strong {
+    font-weight: 750;
+    letter-spacing: -0.02em;
+  }
+
+  :where(.downloads-page) .download-toolbar-reference h2,
+  :where(.downloads-page) .document-group-heading h2,
+  :where(.downloads-page) .download-widget h2,
+  :where(.downloads-page) .download-newsletter-widget h2,
+  :where(.downloads-page) .download-help-banner h2 {
+    letter-spacing: -0.018em;
+  }
+
+  :where(.downloads-page) .document-main-reference > strong {
+    @apply font-bold;
+    letter-spacing: -0.01em;
+  }
+
+  /* Final homepage readability + fallback icon pass — 2026-08-31. */
 }
