@@ -4,7 +4,7 @@
     padding: 1.25rem 1.35rem;
   }
   .teacher-grid {
-    @apply grid grid-cols-1 gap-[0.45rem];
+    @apply grid grid-cols-2 gap-[0.45rem];
   }
   .madya-teacher-card {
     @apply min-w-0 overflow-hidden rounded-[0.3rem] border border-line bg-white;

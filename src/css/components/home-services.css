@@ -1,21 +1,15 @@
 @layer components {
   /* Six service rail */
   .home-quick-services {
-    @apply relative pt-0;
-    z-index: 8;
-    margin-top: -1.15rem;
+    @apply relative z-[8] -mt-5 pt-0;
   }
 
   .quick-service-grid {
-    @apply grid grid-cols-1 justify-center gap-0 overflow-hidden rounded-lg;
-    border: 1px solid var(--color-line);
+    @apply grid grid-cols-1 justify-center gap-0 overflow-hidden rounded-lg bg-white border border-line shadow-soft;
   }
 
   .quick-service {
-    @apply flex min-w-0 items-center rounded-none border-r border-line;
-    min-height: 6rem;
-    gap: 0.65rem;
-    padding: 0.55rem 0.45rem;
+    @apply flex min-w-0 items-center rounded-none border-r border-line min-h-24 gap-2.5 px-2 py-2;
   }
   .quick-service:last-child {
     border-right: 0;
@@ -34,10 +28,20 @@
     @apply block text-brand;
     line-height: 1.15;
   }
+  .quick-service > :last-child {
+    @apply min-w-0 flex-1;
+  }
+  .quick-service > .quick-service-arrow {
+    @apply ml-auto grid size-7 shrink-0 place-items-center rounded-full bg-surface-alt text-muted transition-colors;
+  }
+  .quick-service:hover > .quick-service-arrow {
+    @apply bg-brand text-white;
+  }
+  .quick-service-arrow i {
+    @apply text-xs;
+  }
   .quick-service small {
-    @apply block text-muted;
-    margin-top: 0.15rem;
-    line-height: 1.3;
+    @apply block text-muted mt-0.5 leading-[1.3];
   }
 
   @variant md {
@@ -47,28 +51,32 @@
   }
 
   @variant lg {
-    .home-quick-services {
-      @apply mt-0;
-    }
     .quick-service-grid {
-      @apply grid-cols-3 border-0 rounded-none p-0 shadow-none;
+      @apply grid-cols-3 border-0 rounded-none p-0;
+    }
+    .quick-service-grid-count-1 {
+      @apply grid-cols-1;
+    }
+    .quick-service-grid-count-2 {
+      @apply grid-cols-2;
+    }
+    .quick-service-grid-count-3 {
+      @apply grid-cols-3;
+    }
+    .quick-service-grid-count-4 {
+      @apply grid-cols-4;
+    }
+    .quick-service-grid-count-5 {
+      @apply grid-cols-5;
     }
     .quick-service {
-      min-height: 4.95rem;
-      gap: 0.55rem;
-      padding: 0.65rem 0.8rem;
+      @apply min-h-[4.95rem] gap-2 px-3 py-2.5;
     }
     .quick-service-icon {
       @apply h-[1.65rem] w-[1.65rem];
     }
     .quick-service-icon svg {
       @apply h-5 w-5;
-    }
-  }
-
-  @variant xl {
-    .quick-service strong {
-      @apply text-sm;
     }
   }
 
@@ -80,7 +88,7 @@
 
   @variant max-lg {
     .quick-service-grid {
-      @apply grid-cols-2 border border-line rounded-lg shadow-sm;
+      @apply grid-cols-2 border border-line rounded-lg shadow-soft;
     }
     .quick-service:nth-child(2n) {
       border-right: 0;
@@ -92,14 +100,10 @@
 
   @variant max-sm {
     .quick-service-grid {
-      @apply grid-cols-1;
-      border-radius: 0.4rem;
+      @apply grid-cols-1 rounded-md;
     }
     .quick-service {
-      min-height: 5.75rem;
-      border-right: 0;
-      border-bottom: 1px solid var(--color-line);
-      padding-block: 0.7rem;
+      @apply min-h-[5.75rem] border-r-0 border-b border-line py-2.5;
     }
     .quick-service:nth-last-child(-n + 2) {
       border-bottom: 0;

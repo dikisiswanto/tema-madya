@@ -27,7 +27,7 @@
     text-wrap: balance;
   }
   .article-meta {
-    @apply flex flex-wrap text-muted;
+    @apply flex flex-wrap text-sm text-muted;
     gap: 0.7rem;
   }
   .article-meta span {
@@ -70,9 +70,9 @@
     padding-top: 1.2rem;
   }
   .article-nav-card {
-    @apply block min-w-0 border-line bg-white;
+    @apply block min-w-0 border-line bg-white rounded-lg;
+
     padding: 1rem 1.5rem;
-    border-radius: 0.65rem;
     box-shadow: var(--shadow-soft);
     transition:
       border-color 0.2s ease,
@@ -163,7 +163,7 @@
   }
   .share-card h2,
   .sidebar-card h2 {
-    @apply m-0 mb-4 text-base font-semibold leading-5 text-brand font-display;
+    @apply m-0 mb-4 text-sm font-semibold leading-5 text-brand font-display;
   }
   .share-actions {
     @apply grid grid-cols-2 gap-2;
@@ -192,16 +192,16 @@
     @apply block h-12 w-19 rounded-md object-cover;
   }
   .sidebar-related-list strong {
-    @apply block text-xs font-bold leading-5 text-brand;
+    @apply block text-sm font-semibold leading-5 text-brand;
   }
   .sidebar-related-list small {
-    @apply mt-0.5 block text-xs leading-5 text-muted;
+    @apply mt-0.5 block text-sm font-normal leading-5 text-muted;
   }
   .sidebar-category-list {
     @apply grid;
   }
   .sidebar-category-list a {
-    @apply flex min-h-9 items-center justify-between gap-3 border-b border-line py-2 text-xs leading-5 text-brand;
+    @apply flex min-h-9 items-center justify-between gap-3 border-b border-line py-2 text-sm font-normal leading-5 text-brand;
   }
   .sidebar-category-list a:last-child {
     @apply border-b-0;
@@ -219,10 +219,10 @@
     @apply size-4;
   }
   .article-newsletter {
-    @apply relative overflow-hidden bg-brand-deep text-white;
+    @apply relative overflow-hidden bg-brand-deep text-white rounded-lg;
+
     min-height: 15rem;
     padding: 1.35rem;
-    border-radius: 0.65rem;
   }
   .article-newsletter .eyebrow {
     @apply text-xs;
@@ -268,8 +268,8 @@
     gap: 0.8rem;
   }
   .comment-card {
-    @apply p-4 border-line bg-white;
-    border-radius: 0.65rem;
+    @apply p-4 border-line bg-white rounded-lg;
+
     box-shadow: var(--shadow-soft);
   }
   .comment-card-inner {

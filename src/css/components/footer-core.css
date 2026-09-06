@@ -106,7 +106,13 @@
   }
 
   .madya-footer-bottom strong {
-    color: #d89a2b;
+    @apply text-accent;
+  }
+  .madya-footer-bottom .footer-meta-link {
+    @apply text-accent transition-colors;
+  }
+  .madya-footer-bottom .footer-meta-link:hover {
+    @apply text-white;
   }
 
   .contact-display-title {

@@ -94,8 +94,7 @@
   }
 
   .identity-table {
-    @apply overflow-hidden border-line bg-white;
-    border-radius: 0.85rem;
+    @apply overflow-hidden border-line bg-white rounded-xl;
   }
   .identity-table-header {
     @apply block w-full border-b border-line bg-surface-alt;

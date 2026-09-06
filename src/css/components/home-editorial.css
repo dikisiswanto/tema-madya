@@ -21,9 +21,9 @@
   .principal-panel,
   .program-panel,
   .middle-panel {
-    @apply min-w-0 bg-white;
+    @apply min-w-0 bg-white rounded-lg;
+
     border: 1px solid var(--color-line);
-    border-radius: 0.55rem;
     box-shadow: 0 5px 18px rgba(4, 28, 70, 0.035);
   }
   .principal-panel {
@@ -47,7 +47,7 @@
     color: var(--color-accent);
   }
   .principal-message blockquote {
-    @apply font-sans text-lg font-medium;
+    @apply font-sans text-sm font-medium;
     max-width: 34rem;
     margin: 0.65rem 0 0.85rem;
     color: var(--color-brand);
@@ -70,11 +70,11 @@
     padding-top: 0.8rem;
   }
   .principal-facts > div {
-    @apply flex items-center min-w-0;
+    @apply flex items-center min-w-0 rounded-md;
+
     gap: 0.35rem;
     padding: 0.5rem 0.45rem;
     border: 1px solid var(--color-line);
-    border-radius: 0.3rem;
   }
   .principal-facts svg {
     @apply w-3.5 h-3.5;
@@ -95,7 +95,7 @@
     padding: 1.35rem;
   }
   .section-head-row {
-    @apply flex justify-between gap-4 items-start mb-4;
+    @apply flex flex-col justify-between gap-4 items-start mb-4;
   }
   .section-head-row.compact {
     margin-bottom: 1rem;
@@ -120,14 +120,13 @@
     height: 0.82rem;
   }
   .program-showcase-grid {
-    @apply grid;
-    grid-template-columns: 1fr;
+    @apply grid grid-cols-2;
     gap: 0.55rem;
   }
   .program-showcase-card {
-    @apply min-w-0 overflow-hidden bg-white;
+    @apply min-w-0 overflow-hidden bg-white rounded-md;
+
     border: 1px solid var(--color-line);
-    border-radius: 0.35rem;
   }
   .program-showcase-media {
     @apply overflow-hidden;
@@ -330,17 +329,17 @@
   }
 
   .extra-inline-list {
-    @apply grid grid-cols-1 gap-[0.65rem];
+    @apply grid grid-cols-2 gap-[0.65rem];
   }
   .extra-inline-item {
-    @apply flex min-w-0 min-h-28 flex-col items-center justify-start gap-3 text-center px-[0.7rem] py-[0.9rem];
+    @apply flex min-w-0 min-h-28 flex-col items-center justify-start gap-3 text-center px-[0.7rem] py-[0.9rem] rounded-lg;
+
     border: 1px solid
       color-mix(
         in srgb,
         var(--rich-icon-color, var(--color-brand)) 22%,
         var(--color-line)
       );
-    border-radius: 0.65rem;
     background: color-mix(
       in srgb,
       var(--rich-icon-color, var(--color-brand)) 7%,
@@ -380,6 +379,14 @@
   }
 
   @variant max-sm {
+    .principal-panel {
+      grid-template-columns: 1fr;
+    }
+    .principal-photo img {
+      min-height: 18rem;
+      max-height: 21rem;
+    }
+
     .extra-inline-item {
       min-height: 6.5rem;
       padding: 0.75rem 0.55rem;
@@ -393,26 +400,12 @@
     .extra-inline-icon i {
       @apply text-2xl;
     }
-    .home-middle-grid-profile {
-      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    }
-    .home-middle-grid-people {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .home-middle-grid-updates {
-      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    }
+    .home-middle-grid-profile,
+    .home-middle-grid-people,
+    .home-middle-grid-updates,
     .home-middle-grid-community {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr;
     }
-  }
-
-  .principal-message {
-    @apply text-sm;
-  }
-
-  .principal-message blockquote {
-    @apply text-sm;
   }
 
   .home-middle-section {
@@ -432,9 +425,9 @@
       padding: 0.9rem 0.95rem 0.8rem;
     }
     .principal-message blockquote {
-      @apply text-lg;
+      @apply text-base;
       margin: 0.45rem 0;
-      line-height: 1.02;
+      line-height: 1.5;
     }
     .principal-message strong {
       @apply text-xs;
@@ -466,10 +459,6 @@
     .principal-message {
       padding: 1.5rem 1.6rem 1.3rem;
     }
-    .principal-message blockquote {
-      @apply text-3xl;
-      line-height: 1.08;
-    }
     .principal-message strong {
       @apply text-sm;
     }
@@ -492,7 +481,7 @@
       @apply min-h-56;
     }
     .principal-message blockquote {
-      @apply text-xl;
+      @apply text-sm;
     }
     .principal-facts {
       @apply grid gap-2;
@@ -509,16 +498,6 @@
     .principal-facts span {
       @apply text-xs;
       line-height: 1.4;
-    }
-  }
-
-  @variant max-sm {
-    .principal-panel {
-      grid-template-columns: 1fr;
-    }
-    .principal-photo img {
-      min-height: 18rem;
-      max-height: 21rem;
     }
   }
 }

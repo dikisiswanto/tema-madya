@@ -68,8 +68,8 @@
   :where(.madya-theme) input,
   :where(.madya-theme) textarea,
   :where(.madya-theme) select {
-    @apply w-full border-line bg-white text-ink;
-    border-radius: 0.55rem;
+    @apply w-full border-line bg-white text-ink rounded-lg;
+
     padding: 0.72rem 0.8rem;
     outline: none;
   }

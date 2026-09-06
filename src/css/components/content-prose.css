@@ -113,8 +113,7 @@
   }
 
   .article-prose blockquote {
-    @apply my-7 border-l-4 border-accent bg-brand-soft px-5 py-4 font-display text-[clamp(1.08rem,1.7vw,1.3rem)] font-medium leading-[1.55] text-brand;
-    border-radius: 0.45rem;
+    @apply my-7 border-l-4 border-accent bg-brand-soft px-5 py-4 font-display text-[clamp(1.08rem,1.7vw,1.3rem)] font-medium leading-[1.55] text-brand rounded-md;
   }
   .article-prose blockquote > :last-child {
     @apply mb-0;

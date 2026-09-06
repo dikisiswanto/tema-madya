@@ -522,9 +522,8 @@
       @apply size-9 cursor-pointer;
     }
     .nav-cta {
-      @apply min-h-9;
+      @apply min-h-9 rounded-md;
       padding-inline: 0.9rem;
-      border-radius: 0.3rem;
     }
   }
 

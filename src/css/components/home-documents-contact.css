@@ -28,11 +28,11 @@
     line-height: 1.45;
   }
   .spmb-home-banner .button {
-    @apply min-h-10 bg-brand-deep text-white;
+    @apply min-h-10 bg-brand-deep text-white rounded-md;
+
     margin-top: 0.85rem;
     padding: 0.62rem 0.9rem;
     border: 0;
-    border-radius: 0.35rem;
   }
   .spmb-home-banner > img {
     @apply absolute h-full object-cover object-center;
@@ -62,10 +62,8 @@
   .contact-strip-grid > div:last-child {
     border-right: 0;
   }
-  .contact-strip-grid > div > svg {
-    @apply w-5 h-5;
-    flex: none;
-    color: var(--color-brand);
+  .contact-strip-grid > div > :is(i, svg) {
+    @apply grid size-9 shrink-0 place-items-center rounded-lg bg-brand-soft p-2 text-brand;
   }
   .contact-strip-grid b {
     @apply block;
@@ -95,7 +93,7 @@
     .spmb-home-banner {
       min-height: 8.15rem;
       padding: 0.8rem 0.9rem;
-      border-radius: 0.35rem;
+      @apply rounded-md;
     }
     .spmb-home-banner h2 {
       margin: 0.3rem 0 0.35rem;
@@ -109,7 +107,7 @@
       padding: 0.45rem 0 0.55rem;
     }
     .contact-strip-grid {
-      border-radius: 0.3rem;
+      @apply rounded-md;
     }
     .contact-strip-grid > div {
       min-height: 3.45rem;

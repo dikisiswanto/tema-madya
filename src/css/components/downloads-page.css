@@ -77,11 +77,11 @@
   }
   /* Canonical legacy download row used by PHP + native.js. */
   .document-row {
-    @apply grid items-center border-line bg-white;
+    @apply grid items-center border-line bg-white rounded-lg;
+
     grid-template-columns: 3rem 1fr auto;
     gap: 0.8rem;
     padding: 0.8rem 0.9rem;
-    border-radius: 0.7rem;
     transition:
       background-color 0.18s ease,
       color 0.18s ease;
@@ -90,11 +90,11 @@
     @apply bg-surface-alt;
   }
   .document-type {
-    @apply grid font-extrabold text-brand;
+    @apply grid font-extrabold text-brand rounded-md;
+
     place-items: center;
     width: 2.3rem;
     height: 2.3rem;
-    border-radius: 0.45rem;
     background: #eef3f9;
     letter-spacing: 0.05em;
   }
@@ -122,13 +122,13 @@
     @apply bg-surface-alt;
   }
   .document-file-type {
-    @apply w-10 grid text-brand;
+    @apply w-10 grid text-brand rounded-md;
+
     height: 2.8rem;
     place-items: center;
     align-content: center;
     gap: 0.05rem;
     border: 1px solid #d5deeb;
-    border-radius: 0.45rem;
     background: #f6f9fc;
   }
   .document-file-type .icon-tabler {
@@ -180,13 +180,13 @@
     @apply rounded-[0.8rem] border border-line bg-white p-4 shadow-[0_5px_16px_rgba(4,28,70,0.035)];
   }
   .download-widget h2 {
-    @apply m-0 mb-3 font-display text-base font-medium text-brand;
+    @apply m-0 mb-3 font-display text-sm font-semibold text-brand;
   }
   .download-category-links {
     @apply grid;
   }
   .download-category-links a {
-    @apply flex items-center justify-between gap-2 text-xs border-b border-line text-muted;
+    @apply flex items-center justify-between gap-2 border-b border-line text-sm font-normal text-muted;
     padding: 0.52rem 0;
   }
   .download-category-links a:last-child {
@@ -205,10 +205,10 @@
     height: 0.72rem;
   }
   .download-category-links b {
-    @apply min-w-6 text-xs text-center text-brand;
+    @apply min-w-6 text-xs text-center text-brand rounded-md;
+
     flex: 0 0 auto;
     padding: 0.18rem 0.3rem;
-    border-radius: 0.35rem;
     background: #f3f6fa;
   }
   .download-popular-list {
@@ -224,19 +224,19 @@
     border-bottom: 0;
   }
   .download-rank {
-    @apply grid h-7 text-xs font-extrabold;
+    @apply grid h-7 text-xs font-extrabold rounded-md;
+
     place-items: center;
     width: 1.8rem;
-    border-radius: 0.35rem;
     background: #fff2dc;
     color: #bf7100;
   }
   .download-popular-list strong {
-    @apply block text-xs text-brand;
+    @apply block text-sm font-semibold text-brand;
     line-height: 1.35;
   }
   .download-popular-list small {
-    @apply block text-xs text-muted;
+    @apply block text-sm font-normal text-muted;
     margin-top: 0.12rem;
   }
   .download-widget-link {
@@ -271,16 +271,15 @@
     opacity: 0.38;
   }
   .download-help-banner {
-    @apply relative grid gap-4 items-center overflow-hidden min-h-36 mt-5;
+    @apply relative grid gap-4 items-center overflow-hidden min-h-36 mt-5 rounded-xl;
+
     grid-template-columns: 11rem minmax(0, 1fr) auto;
     padding: 1rem 1.25rem;
     border: 1px solid #d8e4f1;
-    border-radius: 0.9rem;
     background: #eef5ff;
   }
   .download-help-banner > img {
-    @apply w-full h-32 object-cover;
-    border-radius: 0.6rem;
+    @apply w-full h-32 object-cover rounded-lg;
   }
   .download-help-banner h2 {
     @apply font-display text-2xl font-medium text-brand;
@@ -323,17 +322,6 @@
       line-height: 1.35;
     }
 
-    .download-widget h2,
-    .download-newsletter-widget h2,
-    .news-side-card h2,
-    .news-newsletter-card h2,
-    .share-card h2,
-    .sidebar-card h2,
-    .static-sidebar-card h2 {
-      @apply text-base font-bold;
-      line-height: 1.4;
-    }
-
     .static-help-card h2,
     .static-newsletter-card h2 {
       @apply text-lg font-bold;
@@ -347,9 +335,6 @@
 
     .document-main-reference > small,
     .document-meta-reference,
-    .download-category-links a,
-    .download-popular-list strong,
-    .download-popular-list small,
     .download-widget-link,
     .document-download-button {
       @apply text-xs;
@@ -364,10 +349,6 @@
     :where(.downloads-page) .document-main-reference > small,
     :where(.downloads-page) .document-meta-reference,
     :where(.downloads-page) .document-download-button,
-    :where(.downloads-page) .download-category-links a,
-    :where(.downloads-page) .download-category-links b,
-    :where(.downloads-page) .download-popular-list strong,
-    :where(.downloads-page) .download-popular-list small,
     :where(.downloads-page) .download-widget-link,
     :where(.downloads-page) .download-newsletter-widget > p:not(.eyebrow),
     :where(.downloads-page) .download-newsletter-widget .button,
@@ -478,8 +459,8 @@
     gap: 0.65rem;
   }
   .download-stat {
-    @apply p-4 border-line;
-    border-radius: 0.8rem;
+    @apply p-4 border-line rounded-xl;
+
     background: #f8fafd;
   }
   .download-stat strong {
@@ -489,21 +470,21 @@
     @apply text-muted;
   }
   .document-row {
-    @apply grid items-center border-line bg-white;
+    @apply grid items-center border-line bg-white rounded-lg;
+
     grid-template-columns: 3rem 1fr auto;
     gap: 0.8rem;
     padding: 0.8rem 0.9rem;
-    border-radius: 0.7rem;
   }
   .document-row + .document-row {
     margin-top: 0.55rem;
   }
   .document-type {
-    @apply grid font-extrabold text-brand;
+    @apply grid font-extrabold text-brand rounded-md;
+
     place-items: center;
     width: 2.3rem;
     height: 2.3rem;
-    border-radius: 0.45rem;
     background: #eef3f9;
   }
   .document-main strong {

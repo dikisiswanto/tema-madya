@@ -74,7 +74,6 @@ $achievementItems = array_slice($achievementItems, 0, 3);
 $eventItems = array_slice($eventItems, 0, 4);
 $galleryItems = array_slice($galleryItems, 0, 6);
 $newsFeatured = $newsItems[0] ?? null;
-$newsSecondary = array_slice($newsItems, 1, 3);
 $heroTitle = trim((string) ($hero_title ?? ''));
 $heroTitle = $heroTitle !== '' ? $heroTitle : ('Selamat Datang di ' . ($site_name ?? 'Sekolah'));
 $heroTitleMarkup = esc($heroTitle);
@@ -237,12 +236,13 @@ $themeStateJson = json_encode($themeState, JSON_UNESCAPED_SLASHES | JSON_UNESCAP
   </section>
 
   <section class="home-quick-services" aria-label="Layanan cepat">
-    <div class="theme-container quick-service-grid quick-service-grid-count-<?= count($serviceItems) ?>">
+    <div class="theme-container quick-service-grid quick-service-grid-count-<?= min(max(count($serviceItems), 1), 5) ?>">
       <?php foreach ($serviceItems as $service): ?>
       <a class="quick-service<?= $service['url'] === '#' ? ' is-disabled' : '' ?>" href="<?= esc($service['url']) ?>"
         <?= $service['url'] === '#' ? ' aria-disabled="true" tabindex="-1"' : '' ?>>
         <span class="quick-service-icon"><?= view('themes/madya/components/ui/icon', ['name' => $service['icon'] ?? 'arrow-up-right']) ?></span>
         <span><strong><?= esc($service['label']) ?></strong><small><?= esc($service['desc']) ?></small></span>
+        <span class="quick-service-arrow" aria-hidden="true"><i class="fas fa-link"></i></span>
       </a>
       
 <?php endforeach; ?>
@@ -426,7 +426,7 @@ $mediaFallbackIcon = static function (string $kind): string {
               </div>
             </a>
 <?php endif; ?>
-            <div class="news-home-side"><?php foreach (array_slice($newsItems, 1, 3) as $item): ?>
+            <div class="news-home-side"><?php foreach ($newsSecondary as $item): ?>
 <a
                 href="<?= base_url('news/' . rawurlencode((string)($item['slug'] ?? ''))) ?>"><span class="home-news-media"><?php if ($mediaUrl($item['image'] ?? '', 'news')): ?><img src="<?= esc($mediaUrl($item['image'] ?? '', 'news')) ?>" width="180" height="120" alt="" loading="lazy" decoding="async"><?php else: ?><span class="madya-media-fallback" aria-hidden="true"><i class="fas fa-newspaper"></i></span><?php endif; ?></span><span><strong><?= esc($item['title'] ?? '') ?></strong><small><?= esc($item['published_at'] ?? '') ?></small></span></a>
 <?php endforeach; ?>
@@ -478,13 +478,13 @@ $mediaFallbackIcon = static function (string $kind): string {
             </div><a class="text-link" href="<?= base_url('/#testimonials') ?>">Lihat Semua <i data-lucide="arrow-right"
                 aria-hidden="true"></i></a>
           </div>
-          <div class="testimonial-feature" id="testimonials"><?php $testimonial = $testimonialItems[0]; ?><div
+          <div class="testimonial-feature-grid" id="testimonials"><?php foreach (array_slice($testimonialItems, 0, 2) as $testimonial): ?><div class="testimonial-feature"><div
               class="testimonial-quote-mark">“</div>
             <blockquote><?= esc($testimonial['quote'] ?? $testimonial['content'] ?? '') ?></blockquote>
             <div class="testimonial-person">
               <?php $testimonialPhoto = $mediaUrl($testimonial['photo'] ?? '', 'testimonials'); ?><?php if ($testimonialPhoto): ?><img src="<?= esc($testimonialPhoto) ?>" width="80" height="80" alt="" loading="lazy" decoding="async"><?php else: ?><span class="madya-media-fallback madya-media-fallback-avatar" aria-hidden="true"><i class="fas fa-user"></i></span><?php endif; ?><span><strong><?= esc($testimonial['name'] ?? $testimonial['author'] ?? '') ?></strong><small><?= esc($testimonial['role'] ?? '') ?></small></span>
             </div>
-          </div>
+          </div><?php endforeach; ?></div>
         </article><?php endif; ?>
       </div>
     </div>

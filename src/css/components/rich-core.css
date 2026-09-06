@@ -371,7 +371,7 @@
   }
 
   .rich-testimonial blockquote {
-    @apply m-0 font-sans text-lg leading-[1.7] text-ink;
+    @apply m-0 font-sans text-sm leading-[1.7] text-ink;
   }
 
   .rich-testimonial figcaption {
@@ -612,14 +612,6 @@
       @apply leading-5;
     }
 
-    .rich-testimonial blockquote {
-      @apply text-base;
-    }
-
-    .rich-faq-list summary {
-      @apply text-sm;
-    }
-
     .rich-faq-list details p {
       @apply leading-5;
     }
@@ -646,10 +638,6 @@
 
       .rich-program-row h3 {
         @apply text-base;
-      }
-
-      .rich-testimonial blockquote {
-        @apply text-lg;
       }
 
       .rich-main .text-link {
