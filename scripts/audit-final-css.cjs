@@ -5,7 +5,7 @@ const css=walk(path.join(root,'src/css'),['.css']);
 const runtime=walk(path.join(root,'src/theme'),['.php','.html']).concat(walk(path.join(root,'src/js'),['.js','.mjs']),walk(path.join(root,'playground'),['.html','.js','.mjs']));
 const source=runtime.map(f=>fs.readFileSync(f,'utf8')).join('\n');
 const publicApi=new Set(['madya-surface','madya-surface-alt','madya-panel','madya-muted']);
-const dynamicClassPatterns=[/^quick-service-grid-count-(?:[1-5])$/];
+const dynamicClassPatterns=[/^quick-service-grid-count-(?:[1-5])$/, /^document-file-type-(?:[a-z0-9-]+)$/];
 const owners=new Map();
 for(const f of css){const s=fs.readFileSync(f,'utf8').replace(/\/\*[\s\S]*?\*\//g,'');for(const m of s.matchAll(/\.([A-Za-z_][\w-]*)/g)){const c=m[1];if(!owners.has(c))owners.set(c,new Set());owners.get(c).add(path.relative(root,f))}}
 const dead=[...owners].filter(([c])=>!source.includes(c)&&!publicApi.has(c)&&!dynamicClassPatterns.some(re=>re.test(c))).map(([c,fs])=>({class:c,files:[...fs]}));

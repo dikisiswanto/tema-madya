@@ -44,7 +44,7 @@
     @apply block text-muted mt-0.5 leading-[1.3];
   }
 
-  @variant md {
+  @variant sm {
     .quick-service-grid {
       @apply grid-cols-2;
     }
@@ -87,9 +87,6 @@
   }
 
   @variant max-lg {
-    .quick-service-grid {
-      @apply grid-cols-2;
-    }
     .quick-service:nth-child(2n) {
       border-right: 0;
     }

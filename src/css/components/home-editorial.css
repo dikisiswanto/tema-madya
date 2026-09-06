@@ -422,9 +422,6 @@
     .principal-message strong {
       @apply text-sm;
     }
-    .principal-message > span {
-      @apply text-xs;
-    }
   }
 
   @variant max-lg {

@@ -217,6 +217,8 @@
     @apply max-w-[18rem] text-xs leading-6 text-white/80;
   }
 
+  /* RC10.12.27 — static-page and profile visual parity with static-page.png. */
+
   @variant lg {
     .news-archive-list .madya-news-card p {
       @apply text-sm;

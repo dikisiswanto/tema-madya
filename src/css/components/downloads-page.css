@@ -348,34 +348,6 @@
   .download-stat span {
     @apply text-muted;
   }
-  .document-row {
-    @apply grid items-center border-line bg-white rounded-lg;
-
-    grid-template-columns: 3rem 1fr auto;
-    gap: 0.8rem;
-    padding: 0.8rem 0.9rem;
-  }
-  .document-row + .document-row {
-    margin-top: 0.55rem;
-  }
-  .document-type {
-    @apply grid font-extrabold text-brand rounded-md;
-
-    place-items: center;
-    width: 2.3rem;
-    height: 2.3rem;
-    background: #eef3f9;
-  }
-  .document-main strong {
-    @apply block text-brand;
-  }
-  .document-main small {
-    @apply block text-muted;
-    margin-top: 0.2rem;
-  }
-  .document-meta {
-    @apply whitespace-nowrap text-muted;
-  }
 
   /* Canonical downloads page typography — 2026-08-31
    The downloads surface is utility/information UI. Use Instrument Sans for
@@ -452,7 +424,6 @@
     .document-meta-reference,
     .download-widget-link,
     .document-download-button {
-      @apply text-xs;
       line-height: 1.55;
     }
     :where(.downloads-page) .download-stat small,

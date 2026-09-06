@@ -617,10 +617,6 @@
     }
 
     @variant max-sm {
-      .rich-toolbar {
-        @apply items-stretch;
-      }
-
       .rich-filters {
         @apply w-full flex-nowrap overflow-x-auto;
         padding-bottom: 0.15rem;

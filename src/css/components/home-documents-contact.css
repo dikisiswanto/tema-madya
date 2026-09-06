@@ -95,9 +95,6 @@
     .contact-strip-grid {
       @apply grid-cols-2;
     }
-    .contact-strip-grid {
-      @apply grid-cols-2;
-    }
     .contact-strip-grid > div:nth-child(2n) {
       border-right: 0;
     }
@@ -169,7 +166,6 @@
       @apply grid-cols-1;
     }
     .contact-strip-grid > div {
-      border-right: 0;
     }
     .contact-strip-grid > div:nth-child(n + 2) {
       border-top: 1px solid var(--color-line);

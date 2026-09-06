@@ -175,10 +175,6 @@
       gap: 1.2rem;
     }
 
-    .footer-intro {
-      grid-column: 1 / -1;
-    }
-
     .madya-footer-bottom .theme-container {
       @apply flex-col items-start;
       padding-block: 0.7rem;

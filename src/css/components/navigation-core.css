@@ -639,10 +639,4 @@
       @apply justify-between;
     }
   }
-
-  @variant max-sm {
-    .site-topbar {
-      @apply hidden;
-    }
-  }
 }
